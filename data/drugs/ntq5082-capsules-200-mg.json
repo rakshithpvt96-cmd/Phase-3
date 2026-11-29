@@ -1,7 +1,7 @@
 {
   "drug_name": "NTQ5082 capsules 200 mg",
   "slug": "ntq5082-capsules-200-mg",
-  "enriched_at": "2026-11-22T15:11:02Z",
+  "enriched_at": "2026-11-29T16:07:19Z",
   "source_trial_ids": [
     "NCT07177859"
   ],
@@ -61,11 +61,6 @@
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
       {
-        "name": "Danicopan",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Alexion Pharmaceuticals, Inc."
-      },
-      {
         "name": "Ravulizumab",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: Regeneron Pharmaceuticals"
@@ -84,6 +79,11 @@
         "name": "Eculizumab",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: Regeneron Pharmaceuticals"
+      },
+      {
+        "name": "Danicopan",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Alexion Pharmaceuticals, Inc."
       }
     ]
   }
