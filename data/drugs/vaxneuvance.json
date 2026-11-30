@@ -1,9 +1,10 @@
 {
   "drug_name": "Vaxneuvance",
   "slug": "vaxneuvance",
-  "enriched_at": "2026-11-09T17:38:13Z",
+  "enriched_at": "2026-11-30T20:09:07Z",
   "source_trial_ids": [
     "NCT06693895",
+    "NCT06806137",
     "NCT06855160"
   ],
   "sponsors": [
@@ -22,10 +23,10 @@
     }
   },
   "mechanism": {
-    "chembl_id": null,
-    "target_chembl_id": null,
-    "target_name": null,
-    "mechanism_of_action_chembl": null
+    "chembl_id": "CHEMBL6068493",
+    "target_chembl_id": "CHEMBL5498506",
+    "target_name": "Polysaccharide conjugated to Corynebacterium diphtheriae CRM197",
+    "mechanism_of_action_chembl": "Polysaccharide conjugated to Corynebacterium diphtheriae CRM197 vaccine antigen"
   },
   "fda_label": {
     "has_label": true,
@@ -54,6 +55,13 @@
       "title": "A Study on the Safety of an Investigational Chickenpox Vaccine, When Given to Healthy Children, 12 to 15 Months of Age",
       "status": "RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06693895",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06806137",
+      "title": "A Study on the Immune Response and Safety of the Second Dose of an Investigational Chickenpox Vaccine When Given to Healthy Children 3 Months After a First Dose at 12 to 15 Months of Age",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06806137",
       "has_results": false
     },
     {

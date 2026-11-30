@@ -1,6 +1,135 @@
 {
-  "generated_at": "2026-11-29T17:29:01Z",
-  "new_trial_count": 0,
-  "new_trials": [],
-  "removed_trial_ids": []
+  "generated_at": "2026-11-30T20:01:01Z",
+  "new_trial_count": 2,
+  "new_trials": [
+    {
+      "nct_id": "NCT06430866",
+      "title": "Pharmacokinetic Similarity Between ABP 234 and Keytruda® (Pembrolizumab)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Amgen",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-14",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Early-stage Non-squamous Non-small Cell Lung Cancer (NSCLC)"
+      ],
+      "interventions": [
+        {
+          "name": "ABP 234",
+          "type": "DRUG"
+        },
+        {
+          "name": "Pembrolizumab",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "ABP 234",
+        "Pembrolizumab"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06430866",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Amgen",
+        "ticker": "AMGN",
+        "cik": "0000318154",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000318154&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-11-23T20:03:44Z"
+      }
+    },
+    {
+      "nct_id": "NCT06806137",
+      "title": "A Study on the Immune Response and Safety of the Second Dose of an Investigational Chickenpox Vaccine When Given to Healthy Children 3 Months After a First Dose at 12 to 15 Months of Age",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "GlaxoSmithKline",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-14",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Chickenpox"
+      ],
+      "interventions": [
+        {
+          "name": "Investigational varicella vaccine",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Marketed varicella vaccine",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "MMR vaccine",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Hepatitis A vaccine",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "PCV (pneumococcal conjugate vaccine) 13",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "PCV 20",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Vaxneuvance",
+          "type": "BIOLOGICAL"
+        }
+      ],
+      "drug_names": [
+        "Investigational varicella vaccine",
+        "Marketed varicella vaccine",
+        "MMR vaccine",
+        "Hepatitis A vaccine",
+        "PCV (pneumococcal conjugate vaccine) 13",
+        "PCV 20",
+        "Vaxneuvance"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06806137",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "GlaxoSmithKline",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=GlaxoSmithKline&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-11-23T20:03:55Z"
+      }
+    }
+  ],
+  "removed_trial_ids": [
+    "NCT03619850",
+    "NCT03737214",
+    "NCT03815643",
+    "NCT03989206",
+    "NCT04704934",
+    "NCT05330182",
+    "NCT06081894",
+    "NCT06534723",
+    "NCT06666855",
+    "NCT06687369",
+    "NCT06846515",
+    "NCT07060885",
+    "NCT07062198",
+    "NCT07168473",
+    "NCT07473973",
+    "NCT07931521"
+  ]
 }
