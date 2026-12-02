@@ -1,13 +1,14 @@
 {
   "drug_name": "docetaxel",
   "slug": "docetaxel",
-  "enriched_at": "2026-11-20T16:12:02Z",
+  "enriched_at": "2026-12-02T04:07:24Z",
   "source_trial_ids": [
     "NCT04634877",
     "NCT05132075",
     "NCT06118333",
     "NCT06356311",
-    "NCT06382129"
+    "NCT06382129",
+    "NCT06747338"
   ],
   "sponsors": [
     {
@@ -21,6 +22,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Novartis%20Pharmaceuticals&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Shanghai JMT-Bio Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20JMT-Bio%20Inc.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Sichuan Baili Pharmaceutical Co., Ltd.",
@@ -104,11 +111,24 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06382129",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT06747338",
+      "title": "A Phase III Study of KN026 in Combination With HB1801 ± Carboplatin as Neoadjuvant Treatment for Early or Locally Advanced HER2-Positive Breast Cancer",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06747338",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43098296",
+        "title": "Rucaparib versus docetaxel or second-generation androgen pathway inhibitor therapy for metastatic castration-resistant prostate cancer: final overall survival and safety from the phase III TRITON3 study.",
+        "pubdate": "2026 Nov 26",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43098296/"
+      },
       {
         "pmid": "43037769",
         "title": "Fluzoparib combined with docetaxel followed by epirubicin and cyclophosphamide as neoadjuvant therapy in HRD-positive and/or gBRCA-mutated HR+/HER2- early breast cancer: a single-arm phase II study.",
@@ -132,12 +152,6 @@
         "title": "CEACAM5-Targeted Therapies in Solid Tumors: Biological Barriers and Next-Generation Precision Strategies.",
         "pubdate": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42999607/"
-      },
-      {
-        "pmid": "42976418",
-        "title": "Pembrolizumab plus FLOT as neoadjuvant and adjuvant therapy in locally advanced gastric and gastroesophageal junction cancer: analysis of the FLOT cohort from the phase 3 KEYNOTE-585 study.",
-        "pubdate": "2026 Nov 3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42976418/"
       }
     ]
   },

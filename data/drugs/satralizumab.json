@@ -1,0 +1,99 @@
+{
+  "drug_name": "Satralizumab",
+  "slug": "satralizumab",
+  "enriched_at": "2026-12-02T04:08:58Z",
+  "source_trial_ids": [
+    "NCT05503264"
+  ],
+  "sponsors": [
+    {
+      "name": "Hoffmann-La Roche",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Hoffmann-La%20Roche&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2391541",
+      "generic_name": "satralizumab",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3833307",
+    "target_chembl_id": "CHEMBL3137266",
+    "target_name": "IL6Ralpha/GP130",
+    "mechanism_of_action_chembl": "IL6Ralpha/GP130 antagonist"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action The precise mechanism by which satralizumab-mwge exerts therapeutic effects in NMOSD and TED is unknown but is presumed to involve inhibition of IL-6-mediated signaling through binding to soluble and membrane-bound IL-6 receptors.",
+    "pharmacokinetics": "12.3 Pharmacokinetics The pharmacokinetics of ENSPRYNG have been characterized in healthy volunteers, and in NMOSD and TED patients. Population pharmacokinetic analyses were performed on databases of 154 NMOSD patients and 131 TED patients. ENSPRYNG's pharmacokinetics was best described by a two-compartment population pharmacokinetic model with parallel linear and target-mediated (Michaelis-Menten) elimination and first-order SC absorption. ENSPRYNG clearance and volume parameters allometrically scaled by body weight (through power function with the fixed power coefficient of 0.75 and 1 for clearance and volume parameters, respectively) The pharmacokinetics of satralizumab-mwge following administration of ENSPRYNG by prefilled syringe or autoinjector were comparable. In patients with NMOSD using the recommended dose, steady state pharmacokinetics were achieved after the loading period (8 weeks) as follows [mean (±SD)]: C min : 19.7 (12.2) mcg/mL, C max : 31.5 (14.9) mcg/mL, and AUC: 737 (386) mcg.day/mL. In patients with TED using the recommended dose, steady state pharmacokinetics were achieved after the loading period (8 weeks) as follows (mean (±SD)): C min : 17.7 (9.64) mcg/mL, C max : 28.7 (11.3) mcg/mL and AUC: 666 (301) mcg.day/mL. Absorption The median time to maximum concentration (T max ) at steady state was approximately 6 days based on population pharmacokinetic analyses. The bioavailability of satralizumab-mwge was 85%. In healthy subjects, the bioavailability of satralizumab was comparable following a single subcutaneous injection with the auto-injector and the prefilled syringes. Distribution Satralizumab-mwge undergoes biphasic distribution. The central volume of distribution was 3.46 L and the peripheral volume of distribution was 2.07 L. The inter-compartmental clearance was 0.336 L/day. Elimination The total clearance of satralizumab-mwge is concentration-dependent. Linear clearance (accounting for approximately half of the total clearance at steady state using the recommended dose) is estimated to be 0.0601 L/day. The associated terminal t 1/2 is approximately 30 days based on data pooled from all studies. Metabolism The metabolism of satralizumab-mwge has not been directly studied, as antibodies are cleared principally by catabolism. Excretion Monoclonal antibodies, including satralizumab-mwge, are not eliminated via renal or hepatic pathways. Specific Populations Population pharmacokinetic analyses in patients with NMOSD or with TED showed that age, gender, and race did not meaningfully influence the pharmacokinetics of satralizumab-mwge. Patients with Renal or Hepatic Impairment No formal studies of the effect of renal impairment or hepatic impairment on the pharmacokinetics of satralizumab-mwge were conducted. Drug Interaction Studies No formal drug-drug interaction studies have been performed with ENSPRYNG. Based on population pharmacokinetic analyses of the available data, the impact of commonly used small molecule drugs on the pharmacokinetics of satralizumab-mwge remains inconclusive. Suppression of IL-6 signaling by treatment with ENSPRYNG, from the low baseline levels seen in NMOSD and TED Studies is expected to have a minor impact on exposure of concomitant medications metabolized by CYP450 enzymes. The clinical significance of this is unknown.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE ENSPRYNG is an interleukin-6 (IL-6) receptor antagonist indicated for: the treatment of neuromyelitis optica spectrum disorder (NMOSD) in adult patients who are anti-aquaporin-4 (AQP4) antibody positive. ( 1.1 ) the treatment of thyroid eye disease (TED) regardless of TED activity or duration in adult patients. ( 1.2 ) 1.1 Neuromyelitis Optica Spectrum Disorder (NMOSD) ENSPRYNG is indicated for the treatment of neuromyelitis optica spectrum disorder (NMOSD) in adult patients who are anti-aquaporin-4 (AQP4) antibody positive. 1.2 Thyroid Eye Disease (TED) ENSPRYNG is indicated for the treatment of thyroid eye disease (TED) regardless of TED activity or duration in adult patients.",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "Enspryng"
+    ],
+    "openfda_generic_names": [
+      "SATRALIZUMAB"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64c156a4-9bad-4d45-a294-0733c141f47b",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "NMDAR Autoimmune Encephalitis",
+    "slug": "nmdar-autoimmune-encephalitis"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05503264",
+      "title": "A Study to Evaluate the Efficacy, Safety, Pharmacokinetics (PK), and Pharmacodynamics (PD) of Satralizumab in Participants With Anti-N-methyl-D-aspartic Acid Receptor (NMDAR) or Anti-leucine-rich Glioma-inactivated 1 (LGI1) Encephalitis",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05503264",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42921072",
+        "title": "Treatment of myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD): acute attacks, relapse prevention, and symptomatic care.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42921072/"
+      },
+      {
+        "pmid": "41331966",
+        "title": "What is in the Neuromuscular Junction Literature?",
+        "pubdate": "2025 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41331966/"
+      },
+      {
+        "pmid": "41217518",
+        "title": "Development of anti-LGI1 autoimmune encephalitis outcome rating score using the Rasch analysis.",
+        "pubdate": "2025 Nov 11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41217518/"
+      },
+      {
+        "pmid": "41066062",
+        "title": "Targeting IL-6 Receptor Signaling with Satralizumab in Thyroid Eye Disease: Design of the Phase 3 SatraGO-1 and SatraGO-2 Trials.",
+        "pubdate": "2025 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41066062/"
+      },
+      {
+        "pmid": "40984653",
+        "title": "Future treatments for myelin oligodendrocyte glycoprotein antibody-associated disease: the clinical trial landscape.",
+        "pubdate": "2025 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40984653/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

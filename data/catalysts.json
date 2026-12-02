@@ -1,923 +1,12 @@
 {
-  "generated_at": "2026-11-30T22:07:37Z",
+  "generated_at": "2026-12-02T04:06:49Z",
   "window_upcoming_days": 14,
   "window_lookback_days": [
     1,
     90
   ],
-  "trial_count": 329,
+  "trial_count": 314,
   "trials": [
-    {
-      "nct_id": "NCT03605654",
-      "title": "Cellular Immunotherapy in Recipients of Human Leukocyte Antigen (HLA)-Mismatched, Living Donor Kidney Transplants",
-      "status": "WITHDRAWN",
-      "phases": [
-        "PHASE2",
-        "PHASE3"
-      ],
-      "sponsor": "Medeor Therapeutics, Inc.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Kidney Transplant Rejection"
-      ],
-      "interventions": [
-        {
-          "name": "MDR-102",
-          "type": "BIOLOGICAL"
-        },
-        {
-          "name": "Immunosuppressive Agents",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "MDR-102",
-        "Immunosuppressive Agents"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT03605654",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Medeor Therapeutics, Inc.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Medeor%20Therapeutics%2C%20Inc.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:21Z"
-      }
-    },
-    {
-      "nct_id": "NCT04882735",
-      "title": "Efficacy and Safety of Acoramidis (AG10) in Subjects with Transthyretin Amyloid Polyneurophathy (ATTRibute-PN)",
-      "status": "WITHDRAWN",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Eidos Therapeutics, a BridgeBio company",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Transthyretin-Related (ATTR) Familial Amyloid Polyneuropathy"
-      ],
-      "interventions": [
-        {
-          "name": "Acoramidis",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Acoramidis"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT04882735",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Eidos Therapeutics, a BridgeBio company",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Eidos%20Therapeutics%2C%20a%20BridgeBio%20company&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:21Z"
-      }
-    },
-    {
-      "nct_id": "NCT05251636",
-      "title": "Adjunct Episcleral Brachytherapy for PCV",
-      "status": "NOT_YET_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Salutaris Medical Devices, Inc.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Age-Related Macular Degeneration",
-        "Polypoid Choroidal Vasculopathy"
-      ],
-      "interventions": [
-        {
-          "name": "Episcleral Brachytherapy",
-          "type": "RADIATION"
-        },
-        {
-          "name": "Aflibercept Injection",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Aflibercept Injection"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT05251636",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Salutaris Medical Devices, Inc.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Salutaris%20Medical%20Devices%2C%20Inc.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:22Z"
-      }
-    },
-    {
-      "nct_id": "NCT05693142",
-      "title": "AFFINITY DUCHENNE: RGX-202 Gene Therapy in Participants With Duchenne Muscular Dystrophy (DMD)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE2",
-        "PHASE3"
-      ],
-      "sponsor": "REGENXBIO Inc.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Duchenne Muscular Dystrophy"
-      ],
-      "interventions": [
-        {
-          "name": "RGX-202",
-          "type": "GENETIC"
-        }
-      ],
-      "drug_names": [],
-      "url": "https://clinicaltrials.gov/study/NCT05693142",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "REGENXBIO Inc.",
-        "ticker": "RGNX",
-        "cik": "0001590877",
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590877&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:21Z"
-      }
-    },
-    {
-      "nct_id": "NCT05717764",
-      "title": "Clinical Study of Mitoxantrone Hydrochloride Liposome Injection Combined With Capecitabine Versus Capecitabine Monotherapy in Patients With Recurrent Metastatic Nasopharyngeal Carcinoma Who Failed Platinum-containing Treatment",
-      "status": "NOT_YET_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "CSPC Zhongnuo Pharmaceutical (Shijiazhuang) Co., Ltd.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Recurrent Metastatic Nasopharyngeal Carcinoma"
-      ],
-      "interventions": [
-        {
-          "name": "Mitoxantrone hydrochloride liposome injection",
-          "type": "DRUG"
-        },
-        {
-          "name": "Capecitabine",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Mitoxantrone hydrochloride liposome injection",
-        "Capecitabine"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT05717764",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "CSPC Zhongnuo Pharmaceutical (Shijiazhuang) Co., Ltd.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=CSPC%20Zhongnuo%20Pharmaceutical%20%28Shijiazhuang%29%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:20Z"
-      }
-    },
-    {
-      "nct_id": "NCT06056830",
-      "title": "Positron Emission Tomography Using 64Cu-SAR-bisPSMA in Participants With High-risk Prostate Cancer Prior to Radical Prostatectomy",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Clarity Pharmaceuticals Ltd",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Prostate Cancer",
-        "Prostatic Neoplasms"
-      ],
-      "interventions": [
-        {
-          "name": "64Cu-SAR-bisPSMA",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "64Cu-SAR-bisPSMA"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06056830",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Clarity Pharmaceuticals Ltd",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Clarity%20Pharmaceuticals%20Ltd&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:20Z"
-      }
-    },
-    {
-      "nct_id": "NCT06100744",
-      "title": "A Study to Assess Adverse Events, Change in Disease Activity, and How the Drug Moves Through the Body in Children With Juvenile Psoriatic Arthritis (jPsA) Receiving Subcutaneously Injected Risankizumab or Adalimumab",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "AbbVie",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Juvenile Psoriatic Arthritis"
-      ],
-      "interventions": [
-        {
-          "name": "Adalimumab",
-          "type": "DRUG"
-        },
-        {
-          "name": "Risankizumab",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Adalimumab",
-        "Risankizumab"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06100744",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "AbbVie",
-        "ticker": "ABBV",
-        "cik": "0001551152",
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-30T20:24:40Z"
-      }
-    },
-    {
-      "nct_id": "NCT06123884",
-      "title": "BAT1308 Combined with Platinum-Based Chemotherapy± Bevacizumab for PDL1-Positive (CPS ≥1) Cervical Cancer",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE2",
-        "PHASE3"
-      ],
-      "sponsor": "Bio-Thera Solutions",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Cervical Cancer"
-      ],
-      "interventions": [
-        {
-          "name": "Recombinant humanized anti-PD-1 monoclonal antibody injection",
-          "type": "DRUG"
-        },
-        {
-          "name": "Cisplatin",
-          "type": "DRUG"
-        },
-        {
-          "name": "Bevacizumab Injection",
-          "type": "DRUG"
-        },
-        {
-          "name": "carboplatin",
-          "type": "DRUG"
-        },
-        {
-          "name": "Paclitaxel for Injection",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Recombinant humanized anti-PD-1 monoclonal antibody injection",
-        "Cisplatin",
-        "Bevacizumab Injection",
-        "carboplatin",
-        "Paclitaxel for Injection"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06123884",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Bio-Thera Solutions",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Bio-Thera%20Solutions&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:20Z"
-      }
-    },
-    {
-      "nct_id": "NCT06196736",
-      "title": "A Study to Evaluate 9MW2821 Versus Chemotherapy in Subjects With Previously Treated Locally Advanced or Metastatic Urothelial Cancer",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Mabwell (Shanghai) Bioscience Co., Ltd.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Advanced Urothelial Carcinoma"
-      ],
-      "interventions": [
-        {
-          "name": "9MW2821",
-          "type": "DRUG"
-        },
-        {
-          "name": "Chemotherapy",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "9MW2821",
-        "Chemotherapy"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06196736",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Mabwell (Shanghai) Bioscience Co., Ltd.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Mabwell%20%28Shanghai%29%20Bioscience%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:21Z"
-      }
-    },
-    {
-      "nct_id": "NCT06469879",
-      "title": "A Clinical Study of TQB2450 Combined With Anlotinib in Limited-Stage Small Cell Lung Cancer Patients",
-      "status": "UNKNOWN",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Small Cell Lung Cancer Limited Stage"
-      ],
-      "interventions": [
-        {
-          "name": "TQB2450+Anlotinib",
-          "type": "DRUG"
-        },
-        {
-          "name": "TQB2450 placebo + Anlotinib placebo",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "TQB2450+Anlotinib",
-        "TQB2450 placebo + Anlotinib placebo"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06469879",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Chia%20Tai%20Tianqing%20Pharmaceutical%20Group%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-30T20:24:55Z"
-      }
-    },
-    {
-      "nct_id": "NCT06470373",
-      "title": "A Phase 3 Clinical Trial to Compare RBS-001 to Eylea® in Subjects With Neovascular Age-Related Macular Degeneration",
-      "status": "NOT_YET_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Rophibio, Inc.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Neovascular Age-related Macular Degeneration (nAMD)"
-      ],
-      "interventions": [
-        {
-          "name": "RBS-001 Solution for intravitreal injection",
-          "type": "DRUG"
-        },
-        {
-          "name": "Eylea® Solution for intravitreal injection",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "RBS-001 Solution for intravitreal injection",
-        "Eylea® Solution for intravitreal injection"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06470373",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Rophibio, Inc.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Rophibio%2C%20Inc.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:22Z"
-      }
-    },
-    {
-      "nct_id": "NCT06742190",
-      "title": "A Study to Assess the Efficacy and Safety of Empasiprubart Versus IVIg in Adults With Multifocal Motor Neuropathy",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "argenx",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Multifocal Motor Neuropathy (MMN)",
-        "MMN"
-      ],
-      "interventions": [
-        {
-          "name": "Empasiprubart",
-          "type": "BIOLOGICAL"
-        },
-        {
-          "name": "IVIG (Intravenous Immunoglobulin)",
-          "type": "BIOLOGICAL"
-        },
-        {
-          "name": "Empasiprubart-placebo",
-          "type": "OTHER"
-        },
-        {
-          "name": "IVIg-placebo",
-          "type": "OTHER"
-        }
-      ],
-      "drug_names": [
-        "Empasiprubart",
-        "IVIG (Intravenous Immunoglobulin)"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06742190",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "argenx",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=argenx&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-30T20:25:12Z"
-      }
-    },
-    {
-      "nct_id": "NCT06922045",
-      "title": "Phase III Clinical Trial of STSP-0601 for Injection in Hemophilia Patients",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Jiangsu BioJeTay Biotechnology Co., Ltd.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Hemophilia"
-      ],
-      "interventions": [
-        {
-          "name": "STSP-0601 for Injection",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "STSP-0601 for Injection"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06922045",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Jiangsu BioJeTay Biotechnology Co., Ltd.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20BioJeTay%20Biotechnology%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:21Z"
-      }
-    },
-    {
-      "nct_id": "NCT06994507",
-      "title": "GM1 Prophylaxis for Nab-paclitaxel-associated Chemotherapy-induced Peripheral Neuropathy (CIPN) in Patients With Breast Cancer",
-      "status": "RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Qilu Pharmaceutical Co., Ltd.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Chemotherapy-induced Peripheral Neuropathy (CIPN)"
-      ],
-      "interventions": [
-        {
-          "name": "GM1",
-          "type": "DRUG"
-        },
-        {
-          "name": "Placebo",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "GM1",
-        "Placebo"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06994507",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Qilu Pharmaceutical Co., Ltd.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Qilu%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-30T20:25:04Z"
-      }
-    },
-    {
-      "nct_id": "NCT07021976",
-      "title": "A Phase III Trial of HRS-1893 in Patients With Obstructive Hypertrophic Cardiomyopathy",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Shandong Suncadia Medicine Co., Ltd.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Obstructive Hypertrophic Cardiomyopathy"
-      ],
-      "interventions": [
-        {
-          "name": "HRS-1893 Tablets",
-          "type": "DRUG"
-        },
-        {
-          "name": "HRS-1893 Placebo Tablets",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "HRS-1893 Tablets",
-        "HRS-1893 Placebo Tablets"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07021976",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Shandong Suncadia Medicine Co., Ltd.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shandong%20Suncadia%20Medicine%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-30T20:25:10Z"
-      }
-    },
-    {
-      "nct_id": "NCT04824092",
-      "title": "Tafasitamab + Lenalidomide + R-CHOP Versus R-CHOP in Newly Diagnosed High-intermediate and High Risk DLBCL Patients",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Incyte Corporation",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-01",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Diffuse Large B-cell Lymphoma"
-      ],
-      "interventions": [
-        {
-          "name": "Tafasitamab",
-          "type": "DRUG"
-        },
-        {
-          "name": "Lenalidomide",
-          "type": "DRUG"
-        },
-        {
-          "name": "Rituximab",
-          "type": "DRUG"
-        },
-        {
-          "name": "Cyclophosphamide",
-          "type": "DRUG"
-        },
-        {
-          "name": "Doxorubicin",
-          "type": "DRUG"
-        },
-        {
-          "name": "Vincristine",
-          "type": "DRUG"
-        },
-        {
-          "name": "Prednisone",
-          "type": "DRUG"
-        },
-        {
-          "name": "Tafasitamab placebo",
-          "type": "DRUG"
-        },
-        {
-          "name": "Lenalidomide placebo",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Tafasitamab",
-        "Lenalidomide",
-        "Rituximab",
-        "Cyclophosphamide",
-        "Doxorubicin",
-        "Vincristine",
-        "Prednisone",
-        "Tafasitamab placebo",
-        "Lenalidomide placebo"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT04824092",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Incyte Corporation",
-        "ticker": "INCY",
-        "cik": "0000879169",
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879169&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-30T20:24:58Z"
-      }
-    },
-    {
-      "nct_id": "NCT06118255",
-      "title": "A Study to Evaluate Safety, Tolerability, and Pharmacokinetics of Fenfluramine (Hydrochloride) in Infants 1 Year to Less Than 2 Years of Age With Dravet Syndrome",
-      "status": "COMPLETED",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "UCB BIOSCIENCES, Inc.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-01",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "Dravet Syndrome"
-      ],
-      "interventions": [
-        {
-          "name": "fenfluramine",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "fenfluramine"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06118255",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "UCB BIOSCIENCES, Inc.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=UCB%20BIOSCIENCES%2C%20Inc.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:25Z"
-      }
-    },
-    {
-      "nct_id": "NCT06569056",
-      "title": "A Trial of HRS-8427 in the Treatment of Adults With Complicated Urinary Tract Infection, Including Acute Pyelonephritis",
-      "status": "COMPLETED",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Jiangsu HengRui Medicine Co., Ltd.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-01",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "Complicated Urinary Tract Infection(cUTI), Including Acute Pyelonephritis(AP)"
-      ],
-      "interventions": [
-        {
-          "name": "HRS-8427",
-          "type": "DRUG"
-        },
-        {
-          "name": "Imipenem and Cilastatin Sodium",
-          "type": "DRUG"
-        },
-        {
-          "name": "HRS-8427 placebo",
-          "type": "DRUG"
-        },
-        {
-          "name": "Imipenem and Cilastatin Sodium placebo",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "HRS-8427",
-        "Imipenem and Cilastatin Sodium",
-        "HRS-8427 placebo",
-        "Imipenem and Cilastatin Sodium placebo"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06569056",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Jiangsu HengRui Medicine Co., Ltd.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20HengRui%20Medicine%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-30T20:24:59Z"
-      }
-    },
-    {
-      "nct_id": "NCT06606093",
-      "title": "Evaluate the Efficacy and Safety of DWP16001 in Type 2 Diabetic Nephropathy with Moderate Renal Impairment Patients",
-      "status": "NOT_YET_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Daewoong Pharmaceutical Co. LTD.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-01",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Type 2 Diabetic Nephropathy"
-      ],
-      "interventions": [
-        {
-          "name": "DWP16001 Placebo",
-          "type": "DRUG"
-        },
-        {
-          "name": "DWP16001 0.3mg",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "DWP16001 Placebo",
-        "DWP16001 0.3mg"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06606093",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Daewoong Pharmaceutical Co. LTD.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Daewoong%20Pharmaceutical%20Co.%20LTD.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-28T16:01:20Z"
-      }
-    },
-    {
-      "nct_id": "NCT06556368",
-      "title": "A Study to Evaluate the Efficacy and Safety of Tarcocimab Tedromer and Tabirafusp Tedromer Compared to Aflibercept in Participants With Neovascular (Wet) Age-related Macular Degeneration (wAMD) - DAYBREAK",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Kodiak Sciences Inc",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-02",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "Wet Age-related Macular Degeneration"
-      ],
-      "interventions": [
-        {
-          "name": "Tarcocimab tedromer",
-          "type": "DRUG"
-        },
-        {
-          "name": "Tabirafusp tedromer",
-          "type": "DRUG"
-        },
-        {
-          "name": "Aflibercept",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Tarcocimab tedromer",
-        "Tabirafusp tedromer",
-        "Aflibercept"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06556368",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Kodiak Sciences Inc",
-        "ticker": "KOD",
-        "cik": "0001468748",
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468748&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-27T18:48:38Z"
-      }
-    },
     {
       "nct_id": "NCT05132075",
       "title": "Study of JDQ443 in Comparison With Docetaxel in Participants With Locally Advanced or Metastatic KRAS G12C Mutant Non-small Cell Lung Cancer",
@@ -3211,14 +2300,14 @@
     {
       "nct_id": "NCT06534892",
       "title": "An Extension and Crossover Vaccination Study on the Immune Response and Safety of a Vaccine Against Respiratory Syncytial Virus Given to Adults 60 Years of Age and Above Who Participated in RSV OA=ADJ-006 Study",
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "phases": [
         "PHASE3"
       ],
       "sponsor": "GlaxoSmithKline",
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-09-30",
-      "primary_completion_date_type": "ESTIMATED",
+      "primary_completion_date_type": "ACTUAL",
       "window": "lookback",
       "conditions": [
         "Respiratory Syncytial Virus Infections"
@@ -4951,49 +4040,6 @@
       }
     },
     {
-      "nct_id": "NCT05702034",
-      "title": "A Study of Milvexian in Participants After an Acute Ischemic Stroke or High-Risk Transient Ischemic Attack- LIBREXIA-STROKE",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Janssen Research & Development, LLC",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-10-15",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Ischemic Stroke; Ischemic Attack, Transient"
-      ],
-      "interventions": [
-        {
-          "name": "Milvexian",
-          "type": "DRUG"
-        },
-        {
-          "name": "Placebo",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Milvexian",
-        "Placebo"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT05702034",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Janssen Research & Development, LLC",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Janssen%20Research%20%26%20Development%2C%20LLC&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-27T18:48:37Z"
-      }
-    },
-    {
       "nct_id": "NCT05900141",
       "title": "An Open Label Extension (OLE) Study to Evaluate Long-term Safety and Tolerability of Pelacarsen (TQJ230)",
       "status": "TERMINATED",
@@ -5159,90 +4205,6 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Han%20Xu%2C%20M.D.%2C%20Ph.D.%2C%20FAPCR%2C%20Medical%20Director%2C%2C%20IRB%20Chair&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-11-30T20:24:58Z"
-      }
-    },
-    {
-      "nct_id": "NCT05617677",
-      "title": "A Study to Assess Effectiveness and Safety of Deucravacitinib Compared With Placebo in Participants With Active Systemic Lupus Erythematosus (SLE)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Bristol-Myers Squibb",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-10-19",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Systemic Lupus Erythematosus"
-      ],
-      "interventions": [
-        {
-          "name": "Deucravacitinib",
-          "type": "DRUG"
-        },
-        {
-          "name": "Placebo",
-          "type": "OTHER"
-        }
-      ],
-      "drug_names": [
-        "Deucravacitinib"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT05617677",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Bristol-Myers Squibb",
-        "ticker": "BMY",
-        "cik": "0000014272",
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-30T20:24:54Z"
-      }
-    },
-    {
-      "nct_id": "NCT05620407",
-      "title": "A Study to Evaluate Effectiveness and Safety of Deucravacitinib (BMS-986165) Compared With Placebo in Participants With Active Systemic Lupus Erythematosus",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Bristol-Myers Squibb",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-10-19",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Systemic Lupus Erythematosus"
-      ],
-      "interventions": [
-        {
-          "name": "Deucravacitinib",
-          "type": "DRUG"
-        },
-        {
-          "name": "Placebo",
-          "type": "OTHER"
-        }
-      ],
-      "drug_names": [
-        "Deucravacitinib"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT05620407",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Bristol-Myers Squibb",
-        "ticker": "BMY",
-        "cik": "0000014272",
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-30T20:24:54Z"
       }
     },
     {
@@ -5492,6 +4454,133 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875045&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-11-30T20:24:52Z"
+      }
+    },
+    {
+      "nct_id": "NCT05617677",
+      "title": "A Study to Assess Effectiveness and Safety of Deucravacitinib Compared With Placebo in Participants With Active Systemic Lupus Erythematosus (SLE)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Bristol-Myers Squibb",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-10-21",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Systemic Lupus Erythematosus"
+      ],
+      "interventions": [
+        {
+          "name": "Deucravacitinib",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "OTHER"
+        }
+      ],
+      "drug_names": [
+        "Deucravacitinib"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05617677",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Bristol-Myers Squibb",
+        "ticker": "BMY",
+        "cik": "0000014272",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-11-30T20:24:54Z"
+      }
+    },
+    {
+      "nct_id": "NCT05620407",
+      "title": "A Study to Evaluate Effectiveness and Safety of Deucravacitinib (BMS-986165) Compared With Placebo in Participants With Active Systemic Lupus Erythematosus",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Bristol-Myers Squibb",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-10-21",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Systemic Lupus Erythematosus"
+      ],
+      "interventions": [
+        {
+          "name": "Deucravacitinib",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "OTHER"
+        }
+      ],
+      "drug_names": [
+        "Deucravacitinib"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05620407",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Bristol-Myers Squibb",
+        "ticker": "BMY",
+        "cik": "0000014272",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-11-30T20:24:54Z"
+      }
+    },
+    {
+      "nct_id": "NCT05702034",
+      "title": "A Study of Milvexian in Participants After an Acute Ischemic Stroke or High-Risk Transient Ischemic Attack- LIBREXIA-STROKE",
+      "status": "COMPLETED",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Janssen Research & Development, LLC",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-10-21",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Ischemic Stroke; Ischemic Attack, Transient"
+      ],
+      "interventions": [
+        {
+          "name": "Milvexian",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Milvexian",
+        "Placebo"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05702034",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Janssen Research & Development, LLC",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Janssen%20Research%20%26%20Development%2C%20LLC&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-11-27T18:48:37Z"
       }
     },
     {
@@ -7008,54 +6097,6 @@
       }
     },
     {
-      "nct_id": "NCT05050942",
-      "title": "A Trial to Assess Efficacy and Safety of Octreotide Subcutaneous Depot in Patients With GEP-NET",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Camurus AB",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-11",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Gastro-enteropancreatic Neuroendocrine Tumor"
-      ],
-      "interventions": [
-        {
-          "name": "CAM2029",
-          "type": "DRUG"
-        },
-        {
-          "name": "Octreotide LAR",
-          "type": "DRUG"
-        },
-        {
-          "name": "Lanreotide ATG",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "CAM2029",
-        "Octreotide LAR",
-        "Lanreotide ATG"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT05050942",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Camurus AB",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Camurus%20AB&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-29T16:03:44Z"
-      }
-    },
-    {
       "nct_id": "NCT05134441",
       "title": "Study to Evaluate the Efficacy, Safety, and Tolerability of IMU-838 in Patients With Relapsing Multiple Sclerosis",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -7144,7 +6185,7 @@
     {
       "nct_id": "NCT05202509",
       "title": "Cardiovascular Outcome Study to Evaluate the Effect of Obicetrapib in Patients With Cardiovascular Disease",
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "UNKNOWN",
       "phases": [
         "PHASE3"
       ],
@@ -9987,7 +9028,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Cancer"
       ],
@@ -10030,7 +9071,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "APDS"
       ],
@@ -10068,7 +9109,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Leukocyte Adhesion Deficiency"
       ],
@@ -10107,7 +9148,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Advanced Ovarian Cancer"
       ],
@@ -10146,7 +9187,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Acute Ischemic Stroke"
       ],
@@ -10188,7 +9229,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Hemophilia A"
       ],
@@ -10226,7 +9267,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Breast Cancer"
       ],
@@ -10269,7 +9310,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "HER2-positive Breast Cancer"
       ],
@@ -10312,7 +9353,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Osteoarthritis Knee Pain"
       ],
@@ -10355,7 +9396,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Hyperphosphatemia Patients on Hemodialysis"
       ],
@@ -10393,7 +9434,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-11-30",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Moderate to Severe Plaque Psoriasis"
       ],
@@ -10436,7 +9477,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Attention-Deficit/Hyperactivity Disorder"
       ],
@@ -10474,7 +9515,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "PAH",
         "Pulmonary Hypertension",
@@ -10522,7 +9563,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Chronic Stable Angina Pectoris"
       ],
@@ -10565,7 +9606,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Advanced Hepatocellular Carcinoma (HCC)"
       ],
@@ -10613,7 +9654,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Rhinitis, Allergic",
         "Rhinoconjunctivitis",
@@ -10664,7 +9705,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Relapsed/Refractory Diffuse Large B-cell Lymphoma"
       ],
@@ -10749,7 +9790,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Metastatic Breast Cancer"
       ],
@@ -10807,7 +9848,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Non-small Cell Lung Carcinoma"
       ],
@@ -10850,7 +9891,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Primary Immunodeficiency Disease"
       ],
@@ -10888,7 +9929,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Pancreatic Ductal Adenocarcinoma"
       ],
@@ -10932,7 +9973,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Acute Stroke",
         "Ischemic Stroke",
@@ -10976,7 +10017,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Platinum-resistant Ovarian Cancer",
         "Platinum-refractory Ovarian Cancer",
@@ -11035,7 +10076,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Agitation",
         "Alzheimer's Type Dementia"
@@ -11084,7 +10125,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "GEP-NET",
         "Gastroenteropancreatic Neuroendocrine Tumor",
@@ -11148,7 +10189,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Diphtheria Vaccine Adverse Reaction",
         "Tetanus Vaccine Adverse Reaction",
@@ -11205,7 +10246,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "NASH",
         "Cirrhosis, Liver"
@@ -11249,7 +10290,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Non-Small Cell Lung Cancer"
       ],
@@ -11297,7 +10338,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Fecal Incontinence"
       ],
@@ -11340,7 +10381,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Hypoxic-Ischemic Encephalopathy"
       ],
@@ -11383,7 +10424,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Breast Cancer"
       ],
@@ -11426,7 +10467,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Advanced Gastroenteropancreatic Neuroendocrine Tumor"
       ],
@@ -11469,7 +10510,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Cholangiocarcinoma"
       ],
@@ -11517,7 +10558,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Biliary Carcinoma"
       ],
@@ -11561,7 +10602,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Focal Epilepsy"
       ],
@@ -11616,7 +10657,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Essential Hypertension",
         "Type 2 Diabetes Mellitus"
@@ -11681,7 +10722,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Gastric Cancer",
         "Gastroesophageal Junction Adenocarcinoma"
@@ -11720,48 +10761,6 @@
       }
     },
     {
-      "nct_id": "NCT06269705",
-      "title": "ZILRETTA in Subjects With Shoulder Osteoarthritis",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Pacira Pharmaceuticals, Inc",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-12",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
-      "conditions": [
-        "Glenohumeral Osteoarthritis"
-      ],
-      "interventions": [
-        {
-          "name": "ZILRETTA",
-          "type": "DRUG"
-        },
-        {
-          "name": "Placebo",
-          "type": "OTHER"
-        }
-      ],
-      "drug_names": [
-        "ZILRETTA"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06269705",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Pacira Pharmaceuticals, Inc",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Pacira%20Pharmaceuticals%2C%20Inc&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-11-27T18:48:44Z"
-      }
-    },
-    {
       "nct_id": "NCT06274801",
       "title": "Open-label Extension Study of Seralutinib in Adult Subjects With PAH (PROSERA-EXT)",
       "status": "RECRUITING",
@@ -11772,7 +10771,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Pulmonary Arterial Hypertension"
       ],
@@ -11814,7 +10813,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Acute Hereditary Angio Edema"
       ],
@@ -11856,7 +10855,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Non-small Cell Lung Cancer"
       ],
@@ -11899,7 +10898,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Binge-Eating Disorder"
       ],
@@ -11947,7 +10946,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Ureter Injury"
       ],
@@ -11985,7 +10984,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Hidradenitis Suppurativa"
       ],
@@ -12028,7 +11027,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Presbyopia"
       ],
@@ -12064,7 +11063,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Small Cell Lung Cancer"
       ],
@@ -12107,7 +11106,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Chronic Insomnia"
       ],
@@ -12150,7 +11149,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Excessive Sleepiness",
         "Shift-work Disorder"
@@ -12199,7 +11198,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Venous Leg Ulcer (VLU)"
       ],
@@ -12242,7 +11241,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Knee Osteoarthritis"
       ],
@@ -12286,7 +11285,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Ischemia-reperfusion Injury",
         "Kidney Transplant; Complications"
@@ -12330,7 +11329,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Eosinophilic Esophagitis"
       ],
@@ -12368,7 +11367,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Non-small Cell Lung Cancer"
       ],
@@ -12411,7 +11410,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Venous Leg Ulcer",
         "Venous Ulcer",
@@ -12460,7 +11459,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Non-Small Cell Lung Cancer"
       ],
@@ -12514,7 +11513,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Microvillus Inclusion Disease",
         "Congenital Disorders",
@@ -12559,7 +11558,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "NSCLC"
       ],
@@ -12612,7 +11611,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Triple-Negative Breast Cancer (TNBC)"
       ],
@@ -12660,7 +11659,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Covid 19",
         "Influenza"
@@ -12699,7 +11698,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Hereditary Angioedema (HAE)"
       ],
@@ -12742,7 +11741,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Meniere's Disease",
         "Ménière's Disease"
@@ -12781,7 +11780,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Androgenetic Alopecia",
         "AGA",
@@ -12826,7 +11825,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Bstructive Sleep Apnea (OSA) and Obesity"
       ],
@@ -12869,7 +11868,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Thyroid Associated Ophthalmopathies"
       ],
@@ -12912,7 +11911,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Subjects With Moderate-to-severe OSA and Obesity Who Are on PAP Therapy"
       ],
@@ -12955,7 +11954,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Developmental and Epileptic Encephalopathy 1"
       ],
@@ -13003,7 +12002,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Dystrophic Epidermolysis Bullosa",
         "DEB - Dystrophic Epidermolysis Bullosa",
@@ -13049,7 +12048,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Epileptic Encephalopathy",
         "SCN2A Encephalopathy"
@@ -13093,7 +12092,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "HEPATITIS C VIRUS CHRONIC INFECTION",
         "Hepatitis C, Chronic",
@@ -13139,7 +12138,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Chronic Primary Immune Thrombocytopenia (ITP)"
       ],
@@ -13177,7 +12176,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Hospital-acquired Bacterial Pneumonia (HABP)",
         "Ventilator-associated Bacterial Pneumonia (VABP)",
@@ -13224,7 +12223,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "T2DM",
         "Diabete Type 2",
@@ -13274,7 +12273,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Viral Hepatitis"
       ],
@@ -13322,7 +12321,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Chikungunya Virus Infection"
       ],
@@ -13365,7 +12364,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Atopic Dermatitis (AD)"
       ],
@@ -13408,7 +12407,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Primary Immune Thrombocytopenia (ITP)"
       ],
@@ -13447,7 +12446,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Advanced Solid Cancers"
       ],
@@ -13485,7 +12484,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Type 2 Diabetes"
       ],
@@ -13528,7 +12527,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Neovascular Age-Related Macular Degeneration (nAMD)"
       ],
@@ -13571,7 +12570,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Lung Cancer",
         "Lung Metastases"
@@ -13615,7 +12614,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Dry Eye Disease (DED)"
       ],
@@ -13661,7 +12660,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Seasonal Allergic Rhinitis (SAR)"
       ],
@@ -13704,7 +12703,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Seasonal Allergic Rhinitis"
       ],
@@ -13747,7 +12746,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Postoperative Ocular Inflammation",
         "Postoperative Ocular Pain"
@@ -13791,7 +12790,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Primary Dysmenorrhea"
       ],
@@ -13834,7 +12833,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Prostatic Neoplasms"
       ],
@@ -13882,7 +12881,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Congenital Antithrombin Deficiency"
       ],
@@ -13920,7 +12919,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Dyslipidemias"
       ],
@@ -13969,7 +12968,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Locally Advanced or Metastatic Breast Cancer"
       ],
@@ -14012,7 +13011,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Ankylosing Spondylitis"
       ],
@@ -14055,7 +13054,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Bietti Crystalline Dystrophy",
         "Inherited Retinal Diseases"
@@ -14094,7 +13093,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Major Depressive Disorder (MDD)"
       ],
@@ -14137,7 +13136,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Pneumococcal Infections"
       ],
@@ -14181,7 +13180,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Long COVID"
       ],
@@ -14234,7 +13233,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Primary Immunodeficiency Diseases (PID)"
       ],
@@ -14277,7 +13276,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Chronic Hepatitis b"
       ],
@@ -14320,7 +13319,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "T2DM"
       ],
@@ -14363,7 +13362,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "T2DM"
       ],
@@ -14406,7 +13405,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-01",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Subjects With Mild Cognitive Impairment (MCI) of AD, Alzheimer's Disease (AD) Dementia"
       ],
@@ -14479,6 +13478,48 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-11-30T20:25:02Z"
+      }
+    },
+    {
+      "nct_id": "NCT06269705",
+      "title": "ZILRETTA in Subjects With Shoulder Osteoarthritis",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Pacira Pharmaceuticals, Inc",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-04",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Glenohumeral Osteoarthritis"
+      ],
+      "interventions": [
+        {
+          "name": "ZILRETTA",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "OTHER"
+        }
+      ],
+      "drug_names": [
+        "ZILRETTA"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06269705",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Pacira Pharmaceuticals, Inc",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Pacira%20Pharmaceuticals%2C%20Inc&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-11-27T18:48:44Z"
       }
     },
     {
@@ -14878,6 +13919,284 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=GlaxoSmithKline&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-11-30T20:24:58Z"
+      }
+    },
+    {
+      "nct_id": "NCT03817502",
+      "title": "Efficacy and Safety of Cariprazine in the Treatment of Adolescent Participants (13 to 17 Years of Age) With Schizophrenia",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Gedeon Richter Plc.",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-15",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Schizophrenia"
+      ],
+      "interventions": [
+        {
+          "name": "Cariprazine",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Cariprazine",
+        "Placebo"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT03817502",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Gedeon Richter Plc.",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Gedeon%20Richter%20Plc.&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-02T04:06:49Z"
+      }
+    },
+    {
+      "nct_id": "NCT05327114",
+      "title": "Efficacy and Safety Study of Nipocalimab for Adults With Chronic Inflammatory Demyelinating Polyneuropathy (CIDP)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "sponsor": "Janssen Research & Development, LLC",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-15",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Polyradiculoneuropathy, Chronic Inflammatory Demyelinating"
+      ],
+      "interventions": [
+        {
+          "name": "Nipocalimab",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Nipocalimab",
+        "Placebo"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05327114",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Janssen Research & Development, LLC",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Janssen%20Research%20%26%20Development%2C%20LLC&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-11-27T18:48:37Z"
+      }
+    },
+    {
+      "nct_id": "NCT05678673",
+      "title": "Study of XL092 + Nivolumab vs Sunitinib in Subjects With Advanced or Metastatic Non-Clear Cell Renal Cell Carcinoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Exelixis",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-15",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Non-Clear Cell Renal Cell Carcinoma"
+      ],
+      "interventions": [
+        {
+          "name": "XL092",
+          "type": "DRUG"
+        },
+        {
+          "name": "Nivolumab",
+          "type": "DRUG"
+        },
+        {
+          "name": "Sunitinib Malate",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "XL092",
+        "Nivolumab",
+        "Sunitinib Malate"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05678673",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Exelixis",
+        "ticker": "EXEL",
+        "cik": "0000939767",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000939767&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-02T04:06:47Z"
+      }
+    },
+    {
+      "nct_id": "NCT06607627",
+      "title": "PK, PD, Safety, and Efficacy Study of Gefurulimab in Pediatric Patients With AChR+ Generalized Myasthenia Gravis",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Alexion Pharmaceuticals, Inc.",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-15",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Generalized Myasthenia Gravis",
+        "gMG"
+      ],
+      "interventions": [
+        {
+          "name": "Gefurulimab",
+          "type": "COMBINATION_PRODUCT"
+        }
+      ],
+      "drug_names": [],
+      "url": "https://clinicaltrials.gov/study/NCT06607627",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Alexion Pharmaceuticals, Inc.",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Alexion%20Pharmaceuticals%2C%20Inc.&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-11-30T20:24:46Z"
+      }
+    },
+    {
+      "nct_id": "NCT05503264",
+      "title": "A Study to Evaluate the Efficacy, Safety, Pharmacokinetics (PK), and Pharmacodynamics (PD) of Satralizumab in Participants With Anti-N-methyl-D-aspartic Acid Receptor (NMDAR) or Anti-leucine-rich Glioma-inactivated 1 (LGI1) Encephalitis",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Hoffmann-La Roche",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-16",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "NMDAR Autoimmune Encephalitis",
+        "LGI1 Autoimmune Encephalitis"
+      ],
+      "interventions": [
+        {
+          "name": "Satralizumab",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "OTHER"
+        }
+      ],
+      "drug_names": [
+        "Satralizumab"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05503264",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Hoffmann-La Roche",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Hoffmann-La%20Roche&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-11-30T20:24:58Z"
+      }
+    },
+    {
+      "nct_id": "NCT06747338",
+      "title": "A Phase III Study of KN026 in Combination With HB1801 ± Carboplatin as Neoadjuvant Treatment for Early or Locally Advanced HER2-Positive Breast Cancer",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Shanghai JMT-Bio Inc.",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-16",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Early or Locally Advanced HER2-positive Breast Cancer"
+      ],
+      "interventions": [
+        {
+          "name": "KN026",
+          "type": "DRUG"
+        },
+        {
+          "name": "HB1801",
+          "type": "DRUG"
+        },
+        {
+          "name": "Pertuzumab",
+          "type": "DRUG"
+        },
+        {
+          "name": "Trastuzumab",
+          "type": "DRUG"
+        },
+        {
+          "name": "Docetaxel",
+          "type": "DRUG"
+        },
+        {
+          "name": "Carboplatin",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "KN026",
+        "HB1801",
+        "Pertuzumab",
+        "Trastuzumab",
+        "Docetaxel",
+        "Carboplatin"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06747338",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Shanghai JMT-Bio Inc.",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20JMT-Bio%20Inc.&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-11-30T20:25:10Z"
       }
     }
   ]

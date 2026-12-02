@@ -1,16 +1,16 @@
 {
   "drug_name": "Trastuzumab",
   "slug": "trastuzumab",
-  "enriched_at": "2026-09-16T12:32:11Z",
+  "enriched_at": "2026-12-02T04:09:22Z",
   "source_trial_ids": [
-    "NCT05152147"
+    "NCT06747338"
   ],
   "sponsors": [
     {
-      "name": "Jazz Pharmaceuticals",
-      "ticker": "JAZZ",
+      "name": "Shanghai JMT-Bio Inc.",
+      "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001232524&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20JMT-Bio%20Inc.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -39,20 +39,20 @@
     "openfda_generic_names": [
       "ADO-TRASTUZUMAB EMTANSINE"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a94f5b2-b84e-4987-8ea1-c4346db5a5fa",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Gastric Neoplasms",
-    "slug": "gastric-neoplasms"
+    "raw": "Early or Locally Advanced HER2-positive Breast Cancer",
+    "slug": "early-or-locally-advanced-her2-positive-breast-cancer"
   },
   "source_trials": [
     {
-      "nct_id": "NCT05152147",
-      "title": "A Study of Zanidatamab in Combination With Chemotherapy Plus or Minus Tislelizumab in Patients With HER2-positive Advanced or Metastatic Gastric and Esophageal Cancers",
+      "nct_id": "NCT06747338",
+      "title": "A Phase III Study of KN026 in Combination With HB1801 ± Carboplatin as Neoadjuvant Treatment for Early or Locally Advanced HER2-Positive Breast Cancer",
       "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT05152147",
+      "url": "https://clinicaltrials.gov/study/NCT06747338",
       "has_results": false
     }
   ],
@@ -60,34 +60,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "42744133",
-        "title": "Biomarker-Guided Treatment Selection in Metastatic Colorectal Cancer: A Critical Review of Established and Emerging Therapies.",
-        "pubdate": "2026 Sep 15",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42744133/"
+        "pmid": "43080473",
+        "title": "Antibody-drug conjugates in colorectal cancer: target biology, resistance, and the clinical-trial landscape.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43080473/"
       },
       {
-        "pmid": "42714872",
-        "title": "Neoadjuvant Pertuzumab Biosimilar HLX11 Versus Reference Pertuzumab for Early-stage or Locally Advanced Breast Cancer: A phase 3 Equivalence Trial.",
-        "pubdate": "2026 Sep 9",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42714872/"
+        "pmid": "43051904",
+        "title": "Cancer Genomic Medicine in Japan: Current Status and Future Perspectives.",
+        "pubdate": "2026 Nov 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43051904/"
       },
       {
-        "pmid": "42690668",
-        "title": "Neoadjuvant Anbenitamab and HB1801 in ERBB2-Positive Breast Cancer: A Phase 3 Randomized Clinical Trial.",
-        "pubdate": "2026 Sep 3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42690668/"
+        "pmid": "42995001",
+        "title": "Zanidatamab in the treatment of esophagogastric adenocarcinoma.",
+        "pubdate": "2026 Nov 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42995001/"
       },
       {
-        "pmid": "42682104",
-        "title": "DESTINY-Lung06: trastuzumab deruxtecan and pembrolizumab as first-line treatment for HER2-overexpressing, PD-L1 TPS <50% NSCLC.",
-        "pubdate": "2026 Sep 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42682104/"
+        "pmid": "42994133",
+        "title": "2026 Key European Guideline Changes for Metastatic Breast Cancer and Their Impact on Practice-Commentary Based on a Virtual Focus Group.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42994133/"
       },
       {
-        "pmid": "42658187",
-        "title": "A Phase 2 Basket Trial of Ado-Trastuzumab Emtansine for Patients with HER2 Amplified Cancers: A Non-Randomized Clinical Trial.",
-        "pubdate": "2026 Aug 27",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42658187/"
+        "pmid": "42992631",
+        "title": "Treatment outcomes of tucatinib in combination with trastuzumab and pertuzumab as a maintenance therapy for people with HER2+ metastatic breast cancer: a plain language summary of findings from HER2CLIMB-05.",
+        "pubdate": "2026 Nov 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42992631/"
       }
     ]
   },

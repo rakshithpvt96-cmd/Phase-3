@@ -1,16 +1,16 @@
 {
   "drug_name": "Nivolumab",
   "slug": "nivolumab",
-  "enriched_at": "2026-11-14T14:19:43Z",
+  "enriched_at": "2026-12-02T04:08:22Z",
   "source_trial_ids": [
-    "NCT05568095"
+    "NCT05678673"
   ],
   "sponsors": [
     {
-      "name": "Arcus Biosciences, Inc.",
-      "ticker": "RCUS",
+      "name": "Exelixis",
+      "ticker": "EXEL",
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001724521&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000939767&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -44,15 +44,15 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Advanced Upper Gastrointestinal Tract Adenocarcinoma",
-    "slug": "advanced-upper-gastrointestinal-tract-adenocarcinoma"
+    "raw": "Non-Clear Cell Renal Cell Carcinoma",
+    "slug": "non-clear-cell-renal-cell-carcinoma"
   },
   "source_trials": [
     {
-      "nct_id": "NCT05568095",
-      "title": "A Clinical Trial of a New Combination Treatment, Domvanalimab and Zimberelimab, Plus Chemotherapy, for People With an Upper Gastrointestinal Tract Cancer That Cannot be Removed With Surgery That Has Spread to Other Parts of the Body",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT05568095",
+      "nct_id": "NCT05678673",
+      "title": "Study of XL092 + Nivolumab vs Sunitinib in Subjects With Advanced or Metastatic Non-Clear Cell Renal Cell Carcinoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05678673",
       "has_results": false
     }
   ],
@@ -60,34 +60,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43018951",
-        "title": "Perioperative immunotherapy in muscle-invasive bladder cancer: a narrative review of neoadjuvant, adjuvant, and antibody-drug conjugate-based strategies.",
-        "pubdate": "2026 Nov 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43018951/"
+        "pmid": "43105172",
+        "title": "Dual immune checkpoint blockade in advanced well-differentiated neuroendocrine tumors, a phase II clinical trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43105172/"
       },
       {
-        "pmid": "42995590",
-        "title": "Early thyroid-stimulating hormone dynamics as an independent predictor of immune-related hypothyroidism during nivolumab therapy.",
-        "pubdate": "2026 Nov 6",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42995590/"
+        "pmid": "43085380",
+        "title": "Population characteristics and induction treatment outcomes of patients with metastatic clear-cell renal cell carcinoma treated with ipilimumab plus nivolumab (A031704/PDIGREE): an adaptive, randomised, open-label, phase 3 trial.",
+        "pubdate": "2026 Nov 25",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43085380/"
       },
       {
-        "pmid": "42931855",
-        "title": "FGFR2b as a Therapeutic Biomarker in Gastric Cancer: Lessons from Bemarituzumab and Implications for Next-Generation Targeted Therapy.",
-        "pubdate": "2026 Oct 26",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42931855/"
+        "pmid": "43079417",
+        "title": "Clinical characteristics and management of nivolumab-induced hypophysitis: retrospective analysis based on case reports.",
+        "pubdate": "2026 Sep 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43079417/"
       },
       {
-        "pmid": "42926136",
-        "title": "Relatlimab plus nivolumab versus nivolumab for advanced melanoma: 5-year survival and biomarker analyses of the phase 3 RELATIVITY-047 trial.",
-        "pubdate": "2026 Oct 24",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42926136/"
+        "pmid": "43057628",
+        "title": "Nivolumab Plus Ipilimumab as First-Line Treatment for Patients With Metastatic Non-Small Cell Lung Cancer: Final, 7.5-Year Outcomes From CheckMate 227.",
+        "pubdate": "2026 Nov 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43057628/"
       },
       {
-        "pmid": "42885719",
-        "title": "WIN-MTB-2024002 - WIN International Molecular Tumor Board: A 52-year-old female with unmeasurable Stage IIIc colon cancer.",
-        "pubdate": "2026 Oct 16",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42885719/"
+        "pmid": "43047908",
+        "title": "A phase II basket trial of dual anti-CTLA-4 and anti-PD-1 blockade in rare tumors (DART) SWOG S1609: the small bowel tumor cohort.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43047908/"
       }
     ]
   },

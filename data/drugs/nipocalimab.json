@@ -1,0 +1,120 @@
+{
+  "drug_name": "Nipocalimab",
+  "slug": "nipocalimab",
+  "enriched_at": "2026-12-02T04:08:13Z",
+  "source_trial_ids": [
+    "NCT05327114"
+  ],
+  "sponsors": [
+    {
+      "name": "Janssen Research & Development, LLC",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Janssen%20Research%20%26%20Development%2C%20LLC&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2712693",
+      "generic_name": "nipocalimab",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4594310",
+    "target_chembl_id": "CHEMBL5966",
+    "target_name": "IgG receptor FcRn large subunit p51",
+    "mechanism_of_action_chembl": "IgG receptor FcRn large subunit p51 antagonist"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Nipocalimab-aahu is a human IgG1 monoclonal antibody that binds to neonatal Fc receptor (FcRn), resulting in the reduction of circulating IgG levels.",
+    "pharmacokinetics": "12.3 Pharmacokinetics Nipocalimab-aahu exhibits nonlinear pharmacokinetics. Following a single intravenous infusion of IMAAVY at doses ranging from 0.3 to 60 mg/kg (4 times the recommended maintenance dosage for gMG) in healthy participants, C max of nipocalimab-aahu increased in a dose-proportional manner while AUC increased in a greater than dose-proportional manner. Distribution Mean volume of distribution of nipocalimab-aahu is 2.67 L. Metabolism Nipocalimab-aahu is expected to be degraded by proteolytic enzymes into small peptides and amino acids. Elimination Nipocalimab-aahu exhibits concentration-dependent pharmacokinetics. After a single intravenous administration of 15 mg/kg nipocalimab-aahu, the mean clearance is 0.0627 L/h and half-life is 29.3 hours. Specific Populations Age, Sex, and Race The pharmacokinetics of nipocalimab-aahu were not affected by age, sex, or race based on a population pharmacokinetics analysis. Pediatric Patients gMG Following the recommended intravenous doses of IMAAVY in pediatric patients 12 to 16 years of age with gMG (N=7), the observed steady-state serum nipocalimab-aahu concentrations were within the range of those observed for adult patients with gMG [see Use in Specific Populations (8.4) ] . wAIHA Steady-state serum concentrations are predicted to be similar between adults and pediatric patients 12 to <18 years of age with wAIHA [see Use in Specific Populations (8.4) ] . Patients with Renal Impairment No dedicated pharmacokinetic study has been conducted in patients with renal impairment. Renal impairment is not expected to affect the pharmacokinetics of nipocalimab-aahu. Based on a population pharmacokinetic analysis, which included participants with mild to severe renal impairment (estimated glomerular filtration rate [eGFR] 22-204 mL/min/1.73 m 2 ), renal function had no clinically significant effect on nipocalimab-aahu clearance. No dose adjustment is required in patients with renal impairment. Patients with Hepatic Impairment No dedicated pharmacokinetic study has been performed in patients with hepatic impairment. Nipocalimab-aahu is not metabolized by cytochrome P450 enzymes, and hepatic impairment is not expected to affect the pharmacokinetics of nipocalimab-aahu. Based on a population pharmacokinetic analysis, which included participants with mild to moderate hepatic impairment, there was no clinically significant effect on nipocalimab-aahu clearance. No dose adjustment is required in patients with hepatic impairment. Drug Interactions with Other Drugs or Biological Products IgG-Based Monoclonal Antibodies Nipocalimab-aahu decreases concentrations of compounds that bind to the human FcRn, including IgG based monoclonal antibodies. Cytochrome P450 Enzymes Nipocalimab-aahu is not metabolized by cytochrome P450 enzymes; therefore, interactions with concomitant medications that are substrates, inducers, or inhibitors of cytochrome P450 enzymes are unlikely.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE IMAAVY is a neonatal Fc receptor blocker indicated for the treatment of: generalized myasthenia gravis (gMG) in adult and pediatric patients 12 years of age and older who are anti-acetylcholine receptor (AChR) or anti-muscle-specific tyrosine kinase (MuSK) antibody positive. ( 1.1 ) warm autoimmune hemolytic anemia (wAIHA) in adult and pediatric patients 12 years of age and older currently or previously treated with corticosteroids. ( 1.2 ) 1.1 Generalized Myasthenia Gravis (gMG) IMAAVY is indicated for the treatment of generalized myasthenia gravis (gMG) in adult and pediatric patients 12 years of age and older who are anti-acetylcholine receptor (AChR) or anti-muscle-specific tyrosine kinase (MuSK) antibody positive. 1.2 Warm Autoimmune Hemolytic Anemia (wAIHA) IMAAVY is indicated for the treatment of warm autoimmune hemolytic anemia (wAIHA) in adult and pediatric patients 12 years of age and older currently or previously treated with corticosteroids.",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "IMAAVY"
+    ],
+    "openfda_generic_names": [
+      "NIPOCALIMAB-AAHU"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8886274c-f2b2-48af-85c1-2f90bfe304b8",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Polyradiculoneuropathy, Chronic Inflammatory Demyelinating",
+    "slug": "polyradiculoneuropathy-chronic-inflammatory-demyelinating"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05327114",
+      "title": "Efficacy and Safety Study of Nipocalimab for Adults With Chronic Inflammatory Demyelinating Polyneuropathy (CIDP)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05327114",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42989727",
+        "title": "Update on biologics in SLE.",
+        "pubdate": "2026 Nov 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42989727/"
+      },
+      {
+        "pmid": "42726505",
+        "title": "Nipocalimab Phase 3 Dose Selection for Severe Hemolytic Disease of the Fetus and Newborn.",
+        "pubdate": "2026 Sep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42726505/"
+      },
+      {
+        "pmid": "42675831",
+        "title": "Efficacy of nipocalimab in patients with moderate-to-severe ocular symptoms of generalized myasthenia gravis in the phase 3 Vivacity-MG3 study.",
+        "pubdate": "2026 Sep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42675831/"
+      },
+      {
+        "pmid": "42449965",
+        "title": "From Molecular Pathophysiology to Clinical Trial Design in Sjögren's Disease: A Three-Axis Framework.",
+        "pubdate": "2026 Jun 24",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42449965/"
+      },
+      {
+        "pmid": "42421405",
+        "title": "Efficacy and Safety of Nipocalimab in Adults With Generalised Myasthenia Gravis: An Asian Subgroup Analysis of the Vivacity-MG3 Study.",
+        "pubdate": "2026 Jul",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42421405/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "ROZANOLIXIZUMAB",
+        "chembl_id": "CHEMBL4297820",
+        "reason": "same target: IgG receptor FcRn large subunit p51"
+      },
+      {
+        "name": "EFGARTIGIMOD ALFA",
+        "chembl_id": "CHEMBL4297551",
+        "reason": "same target: IgG receptor FcRn large subunit p51"
+      },
+      {
+        "name": "BATOCLIMAB",
+        "chembl_id": "CHEMBL4650514",
+        "reason": "same target: IgG receptor FcRn large subunit p51"
+      },
+      {
+        "name": "ORILANOLIMAB",
+        "chembl_id": "CHEMBL4298117",
+        "reason": "same target: IgG receptor FcRn large subunit p51"
+      }
+    ]
+  }
+}

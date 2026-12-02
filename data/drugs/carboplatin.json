@@ -1,25 +1,18 @@
 {
   "drug_name": "Carboplatin",
   "slug": "carboplatin",
-  "enriched_at": "2026-11-26T17:35:57Z",
+  "enriched_at": "2026-12-02T04:07:13Z",
   "source_trial_ids": [
     "NCT03981796",
     "NCT04129502",
     "NCT04634877",
     "NCT05116462",
     "NCT05654454",
-    "NCT06123884",
     "NCT06151574",
-    "NCT06687369",
+    "NCT06747338",
     "NCT06754644"
   ],
   "sponsors": [
-    {
-      "name": "Bio-Thera Solutions",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Bio-Thera%20Solutions&type=10-K&dateb=&owner=include&count=40"
-    },
     {
       "name": "Boehringer Ingelheim",
       "ticker": null,
@@ -51,6 +44,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Qilu%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "Shanghai JMT-Bio Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20JMT-Bio%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Takeda",
       "ticker": null,
       "market_cap_display": null,
@@ -61,12 +60,6 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Tesaro%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "mAbxience Research S.L.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=mAbxience%20Research%20S.L.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -106,8 +99,8 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Non Squamous Non Small Cell Lung Cancer",
-    "slug": "non-squamous-non-small-cell-lung-cancer"
+    "raw": "Advanced/Metastatic Non-Small Cell Lung Cancer (NSCLC)",
+    "slug": "advanced-metastatic-non-small-cell-lung-cancer-nsclc"
   },
   "source_trials": [
     {
@@ -146,13 +139,6 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT06123884",
-      "title": "BAT1308 Combined with Platinum-Based Chemotherapy± Bevacizumab for PDL1-Positive (CPS ≥1) Cervical Cancer",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06123884",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT06151574",
       "title": "Beamion LUNG-2: A Study to Test Whether Zongertinib (BI 1810631) Helps People With Advanced Non-small Cell Lung Cancer With HER2 Mutations Compared With Standard Treatment",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -160,10 +146,10 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT06687369",
-      "title": "A Study to Compare Pharmacokinetics, Efficacy, Safety, and Immunogenicity of MB12 (Proposed Pembrolizumab Biosimilar) to Keytruda® in Non-small Cell Lung Cancer (BENITO Study)",
+      "nct_id": "NCT06747338",
+      "title": "A Phase III Study of KN026 in Combination With HB1801 ± Carboplatin as Neoadjuvant Treatment for Early or Locally Advanced HER2-Positive Breast Cancer",
       "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06687369",
+      "url": "https://clinicaltrials.gov/study/NCT06747338",
       "has_results": false
     },
     {
@@ -178,6 +164,24 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43115743",
+        "title": "Management of unilateral retinoblastoma. Results of the second study of GALOP (Grupo America Latina de Oncologia Pediatrica).",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43115743/"
+      },
+      {
+        "pmid": "43109635",
+        "title": "Practice variation in renal function assessment for anticancer drug therapy: a cross-specialty survey across Japan Clinical Oncology Group Institutions.",
+        "pubdate": "2026 Nov 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43109635/"
+      },
+      {
+        "pmid": "43101000",
+        "title": "Efficacy and safety of neoadjuvant camrelizumab plus albumin-bound paclitaxel and carboplatin in stage II-IIIB lung squamous cell carcinoma: a single-arm, single-center, phase II trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43101000/"
+      },
+      {
         "pmid": "43078700",
         "title": "Variability in carboplatin dosing according to different equations for estimating renal function.",
         "pubdate": "2026 Nov 24",
@@ -188,24 +192,6 @@
         "title": "Phase IB trial of the BMI-1 inhibitor unesbulin plus neoadjuvant paclitaxel-carboplatin in advanced ovarian cancer.",
         "pubdate": "2026 Aug 25",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43058872/"
-      },
-      {
-        "pmid": "43040603",
-        "title": "Quality of Life Outcomes From the Phase 3 Study of Atezolizumab + Bevacizumab and Chemotherapy (ATTLAS, KCSG-LU19-04) in EGFR/ALK-Mutated Non-Small-Cell Lung Cancer.",
-        "pubdate": "2026 Nov",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43040603/"
-      },
-      {
-        "pmid": "43018983",
-        "title": "Perioperative Camrelizumab Plus Chemotherapy in Locally Advanced Head and Neck Squamous Cell Carcinoma: A Randomized Clinical Trial.",
-        "pubdate": "2026 Nov 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43018983/"
-      },
-      {
-        "pmid": "42986615",
-        "title": "HB0025 With Chemotherapy for Advanced Non-Small Cell Lung Cancer: A Phase 2 Nonrandomized Clinical Trial.",
-        "pubdate": "2026 Nov 5",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42986615/"
       }
     ]
   },

@@ -1,9 +1,9 @@
 {
   "drug_name": "HB1801",
   "slug": "hb1801",
-  "enriched_at": "2026-09-28T15:47:02Z",
+  "enriched_at": "2026-12-02T04:07:32Z",
   "source_trial_ids": [
-    "NCT06319313"
+    "NCT06747338"
   ],
   "sponsors": [
     {
@@ -46,15 +46,15 @@
     }
   },
   "condition": {
-    "raw": "Squamous Cell Non-small Cell Lung Cancer",
-    "slug": "squamous-cell-non-small-cell-lung-cancer"
+    "raw": "Early or Locally Advanced HER2-positive Breast Cancer",
+    "slug": "early-or-locally-advanced-her2-positive-breast-cancer"
   },
   "source_trials": [
     {
-      "nct_id": "NCT06319313",
-      "title": "Efficacy and Safety of JMT101 Combined Wth Docetaxel / HB1801 in Patients With Squamous Cell Non-Small Cell Lung Cancer",
-      "status": "NOT_YET_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06319313",
+      "nct_id": "NCT06747338",
+      "title": "A Phase III Study of KN026 in Combination With HB1801 ± Carboplatin as Neoadjuvant Treatment for Early or Locally Advanced HER2-Positive Breast Cancer",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06747338",
       "has_results": false
     }
   ],
@@ -62,9 +62,15 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "42929681",
+        "title": "Anbenitamab plus HB1801 for HER2-Positive Advanced Breast Cancer.",
+        "pubdate": "2026 Nov 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42929681/"
+      },
+      {
         "pmid": "42690668",
         "title": "Neoadjuvant Anbenitamab and HB1801 in ERBB2-Positive Breast Cancer: A Phase 3 Randomized Clinical Trial.",
-        "pubdate": "2026 Sep 3",
+        "pubdate": "2026 Nov 1",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42690668/"
       }
     ]
