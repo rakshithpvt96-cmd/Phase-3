@@ -1,7 +1,7 @@
 {
   "drug_name": "Placebo",
   "slug": "placebo",
-  "enriched_at": "2026-12-02T04:08:41Z",
+  "enriched_at": "2026-12-03T08:48:33Z",
   "source_trial_ids": [
     "NCT02914535",
     "NCT03767244",
@@ -23,7 +23,6 @@
     "NCT05431179",
     "NCT05500222",
     "NCT05531565",
-    "NCT05636176",
     "NCT05653349",
     "NCT05677451",
     "NCT05702034",
@@ -75,6 +74,7 @@
     "NCT07265284",
     "NCT07279194",
     "NCT07300839",
+    "NCT07363720",
     "NCT07365826",
     "NCT07392125",
     "NCT07435428",
@@ -382,6 +382,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Suven%20Life%20Sciences%20Limited&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "Takeda",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Takeda&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Teva Branded Pharmaceutical Products R&D LLC",
       "ticker": null,
       "market_cap_display": null,
@@ -461,8 +467,8 @@
     }
   },
   "condition": {
-    "raw": "Heart Failure",
-    "slug": "heart-failure"
+    "raw": "Sleep Wake Disorders",
+    "slug": "sleep-wake-disorders"
   },
   "source_trials": [
     {
@@ -603,13 +609,6 @@
       "title": "A 2-Part Study to Learn Whether Litifilimab (BIIB059) Injections Can Improve Symptoms of Adult Participants Who Have Active Cutaneous Lupus Erythematosus",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05531565",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT05636176",
-      "title": "A Research Study to Look at How Ziltivekimab Works Compared to Placebo in People With Heart Failure and Inflammation",
-      "status": "TERMINATED",
-      "url": "https://clinicaltrials.gov/study/NCT05636176",
       "has_results": false
     },
     {
@@ -970,6 +969,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT07363720",
+      "title": "A Trial of TAK-861 for the Treatment of Narcolepsy With Cataplexy",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07363720",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT07365826",
       "title": "A Clinical Study to Evaluate the Safety, Tolerability, and Immunogenicity of VAX-31 With Influenza Vaccine in Adults ≥ 50 Years of Age",
       "status": "COMPLETED",
@@ -1044,34 +1050,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43117741",
-        "title": "Trial Eligibility Associates With Survival but Not Other Treatment Responses in Pulmonary Arterial Hypertension.",
-        "pubdate": "2026 Dec 1",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43117741/"
+        "pmid": "43126511",
+        "title": "Antifibrotic mechanisms of action for treprostinil in pulmonary fibrosis.",
+        "pubdate": "2026 Oct",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126511/"
       },
       {
-        "pmid": "43116949",
-        "title": "Efficacy and Safety of the Ayurveda Formulation \"Trikatu\" in Dyslipidemia: Protocol for a Prospective, Single-Center, Randomized, Double-Blind, Placebo-Controlled Trial.",
-        "pubdate": "2026 Nov 30",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43116949/"
+        "pmid": "43126222",
+        "title": "Beyond Omega-3: A Narrative Review of the Dry Eye Assessment and Management (DREAM) Evidence Base.",
+        "pubdate": "2026 Dec 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126222/"
       },
       {
-        "pmid": "43116832",
-        "title": "Sirolimus for Acquired Chronic Pure Red Cell Aplasia Relapsed/Refractory or Intolerant to Cyclosporine A (SOARER-A) Study: Protocol for a Multicenter, Randomized, Double-Blind, Placebo-Controlled Phase 3 Trial With an Open-Label Extension.",
-        "pubdate": "2026 Nov 30",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43116832/"
+        "pmid": "43126166",
+        "title": "Effect of metronidazole plus intermittent preventive treatment of malaria using sulfadoxine-pyrimethamine or dihydroartemisinin-piperaquine on adverse pregnancy outcomes and curable sexually transmitted infections in Zambia (ASPIRE): a three-arm, double-blind, randomised, controlled, phase 3 trial.",
+        "pubdate": "2027 Nov 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126166/"
       },
       {
-        "pmid": "43116381",
-        "title": "The Effect of Peri-Operative Mirtazapine on Acute and Chronic Post Mastectomy Pain - Randomized Trial.",
-        "pubdate": "2026 Dec 1",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43116381/"
+        "pmid": "43123573",
+        "title": "Empagliflozin After Aortic Valve Replacement: The EMPAVR Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43123573/"
       },
       {
-        "pmid": "43116178",
-        "title": "Updated evidence for oral PCSK9 inhibitors: a drug-specific, GRADE-assessed systematic review and meta-analysis of phase 3 enlicitide trials.",
+        "pmid": "43121299",
+        "title": "Teaching placebo analgesia to undergraduate students through a simulated clinical trial: a pedagogical approach to experiential learning in pharmacology.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43116178/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121299/"
       }
     ]
   },

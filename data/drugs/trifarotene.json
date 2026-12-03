@@ -1,0 +1,116 @@
+{
+  "drug_name": "Trifarotene",
+  "slug": "trifarotene",
+  "enriched_at": "2026-12-03T08:49:53Z",
+  "source_trial_ids": [
+    "NCT07186413"
+  ],
+  "sponsors": [
+    {
+      "name": "Galderma R&D",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Galderma%20R%26D&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 11518241,
+    "iupac_name": "4-[3-(3-tert-butyl-4-pyrrolidin-1-ylphenyl)-4-(2-hydroxyethoxy)phenyl]benzoic acid",
+    "molecular_formula": "C29H33NO4",
+    "molecular_weight": "459.6",
+    "canonical_smiles": null,
+    "inchikey": "MFBCDACCJCDGBA-UHFFFAOYSA-N",
+    "rxnorm": {
+      "rxcui": "2205637",
+      "generic_name": "trifarotene",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": null,
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Trifarotene is an agonist of retinoic acid receptors (RAR), with particular activity at the gamma subtype of RAR. Stimulation of RAR results in modulation of target genes which are associated with various processes, including cell differentiation and mediation of inflammation. The exact process by which trifarotene ameliorates acne is unknown.",
+    "pharmacokinetics": "12.3 Pharmacokinetics Pharmacokinetics of trifarotene was evaluated in a study involving 19 adult subjects with acne vulgaris following once daily application of AKLIEF Cream for 29 days (daily dose range 1.5 g/day to 2 g/day) to the face, shoulders, chest and upper back. Absorption: Systemic concentrations were at steady state following 2 weeks of treatment and were quantifiable in 7 subjects. Steady state C max ranged from below the limit of quantification (less than 5 pg/mL) to 10 pg/mL and AUC 0-24h ranged from 75 to 104 pg.h/mL in adults. No drug accumulation is expected with long-term use. Distribution Plasma protein binding is approximately 99.9% Elimination The terminal half-life ranged from 2 to 9 hours. Metabolism Trifarotene is primarily metabolized by CYP2C9, CYP3A4, CYP2C8, and to a lesser extent by CYP2B6 in vitro . Excretion Trifarotene is primarily excreted by the feces. Specific Populations Pediatric Patients Steady state C max ranged from less than 5 pg/mL to 9 pg/mL and AUC 0-24h ranged from 89 to 106 pg.h/mL in pediatrics (10 to 17- years-old). Steady state conditions were achieved in patients following 2 weeks of topical administration. No drug accumulation is expected with long-term use. Drug Interactions Studies Clinical Studies and Model-Based Approaches No clinically significant differences in the pharmacokinetics of trifarotene were predicted when used concomitantly with fluconazole (a moderate CYP2C9 and CYP3A inhibitor). In Vitro Studies Cytochrome P450 (CYP) Enzymes: AKLIEF Cream is not expected to inhibit CYP1A2, 2B6, 2C8, 2C9, 2C19, 2D6 and 3A4, or induce CYP1A2, 2B6, and 3A4. Transporter Systems : AKLIEF Cream is not expected to inhibit MATE, OATP, OAT, OCT, BCRP, P-gp, BSEP, or MRP.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE AKLIEF Cream is a retinoid indicated for the topical treatment of acne vulgaris in patients 9 years of age and older. AKLIEF Cream is a retinoid indicated for the topical treatment of acne vulgaris in patients 9 years of age and older. ( 1 )",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "AKLIEF"
+    ],
+    "openfda_generic_names": [
+      "TRIFAROTENE"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62d910db-85a6-4696-b69b-4bd2f3080cfc",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Acne Vulgaris",
+    "slug": "acne-vulgaris"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07186413",
+      "title": "A Study to Compare the Efficacy, Safety and Pharmacokinetics of Trifarotene 50 mcg/g Cream in Chinese Subjects With Acne Vulgaris",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07186413",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42615018",
+        "title": "Trifarotene for Facial and Truncal Acne Vulgaris: A Narrative Review of Clinical Trial Evidence.",
+        "pubdate": "2026 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42615018/"
+      },
+      {
+        "pmid": "39984798",
+        "title": "Recommendations to Improve Outcomes in Acne and Acne Sequelae: A Focus on Trifarotene and Other Retinoids.",
+        "pubdate": "2025 Mar",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39984798/"
+      },
+      {
+        "pmid": "38733511",
+        "title": "Comparison of the Efficacy of Clascoterone, Trifarotene, and Tazarotene for the Treatment of Acne: A Systematic Literature Review and Meta-Analysis.",
+        "pubdate": "2024 May",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38733511/"
+      },
+      {
+        "pmid": "38685118",
+        "title": "Importance of treating acne sequelae in skin of color: 6-month phase IV study of trifarotene with an appropriate skincare routine including UV protection in acne-induced post-inflammatory hyperpigmentation.",
+        "pubdate": "2024 Jun",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38685118/"
+      },
+      {
+        "pmid": "35674762",
+        "title": "Advances in Topical Management of Adolescent Facial and Truncal Acne: A Phase 3 Pooled Analysis of Safety and Efficacy of Trifarotene 0.005% Cream.",
+        "pubdate": "2022 Jun 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35674762/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Clascoterone",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Zhejiang Sunshine Mandi Pharmaceutical Co.,Ltd."
+      },
+      {
+        "name": "Vehicle cream",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Zhejiang Sunshine Mandi Pharmaceutical Co.,Ltd."
+      }
+    ]
+  }
+}

@@ -1,13 +1,20 @@
 {
   "drug_name": "Vehicle cream",
   "slug": "vehicle-cream",
-  "enriched_at": "2026-11-28T16:38:42Z",
+  "enriched_at": "2026-12-03T08:51:06Z",
   "source_trial_ids": [
     "NCT06403501",
     "NCT06958211",
-    "NCT06959225"
+    "NCT06959225",
+    "NCT07186413"
   ],
   "sponsors": [
+    {
+      "name": "Galderma R&D",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Galderma%20R%26D&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Incyte Corporation",
       "ticker": "INCY",
@@ -29,7 +36,7 @@
     }
   },
   "mechanism": {
-    "chembl_id": "CHEMBL2108947",
+    "chembl_id": null,
     "target_chembl_id": null,
     "target_name": null,
     "mechanism_of_action_chembl": null
@@ -76,6 +83,13 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06959225",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT07186413",
+      "title": "A Study to Compare the Efficacy, Safety and Pharmacokinetics of Trifarotene 50 mcg/g Cream in Chinese Subjects With Acne Vulgaris",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07186413",
+      "has_results": false
     }
   ],
   "prior_results": {
@@ -116,6 +130,12 @@
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Trifarotene",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Galderma R&D"
+      }
+    ]
   }
 }
