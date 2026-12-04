@@ -1,12 +1,11 @@
 {
   "drug_name": "Placebo",
   "slug": "placebo",
-  "enriched_at": "2026-12-03T08:48:33Z",
+  "enriched_at": "2026-12-04T15:44:56Z",
   "source_trial_ids": [
     "NCT02914535",
     "NCT03767244",
     "NCT03817502",
-    "NCT04652882",
     "NCT04842617",
     "NCT04849728",
     "NCT04895241",
@@ -16,7 +15,6 @@
     "NCT05115110",
     "NCT05116462",
     "NCT05202509",
-    "NCT05239728",
     "NCT05327114",
     "NCT05360446",
     "NCT05397639",
@@ -42,7 +40,6 @@
     "NCT06468228",
     "NCT06516952",
     "NCT06516965",
-    "NCT06564818",
     "NCT06568367",
     "NCT06582485",
     "NCT06588855",
@@ -55,6 +52,7 @@
     "NCT06775379",
     "NCT06783114",
     "NCT06813911",
+    "NCT06830798",
     "NCT06834347",
     "NCT06834360",
     "NCT06842823",
@@ -70,6 +68,7 @@
     "NCT07139535",
     "NCT07193459",
     "NCT07237568",
+    "NCT07246889",
     "NCT07251309",
     "NCT07265284",
     "NCT07279194",
@@ -112,6 +111,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Akeso&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "Alexion Pharmaceuticals, Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Alexion%20Pharmaceuticals%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Alfasigma S.p.A.",
       "ticker": null,
       "market_cap_display": null,
@@ -128,6 +133,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Astria%20Therapeutics%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Ausper Biopharma Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Ausper%20Biopharma%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Axsome Therapeutics, Inc.",
@@ -176,12 +187,6 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Chongqing%20Claruvis%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Cybin IRL Limited",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Cybin%20IRL%20Limited&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Dexa Medica Group",
@@ -314,12 +319,6 @@
       "ticker": "MDGL",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001157601&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Merck Sharp & Dohme LLC",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Merck%20Sharp%20%26%20Dohme%20LLC&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Natureceuticals Sdn Bhd",
@@ -467,8 +466,8 @@
     }
   },
   "condition": {
-    "raw": "Sleep Wake Disorders",
-    "slug": "sleep-wake-disorders"
+    "raw": "Ulcerative Colitis",
+    "slug": "ulcerative-colitis"
   },
   "source_trials": [
     {
@@ -490,13 +489,6 @@
       "title": "Efficacy and Safety of Cariprazine in the Treatment of Adolescent Participants (13 to 17 Years of Age) With Schizophrenia",
       "status": "RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT03817502",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT04652882",
-      "title": "Evaluating the Effects of Tasimelteon vs. Placebo in Delayed Sleep-Wake Phase Disorder (DSWPD)",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT04652882",
       "has_results": false
     },
     {
@@ -560,13 +552,6 @@
       "title": "Cardiovascular Outcome Study to Evaluate the Effect of Obicetrapib in Patients With Cardiovascular Disease",
       "status": "UNKNOWN",
       "url": "https://clinicaltrials.gov/study/NCT05202509",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT05239728",
-      "title": "A Study of Belzutifan (MK-6482) Plus Pembrolizumab (MK-3475) Versus Placebo Plus Pembrolizumab in Participants With Clear Cell Renal Cell Carcinoma Post Nephrectomy (MK-6482-022)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT05239728",
       "has_results": false
     },
     {
@@ -745,13 +730,6 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT06564818",
-      "title": "\"A Study of a Deuterated Psilocin Analog (CYB003) in Humans With Major Depressive Disorder\"",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT06564818",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT06568367",
       "title": "Studying Solriamfetol Modulation of TAAR-1, Dopamine, and Norepinephrine in Shift Work Disorder (SUSTAIN)",
       "status": "RECRUITING",
@@ -833,6 +811,13 @@
       "title": "Lp(a) Lowering Study of Pelacarsen (TQJ230) With Background Inclisiran in Participants With Elevated Lp(a) and Established ASCVD",
       "status": "TERMINATED",
       "url": "https://clinicaltrials.gov/study/NCT06813911",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06830798",
+      "title": "Double-blind, Randomized, Placebo-controlled, Multicenter Study to Evaluate the Efficacy and Safety of Ravulizumab Administered Intravenously in Adult Participants at High Risk of Delayed Graft Function After Kidney Transplantation",
+      "status": "TERMINATED",
+      "url": "https://clinicaltrials.gov/study/NCT06830798",
       "has_results": false
     },
     {
@@ -938,6 +923,13 @@
       "title": "A Study to Evaluate Efficacy and Safety of LNK01001 in Adults With Ankylosing Spondylitis",
       "status": "RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT07237568",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT07246889",
+      "title": "Study of AHB-137 in Participants With Chronic Hepatitis B (CHB) Treated With Nucleos(t)Ide Analogues (NAs)(AUSHINE)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07246889",
       "has_results": false
     },
     {
@@ -1050,34 +1042,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43126511",
-        "title": "Antifibrotic mechanisms of action for treprostinil in pulmonary fibrosis.",
-        "pubdate": "2026 Oct",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43126511/"
+        "pmid": "43134064",
+        "title": "Mesenchymal stem cell therapy with darvadstrocel injections for perianal fistulizing Crohn's disease: making sense of the clinical trial evidence.",
+        "pubdate": "2026 Dec 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43134064/"
       },
       {
-        "pmid": "43126222",
-        "title": "Beyond Omega-3: A Narrative Review of the Dry Eye Assessment and Management (DREAM) Evidence Base.",
-        "pubdate": "2026 Dec 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43126222/"
+        "pmid": "43133437",
+        "title": "Efficacy and safety of chinese herbal medicine for menstrual resumption in women with primary ovarian insufficiency: a randomized double-blind placebo-controlled trial.",
+        "pubdate": "2026 Sep 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133437/"
       },
       {
-        "pmid": "43126166",
-        "title": "Effect of metronidazole plus intermittent preventive treatment of malaria using sulfadoxine-pyrimethamine or dihydroartemisinin-piperaquine on adverse pregnancy outcomes and curable sexually transmitted infections in Zambia (ASPIRE): a three-arm, double-blind, randomised, controlled, phase 3 trial.",
-        "pubdate": "2027 Nov 1",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43126166/"
+        "pmid": "43132320",
+        "title": "Transthyretin-directed therapy and mortality in transthyretin amyloid cardiomyopathy: A meta-analysis of five phase 3 randomized placebo-controlled trials.",
+        "pubdate": "2026 Dec 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132320/"
       },
       {
-        "pmid": "43123573",
-        "title": "Empagliflozin After Aortic Valve Replacement: The EMPAVR Randomized Clinical Trial.",
-        "pubdate": "2026 Dec 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43123573/"
+        "pmid": "43132082",
+        "title": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.",
+        "pubdate": "2026 Dec 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132082/"
       },
       {
-        "pmid": "43121299",
-        "title": "Teaching placebo analgesia to undergraduate students through a simulated clinical trial: a pedagogical approach to experiential learning in pharmacology.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43121299/"
+        "pmid": "43131784",
+        "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
+        "pubdate": "2026 Nov 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131784/"
       }
     ]
   },

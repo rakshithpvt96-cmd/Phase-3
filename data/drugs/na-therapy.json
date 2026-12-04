@@ -1,0 +1,110 @@
+{
+  "drug_name": "NA therapy",
+  "slug": "na-therapy",
+  "enriched_at": "2026-12-04T15:44:37Z",
+  "source_trial_ids": [
+    "NCT07246889"
+  ],
+  "sponsors": [
+    {
+      "name": "Ausper Biopharma Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Ausper%20Biopharma%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "220290",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL110077",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=NA%20therapy+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=NA%20therapy+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=NA%20therapy+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Chronic Hepatitis B",
+    "slug": "chronic-hepatitis-b"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07246889",
+      "title": "Study of AHB-137 in Participants With Chronic Hepatitis B (CHB) Treated With Nucleos(t)Ide Analogues (NAs)(AUSHINE)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07246889",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43132619",
+        "title": "Use of the MiniMed Next-Generation Vivera Algorithm in Children and Adolescents Aged 7-17 Years With Type 1 Diabetes: Results From a Single-Arm Multi-Phase Feasibility Trial.",
+        "pubdate": "2026 Dec 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132619/"
+      },
+      {
+        "pmid": "43126222",
+        "title": "Beyond Omega-3: A Narrative Review of the Dry Eye Assessment and Management (DREAM) Evidence Base.",
+        "pubdate": "2026 Dec 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126222/"
+      },
+      {
+        "pmid": "43115168",
+        "title": "Associations between circulating inflammatory markers and left ventricular systolic function in liver transplant recipients.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43115168/"
+      },
+      {
+        "pmid": "43112881",
+        "title": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
+        "pubdate": "2026 Nov 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112881/"
+      },
+      {
+        "pmid": "43103473",
+        "title": "Liver stiffness predicts clinical outcomes in primary sclerosing cholangitis: an international study of 1330 patients.",
+        "pubdate": "2026 Nov 27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43103473/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "GST-HG141",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Fujian Akeylink Biotechnology Co., Ltd."
+      },
+      {
+        "name": "GST-HG141 Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Fujian Akeylink Biotechnology Co., Ltd."
+      }
+    ]
+  }
+}

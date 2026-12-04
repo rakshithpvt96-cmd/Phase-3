@@ -1,11 +1,18 @@
 {
   "drug_name": "Ravulizumab",
   "slug": "ravulizumab",
-  "enriched_at": "2026-11-28T17:04:11Z",
+  "enriched_at": "2026-12-04T15:48:27Z",
   "source_trial_ids": [
-    "NCT05133531"
+    "NCT05133531",
+    "NCT06830798"
   ],
   "sponsors": [
+    {
+      "name": "Alexion Pharmaceuticals, Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Alexion%20Pharmaceuticals%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Regeneron Pharmaceuticals",
       "ticker": "REGN",
@@ -22,9 +29,9 @@
   },
   "mechanism": {
     "chembl_id": "CHEMBL3989986",
-    "target_chembl_id": "CHEMBL2364163",
-    "target_name": "Complement C5",
-    "mechanism_of_action_chembl": "Complement C5 inhibitor"
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
   },
   "fda_label": {
     "has_label": true,
@@ -53,6 +60,13 @@
       "title": "A Study to Evaluate How Safe Pozelimab + Cemdisiran Combination Therapy is and How Well it Works in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Who Have Not Recently Received or Have Not Received Complement Inhibitor Treatment",
       "status": "COMPLETED",
       "url": "https://clinicaltrials.gov/study/NCT05133531",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06830798",
+      "title": "Double-blind, Randomized, Placebo-controlled, Multicenter Study to Evaluate the Efficacy and Safety of Ravulizumab Administered Intravenously in Adult Participants at High Risk of Delayed Graft Function After Kidney Transplantation",
+      "status": "TERMINATED",
+      "url": "https://clinicaltrials.gov/study/NCT06830798",
       "has_results": false
     }
   ],
@@ -92,58 +106,23 @@
     ]
   },
   "related_drugs": {
-    "method": "chembl_same_target",
+    "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
       {
-        "name": "ECULIZUMAB",
-        "chembl_id": "CHEMBL1201828",
-        "reason": "same target: Complement C5"
+        "name": "NTQ5082 capsules 200 mg",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Nanjing Chia-tai Tianqing Pharmaceutical"
       },
       {
-        "name": "PEXELIZUMAB",
-        "chembl_id": "CHEMBL2107979",
-        "reason": "same target: Complement C5"
+        "name": "Eculizumab Injection",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Nanjing Chia-tai Tianqing Pharmaceutical"
       },
       {
-        "name": "VILOBELIMAB",
-        "chembl_id": "CHEMBL2109636",
-        "reason": "same target: Complement C5"
-      },
-      {
-        "name": "TESIDOLUMAB",
-        "chembl_id": "CHEMBL4298012",
-        "reason": "same target: Complement C5"
-      },
-      {
-        "name": "NOMACOPAN",
-        "chembl_id": "CHEMBL4297928",
-        "reason": "same target: Complement C5"
-      },
-      {
-        "name": "OLENDALIZUMAB",
-        "chembl_id": "CHEMBL3990025",
-        "reason": "same target: Complement C5"
-      },
-      {
-        "name": "POZELIMAB",
-        "chembl_id": "CHEMBL4298086",
-        "reason": "same target: Complement C5"
-      },
-      {
-        "name": "ZILUCOPLAN",
-        "chembl_id": "CHEMBL4298207",
-        "reason": "same target: Complement C5"
-      },
-      {
-        "name": "CROVALIMAB",
-        "chembl_id": "CHEMBL4594316",
-        "reason": "same target: Complement C5"
-      },
-      {
-        "name": "ZILUCOPLAN SODIUM",
-        "chembl_id": "CHEMBL5315048",
-        "reason": "same target: Complement C5"
+        "name": "Danicopan",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Alexion Pharmaceuticals, Inc."
       }
     ]
   }

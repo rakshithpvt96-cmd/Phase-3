@@ -1,0 +1,111 @@
+{
+  "drug_name": "Raloxifene - Usual",
+  "slug": "raloxifene-usual",
+  "enriched_at": "2026-12-04T15:46:14Z",
+  "source_trial_ids": [
+    "NCT06062810"
+  ],
+  "sponsors": [
+    {
+      "name": "Han Xu, M.D., Ph.D., FAPCR, Sponsor-Investigator, IRB Chair",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Han%20Xu%2C%20M.D.%2C%20Ph.D.%2C%20FAPCR%2C%20Sponsor-Investigator%2C%20IRB%20Chair&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "72143",
+      "generic_name": "raloxifene",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1116",
+    "target_chembl_id": "CHEMBL242",
+    "target_name": "Estrogen receptor beta",
+    "mechanism_of_action_chembl": "Estrogen receptor beta modulator"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Raloxifene%20-%20Usual+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Raloxifene%20-%20Usual+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Raloxifene%20-%20Usual+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Breast Cancer",
+    "slug": "breast-cancer"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06062810",
+      "title": "Bioequivalence ANDA SNP Clinical Study - Raloxifene and Single Nucleotide Polymorphisms",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06062810",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "31728631",
+        "title": "Effects of raloxifene on cognition in postmenopausal women with schizophrenia: a 24-week double-blind, randomized, parallel, placebo-controlled trial.",
+        "pubdate": "2020 Sep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31728631/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "ESTRAMUSTINE PHOSPHATE SODIUM",
+        "chembl_id": "CHEMBL1200721",
+        "reason": "same target: Estrogen receptor beta"
+      },
+      {
+        "name": "CHLOROTRIANISENE",
+        "chembl_id": "CHEMBL1200761",
+        "reason": "same target: Estrogen receptor beta"
+      },
+      {
+        "name": "PRINABEREL",
+        "chembl_id": "CHEMBL450940",
+        "reason": "same target: Estrogen receptor beta"
+      },
+      {
+        "name": "ERTEBEREL",
+        "chembl_id": "CHEMBL278703",
+        "reason": "same target: Estrogen receptor beta"
+      },
+      {
+        "name": "AUS-131",
+        "chembl_id": "CHEMBL198877",
+        "reason": "same target: Estrogen receptor beta"
+      },
+      {
+        "name": "CR 1447",
+        "chembl_id": "CHEMBL3545092",
+        "reason": "same target: Estrogen receptor beta"
+      },
+      {
+        "name": "MF101",
+        "chembl_id": "CHEMBL3545411",
+        "reason": "same target: Estrogen receptor beta"
+      }
+    ]
+  }
+}

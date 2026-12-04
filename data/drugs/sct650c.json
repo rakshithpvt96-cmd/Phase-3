@@ -1,0 +1,64 @@
+{
+  "drug_name": "SCT650C",
+  "slug": "sct650c",
+  "enriched_at": "2026-12-04T15:49:08Z",
+  "source_trial_ids": [
+    "NCT07972757"
+  ],
+  "sponsors": [
+    {
+      "name": "Sinocelltech Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sinocelltech%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": null,
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=SCT650C+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=SCT650C+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=SCT650C+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Moderate-to-severe Plaque Psoriasis",
+    "slug": "moderate-to-severe-plaque-psoriasis"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07972757",
+      "title": "A Clinical Study of SCT650C in Patients With Moderate-to-Severe Plaque Psoriasis",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07972757",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}
