@@ -1,7 +1,7 @@
 {
   "drug_name": "Placebo + TCS",
   "slug": "placebo-tcs",
-  "enriched_at": "2026-11-28T16:45:19Z",
+  "enriched_at": "2026-12-05T17:24:25Z",
   "source_trial_ids": [
     "NCT06311682"
   ],
@@ -60,6 +60,12 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43120994",
+        "title": "Short-Term Testosterone Therapy in Testicular Cancer Survivors to Lower Fat and Cardiometabolic Risk: A Double-Blind, Randomized, Placebo-Controlled Trial.",
+        "pubdate": "2027 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43120994/"
+      },
+      {
         "pmid": "42846794",
         "title": "A Phase 1b, Randomized, Double-Blind, Placebo-Controlled, Multiple-Ascending Dose Study to Investigate the Safety, Tolerability, and Pharmacokinetics of DSTA4637S in Patients With Complicated Staphylococcus aureus Bacteremia Receiving Standard-of-Care Antibiotics (†).",
         "pubdate": "2026 Oct",
@@ -82,12 +88,6 @@
         "title": "A Model-Based Meta-Analysis Framework Quantifying Drivers of Placebo Response in Atopic Dermatitis Trials.",
         "pubdate": "2026 Feb",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41247234/"
-      },
-      {
-        "pmid": "40993471",
-        "title": "The Safety Data of Dupilumab for the Treatment of Moderate‑to‑Severe Atopic Dermatitis in Infants, Children, Adolescents, and Adults.",
-        "pubdate": "2025 Nov",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/40993471/"
       }
     ]
   },
@@ -95,11 +95,6 @@
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
-      {
-        "name": "CM310",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Keymed Biosciences Co.Ltd"
-      },
       {
         "name": "Dupilumab",
         "chembl_id": null,

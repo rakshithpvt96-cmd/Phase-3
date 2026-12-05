@@ -1,7 +1,7 @@
 {
   "drug_name": "SYS6010",
   "slug": "sys6010",
-  "enriched_at": "2026-11-28T17:08:02Z",
+  "enriched_at": "2026-12-05T17:29:09Z",
   "source_trial_ids": [
     "NCT07376382"
   ],
@@ -54,7 +54,14 @@
   ],
   "prior_results": {
     "ctgov_results_urls": [],
-    "pubmed_articles": []
+    "pubmed_articles": [
+      {
+        "pmid": "43139048",
+        "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
+        "pubdate": "2026 Dec 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139048/"
+      }
+    ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
