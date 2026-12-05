@@ -1,7 +1,7 @@
 {
   "drug_name": "ICP-332 Placebo Tablets",
   "slug": "icp-332-placebo-tablets",
-  "enriched_at": "2026-11-28T16:23:28Z",
+  "enriched_at": "2026-12-05T16:54:33Z",
   "source_trial_ids": [
     "NCT06775860"
   ],
@@ -64,11 +64,6 @@
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
-      {
-        "name": "CM310",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Keymed Biosciences Co.Ltd"
-      },
       {
         "name": "Dupilumab",
         "chembl_id": null,
