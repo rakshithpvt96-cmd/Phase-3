@@ -1,7 +1,7 @@
 {
   "drug_name": "RYZ101",
   "slug": "ryz101",
-  "enriched_at": "2026-11-28T16:05:02Z",
+  "enriched_at": "2026-12-05T16:30:49Z",
   "source_trial_ids": [
     "NCT05477576"
   ],
@@ -64,7 +64,14 @@
   ],
   "prior_results": {
     "ctgov_results_urls": [],
-    "pubmed_articles": []
+    "pubmed_articles": [
+      {
+        "pmid": "43132512",
+        "title": "Phase 1b Study of RYZ101 ((225)Ac-DOTATATE) in Gastroenteropancreatic Neuroendocrine Tumors Progressing After (177)Lu Somatostatin Analog Therapy.",
+        "pubdate": "2026 Dec 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132512/"
+      }
+    ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",

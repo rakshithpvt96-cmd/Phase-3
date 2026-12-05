@@ -1,7 +1,7 @@
 {
   "drug_name": "platinum-based dual-agent chemotherapy",
   "slug": "platinum-based-dual-agent-chemotherapy",
-  "enriched_at": "2026-11-28T16:03:20Z",
+  "enriched_at": "2026-12-05T16:28:30Z",
   "source_trial_ids": [
     "NCT06671379"
   ],
@@ -65,16 +65,6 @@
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
       {
-        "name": "JDQ443",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
-      },
-      {
-        "name": "docetaxel",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
-      },
-      {
         "name": "Pemetrexed",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: Innovent Biologics (Suzhou) Co. Ltd."
@@ -103,6 +93,16 @@
         "name": "Nab paclitaxel",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: Innovent Biologics (Suzhou) Co. Ltd."
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Innovent Biologics (Suzhou) Co. Ltd."
+      },
+      {
+        "name": "PLB1001",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Beijing Pearl Biotechnology Limited Liability Company"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "drug_name": "SHR-A2009 monotherapy",
   "slug": "shr-a2009-monotherapy",
-  "enriched_at": "2026-11-28T16:05:58Z",
+  "enriched_at": "2026-12-05T16:31:34Z",
   "source_trial_ids": [
     "NCT06671379"
   ],
@@ -60,34 +60,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43101994",
-        "title": "Buccal Esketamine Combined With Intranasal Dexmedetomidine for Venipuncture Sedation in Preschool Children Undergoing Day-Case Surgery: A Randomized, Double-Blind, Placebo-Controlled Trial.",
-        "pubdate": "2026 Nov 27",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43101994/"
+        "pmid": "43140225",
+        "title": "Age-Specific Outcomes of Edoxaban Monotherapy Versus Dual Antithrombotic Therapy in Patients with Atrial Fibrillation and Stable Coronary Artery Disease: A Secondary Analysis of the EPIC-CAD Randomized Controlled Trial.",
+        "pubdate": "2026 Dec 5",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140225/"
       },
       {
-        "pmid": "43097545",
-        "title": "Different clinical approaches for residual periodontal pockets in stage IV periodontitis: a randomized clinical trial.",
+        "pmid": "43138863",
+        "title": "Second androgen receptor signaling inhibitor as a control arm in clinical trials for metastatic castration-resistant prostate cancer: a single-center, retrospective cohort study.",
+        "pubdate": "2026 Dec 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138863/"
+      },
+      {
+        "pmid": "43130292",
+        "title": "Pentoxifylline as an immunoregulatory and antioxidant therapy in chronic Chagas disease: from preclinical models to clinical trialFIRST REVIEW ROUND - REVIEWERS' COMMENTSREVIEWERS' COMMENTS.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43097545/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43130292/"
       },
       {
-        "pmid": "43086581",
-        "title": "Efficacy of Lebrikizumab Treatment in Patients with Atopic Dermatitis at 52 Weeks: A Treat-Through Model Estimating Real-World Outcomes from the ADvocate1 and ADvocate2 Trials.",
-        "pubdate": "2026 Nov 25",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43086581/"
+        "pmid": "43126165",
+        "title": "Erlotinib plus ramucirumab versus osimertinib in untreated patients with EGFR L858R-mutated advanced non-small-cell lung cancer (REVOL858R): a multicentre, open-label, randomised phase 3 trial.",
+        "pubdate": "2026 Dec 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126165/"
       },
       {
-        "pmid": "43086353",
-        "title": "ctDNA predicts radiological response to immune checkpoint inhibition for patients with advanced oesophageal adenocarcinoma: a pilot interventional phase 2 study.",
-        "pubdate": "2026 Aug 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43086353/"
-      },
-      {
-        "pmid": "43084214",
-        "title": "Real-World Occurrence of Early-Onset Pulmonary Events in Patients with Advanced Anaplastic Lymphoma Kinase-Positive (ALK+) Non-small Cell Lung Cancer Treated with Brigatinib: A Post-Authorization Safety Study.",
-        "pubdate": "2026 Nov 25",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43084214/"
+        "pmid": "43116126",
+        "title": "Mechanisms of Acquired Resistance and Circulating Tumor DNA Clearance in EGFR-Mutated Advanced NSCLC Following Lazertinib Treatment: Results From the Phase 3 LASER301 Study.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43116126/"
       }
     ]
   },
@@ -95,16 +95,6 @@
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
-      {
-        "name": "JDQ443",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
-      },
-      {
-        "name": "docetaxel",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
-      },
       {
         "name": "Pemetrexed",
         "chembl_id": null,
@@ -134,6 +124,16 @@
         "name": "Nab paclitaxel",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: Innovent Biologics (Suzhou) Co. Ltd."
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Innovent Biologics (Suzhou) Co. Ltd."
+      },
+      {
+        "name": "PLB1001",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Beijing Pearl Biotechnology Limited Liability Company"
       }
     ]
   }

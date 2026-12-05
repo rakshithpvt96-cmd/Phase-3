@@ -1,7 +1,7 @@
 {
   "drug_name": "SKB264",
   "slug": "skb264",
-  "enriched_at": "2026-11-28T16:06:12Z",
+  "enriched_at": "2026-12-05T16:31:46Z",
   "source_trial_ids": [
     "NCT06448312",
     "NCT06711900"
@@ -82,16 +82,6 @@
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
       {
-        "name": "JDQ443",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
-      },
-      {
-        "name": "docetaxel",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
-      },
-      {
         "name": "Pemetrexed",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: Innovent Biologics (Suzhou) Co. Ltd."
@@ -120,6 +110,16 @@
         "name": "Nab paclitaxel",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: Innovent Biologics (Suzhou) Co. Ltd."
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Innovent Biologics (Suzhou) Co. Ltd."
+      },
+      {
+        "name": "PLB1001",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Beijing Pearl Biotechnology Limited Liability Company"
       }
     ]
   }
