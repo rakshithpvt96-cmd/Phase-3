@@ -1,7 +1,7 @@
 {
   "drug_name": "Ocrelizumab",
   "slug": "ocrelizumab",
-  "enriched_at": "2026-11-07T14:39:45Z",
+  "enriched_at": "2026-12-07T20:44:59Z",
   "source_trial_ids": [
     "NCT03523858"
   ],
@@ -50,8 +50,8 @@
   "source_trials": [
     {
       "nct_id": "NCT03523858",
-      "title": "A Study to Evaluate Ocrelizumab Treatment in Participants With Progressive Multiple Sclerosis",
-      "status": "ACTIVE_NOT_RECRUITING",
+      "title": "A Study to Evaluate Ocrelizumab Treatment in Participants With Progressive Multiple Sclerosis (PMS); Spinal Cord Magnetic Resonance Imaging (MRI) Country-specific Sub Study in Participants With PMS Treated in MN39159; Italy-specific Sub Study Measuring Disability in PMS Using an Engineered Glove",
+      "status": "COMPLETED",
       "url": "https://clinicaltrials.gov/study/NCT03523858",
       "has_results": false
     }
@@ -59,6 +59,18 @@
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43110443",
+        "title": "Effect of 1-year ocrelizumab treatment on microglia-mediated neuroinflammation in multiple sclerosis by in vivo (11)CPBR28 MR-PET.",
+        "pubdate": "2026 Nov 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43110443/"
+      },
+      {
+        "pmid": "43019492",
+        "title": "Biomarker Synergy in Relapsing Multiple Sclerosis: Neurofilament Light Chain and B Cells in Relation to Disease Outcomes.",
+        "pubdate": "2027 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43019492/"
+      },
       {
         "pmid": "42858119",
         "title": "Comparator Event Rates, Baseline Activity, and Operational Selection Pressure in Relapsing Multiple Sclerosis Trials: A Meta-Epidemiological Analysis.",
@@ -74,20 +86,8 @@
       {
         "pmid": "42832215",
         "title": "Ten Years of Ocrelizumab in Relapsing Multiple Sclerosis: The OPERA I and II Randomized Clinical Trials.",
-        "pubdate": "2026 Oct 5",
+        "pubdate": "2026 Nov 1",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42832215/"
-      },
-      {
-        "pmid": "42530333",
-        "title": "Two Years of Ocrelizumab Treatment in Black and Hispanic People with Multiple Sclerosis in CHIMES: A Single-Arm Clinical Trial.",
-        "pubdate": "2026 Oct",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42530333/"
-      },
-      {
-        "pmid": "42384870",
-        "title": "Rituximab versus Ocrelizumab in Newly Diagnosed Relapsing Multiple Sclerosis.",
-        "pubdate": "2026 Jul 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42384870/"
       }
     ]
   },
