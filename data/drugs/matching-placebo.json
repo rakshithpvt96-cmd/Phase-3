@@ -1,17 +1,16 @@
 {
   "drug_name": "Matching placebo",
   "slug": "matching-placebo",
-  "enriched_at": "2026-11-06T14:53:23Z",
+  "enriched_at": "2026-12-08T19:23:19Z",
   "source_trial_ids": [
-    "NCT06445023",
-    "NCT06455202"
+    "NCT07042126"
   ],
   "sponsors": [
     {
-      "name": "Celldex Therapeutics",
-      "ticker": "CLDX",
+      "name": "Sunshine Guojian Pharmaceutical (Shanghai) Co., Ltd.",
+      "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000744218&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sunshine%20Guojian%20Pharmaceutical%20%28Shanghai%29%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -45,22 +44,15 @@
     }
   },
   "condition": {
-    "raw": "Chronic Spontaneous Urticaria",
-    "slug": "chronic-spontaneous-urticaria"
+    "raw": "Dermatitis, Atopic",
+    "slug": "dermatitis-atopic"
   },
   "source_trials": [
     {
-      "nct_id": "NCT06445023",
-      "title": "A Phase 3 Study of Barzolvolimab in Participants With Chronic Spontaneous Urticaria",
+      "nct_id": "NCT07042126",
+      "title": "Evaluation of 611 in Chinese Adolescents With Moderate to Severe Atopic Dermatitis",
       "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06445023",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT06455202",
-      "title": "A Phase 3 Study of Barzolvolimab in Participants With Chronic Spontaneous Urticaria (CSU)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06455202",
+      "url": "https://clinicaltrials.gov/study/NCT07042126",
       "has_results": false
     }
   ],
@@ -68,51 +60,40 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "42975901",
-        "title": "Early Metformin Initiation and Glycemic Outcomes in Gestational Diabetes: A Secondary Analysis of a Randomized Clinical Trial.",
-        "pubdate": "2026 Nov 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42975901/"
+        "pmid": "43147561",
+        "title": "Eplerenone After Kidney Transplant From Expanded Criteria Donors: A Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43147561/"
       },
       {
-        "pmid": "42973811",
-        "title": "Shenqi Shiyiwei Granule for breast cancer related fatigue-centered symptom cluster: protocol of a multicenter randomized double-blind placebo-controlled trial.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42973811/"
+        "pmid": "43130492",
+        "title": "Efficacy and safety of oral VK2735, a GIP/GLP-1 receptor dual agonist, for weight management in participants without diabetes: 13-week VENTURE-Oral study.",
+        "pubdate": "2026 Dec 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43130492/"
       },
       {
-        "pmid": "42968188",
-        "title": "Short-term effects of oral curcumin as adjunct to intravitreal bevacizumab in diabetic macular edema: a randomized clinical trial.",
-        "pubdate": "2026 Aug 3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42968188/"
+        "pmid": "43116949",
+        "title": "Efficacy and Safety of the Ayurveda Formulation \"Trikatu\" in Dyslipidemia: Protocol for a Prospective, Single-Center, Randomized, Double-Blind, Placebo-Controlled Trial.",
+        "pubdate": "2026 Nov 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43116949/"
       },
       {
-        "pmid": "42966623",
-        "title": "Probiotics and diarrhoea morbidity among infants in Tanzania: secondary analysis of a randomised clinical trial.",
-        "pubdate": "2026 Oct 31",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42966623/"
+        "pmid": "43116832",
+        "title": "Sirolimus for Acquired Chronic Pure Red Cell Aplasia Relapsed/Refractory or Intolerant to Cyclosporine A (SOARER-A) Study: Protocol for a Multicenter, Randomized, Double-Blind, Placebo-Controlled Phase 3 Trial With an Open-Label Extension.",
+        "pubdate": "2026 Nov 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43116832/"
       },
       {
-        "pmid": "42964503",
-        "title": "Effect of Melatonin on 24-Hour Urinary Protein Excretion and Sleep Quality in Patients With Stage 3-4 Chronic Kidney Disease: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial.",
-        "pubdate": "2026 Nov",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42964503/"
+        "pmid": "43106961",
+        "title": "Pan-PPAR agonist chiglitazar in patients with at-risk MASH and type 2 diabetes: a randomized, double-blind, placebo-controlled phase 2 trial.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106961/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": [
-      {
-        "name": "LOU064 (blinded)",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
-      },
-      {
-        "name": "placebo",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
-      }
-    ]
+    "items": []
   }
 }

@@ -1,9 +1,8 @@
 {
   "drug_name": "Placebo",
   "slug": "placebo",
-  "enriched_at": "2026-12-04T15:44:56Z",
+  "enriched_at": "2026-12-08T19:23:26Z",
   "source_trial_ids": [
-    "NCT02914535",
     "NCT03767244",
     "NCT03817502",
     "NCT04842617",
@@ -56,7 +55,6 @@
     "NCT06834347",
     "NCT06834360",
     "NCT06842823",
-    "NCT06910358",
     "NCT06914895",
     "NCT06958692",
     "NCT06962280",
@@ -72,6 +70,7 @@
     "NCT07251309",
     "NCT07265284",
     "NCT07279194",
+    "NCT07285291",
     "NCT07300839",
     "NCT07363720",
     "NCT07365826",
@@ -115,12 +114,6 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Alexion%20Pharmaceuticals%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Alfasigma S.p.A.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Alfasigma%20S.p.A.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Amgen",
@@ -193,12 +186,6 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Dexa%20Medica%20Group&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Disc Medicine, Inc",
-      "ticker": "IRON",
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001816736&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Eli Lilly and Company",
@@ -381,6 +368,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Suven%20Life%20Sciences%20Limited&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "Taisho Pharmaceutical Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Taisho%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Takeda",
       "ticker": null,
       "market_cap_display": null,
@@ -457,7 +450,7 @@
     "boxed_warning": null,
     "openfda_brand_names": [],
     "openfda_generic_names": [],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b2e4bf2-73e5-15b0-e063-6394a90a42fc",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be7000f1-5bf1-4de5-a256-e4436c37f0a1",
     "note": "A label exists in DailyMed but structured sections could not be parsed automatically -- see dailymed_url for the full label.",
     "further_reading": {
       "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Placebo+mechanism+of+action",
@@ -466,17 +459,10 @@
     }
   },
   "condition": {
-    "raw": "Ulcerative Colitis",
-    "slug": "ulcerative-colitis"
+    "raw": "Chronic Obstructive Pulmonary Disease",
+    "slug": "chronic-obstructive-pulmonary-disease"
   },
   "source_trials": [
-    {
-      "nct_id": "NCT02914535",
-      "title": "Filgotinib in Long-Term Extension Study of Adults With Ulcerative Colitis",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT02914535",
-      "has_results": false
-    },
     {
       "nct_id": "NCT03767244",
       "title": "A Study of Apalutamide in Participants With High-Risk, Localized or Locally Advanced Prostate Cancer Who Are Candidates for Radical Prostatectomy",
@@ -842,13 +828,6 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT06910358",
-      "title": "Study of Bitopertin in Participants With EPP or XLP (APOLLO)",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT06910358",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT06914895",
       "title": "A Study of Tirzepatide (LY3298176) Compared With Placebo in Adults With Type 1 Diabetes and Obesity or Overweight",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -954,6 +933,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT07285291",
+      "title": "A Phase 3 Study of TS-172 in Hyperphosphatemia Patients on Hemodialysis With Phosphate Binders",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07285291",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT07300839",
       "title": "A Study to Learn About a COVID-19 Vaccine in Healthy Adults 50 Through 64 Years of Age",
       "status": "COMPLETED",
@@ -1042,34 +1028,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43134064",
-        "title": "Mesenchymal stem cell therapy with darvadstrocel injections for perianal fistulizing Crohn's disease: making sense of the clinical trial evidence.",
-        "pubdate": "2026 Dec 4",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43134064/"
+        "pmid": "43151492",
+        "title": "Sustained efficacy of bimekizumab treatment in patients with psoriatic arthritis regardless of baseline characteristics: 1-year pooled analysis of the BE OPTIMAL and BE COMPLETE phase 3 studies.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151492/"
       },
       {
-        "pmid": "43133437",
-        "title": "Efficacy and safety of chinese herbal medicine for menstrual resumption in women with primary ovarian insufficiency: a randomized double-blind placebo-controlled trial.",
-        "pubdate": "2026 Sep 4",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43133437/"
+        "pmid": "43151233",
+        "title": "Efficacy and safety of Huazhuo Tiaozhi Granule in treating carotid atherosclerotic plaque: a protocol of multi-center, double-blind, randomized, and placebo-controlled trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151233/"
       },
       {
-        "pmid": "43132320",
-        "title": "Transthyretin-directed therapy and mortality in transthyretin amyloid cardiomyopathy: A meta-analysis of five phase 3 randomized placebo-controlled trials.",
-        "pubdate": "2026 Dec 3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43132320/"
+        "pmid": "43150808",
+        "title": "OnabotulinumtoxinA for Forehead Lines in Chinese Participants: Phase 3 Study Demonstrating Durable, Natural-Looking Results.",
+        "pubdate": "2026 Dec 8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43150808/"
       },
       {
-        "pmid": "43132082",
-        "title": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.",
-        "pubdate": "2026 Dec 3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43132082/"
+        "pmid": "43148743",
+        "title": "The benefit and risk of Consolidation PD-1/PD-L1 Inhibitor Therapy in Patients with Unresectable Stage III NSCLC Without Disease Progression After Chemoradiotherapy: A Meta-analysis of Phase 3 Randomized Controlled Trials.",
+        "pubdate": "2026 Dec 7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148743/"
       },
       {
-        "pmid": "43131784",
-        "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
-        "pubdate": "2026 Nov 30",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43131784/"
+        "pmid": "43147867",
+        "title": "Topical 5% tetracycline accelerates healing of dermonecrotic lesions in cutaneous loxoscelism: A multicentre randomised placebo‑controlled trial.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43147867/"
       }
     ]
   },
