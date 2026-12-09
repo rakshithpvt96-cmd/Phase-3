@@ -1,56 +1,12 @@
 {
-  "generated_at": "2026-12-08T21:12:43Z",
+  "generated_at": "2026-12-09T22:10:46Z",
   "window_upcoming_days": 14,
   "window_lookback_days": [
     1,
     90
   ],
-  "trial_count": 316,
+  "trial_count": 319,
   "trials": [
-    {
-      "nct_id": "NCT06683742",
-      "title": "A 2-year Study of EYP-1901 in Subjects With Wet Age Related Macular Degeneration (wAMD) (LUCIA) Primary Efficacy Will be Determined at Week 56",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "EyePoint Pharmaceuticals, Inc.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-09",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "Wet Age Related Macular Degeneration",
-        "wAMD"
-      ],
-      "interventions": [
-        {
-          "name": "EYP-1901",
-          "type": "DRUG"
-        },
-        {
-          "name": "Aflibercept (2.0 mg)",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "EYP-1901",
-        "Aflibercept (2.0 mg)"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06683742",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "EyePoint Pharmaceuticals, Inc.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=EyePoint%20Pharmaceuticals%2C%20Inc.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-07T20:35:57Z"
-      }
-    },
     {
       "nct_id": "NCT05831202",
       "title": "SEAL™IT: Saccular Endovascular Aneurysm Lattice System Interventional Pivotal Trial",
@@ -322,6 +278,64 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Genzyme%2C%20a%20Sanofi%20Company&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-12-07T20:35:57Z"
+      }
+    },
+    {
+      "nct_id": "NCT07026968",
+      "title": "A Study of Prusogliptin Tablets Combined With Dapagliflozin Tablets and Metformin Hydrochloride Extended Release Tablets in Type 2 Diabetes",
+      "status": "COMPLETED",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "CSPC Ouyi Pharmaceutical Co., Ltd.",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-09-14",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "interventions": [
+        {
+          "name": "Prusogliptin, Dapagliflozin(high dose), Dapagliflozin (low dose) placebo, plus metformin XR",
+          "type": "DRUG"
+        },
+        {
+          "name": "Prusogliptin placebo, Dapagliflozin(high dose), Dapagliflozin (low dose) placebo, plus metformin XR",
+          "type": "DRUG"
+        },
+        {
+          "name": "Prusogliptin, Dapagliflozin(high dose) placebo, Dapagliflozin (low dose), plus metformin XR",
+          "type": "DRUG"
+        },
+        {
+          "name": "Prusogliptin placebo, Dapagliflozin (high dose) placebo, Dapagliflozin (low dose), plus metformin XR",
+          "type": "DRUG"
+        },
+        {
+          "name": "Prusogliptin, Dapagliflozin (high dose) placebo, Dapagliflozin(low dose) placebo, plus metformin XR",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Prusogliptin, Dapagliflozin(high dose), Dapagliflozin (low dose) placebo, plus metformin XR",
+        "Prusogliptin placebo, Dapagliflozin(high dose), Dapagliflozin (low dose) placebo, plus metformin XR",
+        "Prusogliptin, Dapagliflozin(high dose) placebo, Dapagliflozin (low dose), plus metformin XR",
+        "Prusogliptin placebo, Dapagliflozin (high dose) placebo, Dapagliflozin (low dose), plus metformin XR",
+        "Prusogliptin, Dapagliflozin (high dose) placebo, Dapagliflozin(low dose) placebo, plus metformin XR"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07026968",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "CSPC Ouyi Pharmaceutical Co., Ltd.",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=CSPC%20Ouyi%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-05T16:09:44Z"
       }
     },
     {
@@ -4467,6 +4481,58 @@
       }
     },
     {
+      "nct_id": "NCT06742190",
+      "title": "A Study to Assess the Efficacy and Safety of Empasiprubart Versus IVIg in Adults With Multifocal Motor Neuropathy",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "argenx",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-10-22",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Multifocal Motor Neuropathy (MMN)",
+        "MMN"
+      ],
+      "interventions": [
+        {
+          "name": "Empasiprubart",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "IVIG (Intravenous Immunoglobulin)",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Empasiprubart-placebo",
+          "type": "OTHER"
+        },
+        {
+          "name": "IVIg-placebo",
+          "type": "OTHER"
+        }
+      ],
+      "drug_names": [
+        "Empasiprubart",
+        "IVIG (Intravenous Immunoglobulin)"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06742190",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "argenx",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=argenx&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-09T22:10:46Z"
+      }
+    },
+    {
       "nct_id": "NCT06799559",
       "title": "Study on the Efficacy and Safety of QLM1016 in Schizophrenia",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -5465,64 +5531,6 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Alexion%20Pharmaceuticals%2C%20Inc.&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-12-07T20:35:47Z"
-      }
-    },
-    {
-      "nct_id": "NCT07026968",
-      "title": "A Study of Prusogliptin Tablets Combined With Dapagliflozin Tablets and Metformin Hydrochloride Extended Release Tablets in Type 2 Diabetes",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "CSPC Ouyi Pharmaceutical Co., Ltd.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-10-30",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Type 2 Diabetes"
-      ],
-      "interventions": [
-        {
-          "name": "Prusogliptin, Dapagliflozin(high dose), Dapagliflozin (low dose) placebo, plus metformin XR",
-          "type": "DRUG"
-        },
-        {
-          "name": "Prusogliptin placebo, Dapagliflozin(high dose), Dapagliflozin (low dose) placebo, plus metformin XR",
-          "type": "DRUG"
-        },
-        {
-          "name": "Prusogliptin, Dapagliflozin(high dose) placebo, Dapagliflozin (low dose), plus metformin XR",
-          "type": "DRUG"
-        },
-        {
-          "name": "Prusogliptin placebo, Dapagliflozin (high dose) placebo, Dapagliflozin (low dose), plus metformin XR",
-          "type": "DRUG"
-        },
-        {
-          "name": "Prusogliptin, Dapagliflozin (high dose) placebo, Dapagliflozin(low dose) placebo, plus metformin XR",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Prusogliptin, Dapagliflozin(high dose), Dapagliflozin (low dose) placebo, plus metformin XR",
-        "Prusogliptin placebo, Dapagliflozin(high dose), Dapagliflozin (low dose) placebo, plus metformin XR",
-        "Prusogliptin, Dapagliflozin(high dose) placebo, Dapagliflozin (low dose), plus metformin XR",
-        "Prusogliptin placebo, Dapagliflozin (high dose) placebo, Dapagliflozin (low dose), plus metformin XR",
-        "Prusogliptin, Dapagliflozin (high dose) placebo, Dapagliflozin(low dose) placebo, plus metformin XR"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07026968",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "CSPC Ouyi Pharmaceutical Co., Ltd.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=CSPC%20Ouyi%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-05T16:09:44Z"
       }
     },
     {
@@ -8036,6 +8044,44 @@
       }
     },
     {
+      "nct_id": "NCT07548840",
+      "title": "A Clinical Study of TS-172 in Hyperphosphatemia Patients on Hemodialysis",
+      "status": "COMPLETED",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Taisho Pharmaceutical Co., Ltd.",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-11-17",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Hyperphosphatemia Patients on Hemodialysis"
+      ],
+      "interventions": [
+        {
+          "name": "TS-172 20~60 mg/day",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "TS-172 20~60 mg/day"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07548840",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Taisho Pharmaceutical Co., Ltd.",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Taisho%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-07T20:36:03Z"
+      }
+    },
+    {
       "nct_id": "NCT01064466",
       "title": "Pharmacogenomics ANDA SNP Clinical Study - Etoposide and Single Nucleotide Polymorphisms",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -9085,44 +9131,6 @@
         "market_cap_display": null,
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Saol%20Therapeutics%20Inc&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-07T20:36:03Z"
-      }
-    },
-    {
-      "nct_id": "NCT07548840",
-      "title": "A Clinical Study of TS-172 in Hyperphosphatemia Patients on Hemodialysis",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Taisho Pharmaceutical Co., Ltd.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-11-30",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Hyperphosphatemia Patients on Hemodialysis"
-      ],
-      "interventions": [
-        {
-          "name": "TS-172 20~60 mg/day",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "TS-172 20~60 mg/day"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07548840",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Taisho Pharmaceutical Co., Ltd.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Taisho%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-12-07T20:36:03Z"
       }
     },
@@ -13313,7 +13321,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-08",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Atrial Fibrillation"
       ],
@@ -13659,7 +13667,7 @@
         "market_cap_display": null,
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Gedeon%20Richter%20Plc.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-02T04:06:49Z"
+        "cached_at": "2026-12-09T22:10:46Z"
       }
     },
     {
@@ -13751,7 +13759,7 @@
         "market_cap_display": null,
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000939767&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-02T04:06:47Z"
+        "cached_at": "2026-12-09T22:10:45Z"
       }
     },
     {
@@ -14275,6 +14283,141 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Taisho%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-12-07T20:36:03Z"
+      }
+    },
+    {
+      "nct_id": "NCT04427930",
+      "title": "Follow-up Study for Participants of Jointstem Phase 3 Clinical Trial",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "R-Bio",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-23",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Knee Osteoarthritis"
+      ],
+      "interventions": [
+        {
+          "name": "JOINTSTEM",
+          "type": "BIOLOGICAL"
+        }
+      ],
+      "drug_names": [
+        "JOINTSTEM"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT04427930",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "R-Bio",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=R-Bio&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-09T22:10:46Z"
+      }
+    },
+    {
+      "nct_id": "NCT05692180",
+      "title": "A Multicentre, Randomised, Double-blind, Parallel Group, Placebo-controlled, Time-to-first Asthma Exacerbation Phase III Efficacy and Safety Study of Benralizumab in Paediatric Patients With Severe Eosinophilic Asthma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "AstraZeneca",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-23",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Asthma"
+      ],
+      "interventions": [
+        {
+          "name": "Benralizumab",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Benralizumab",
+        "Placebo"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05692180",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "AstraZeneca",
+        "ticker": "AZN",
+        "cik": "0000901832",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-07T20:35:50Z"
+      }
+    },
+    {
+      "nct_id": "NCT07625670",
+      "title": "Clinical Study to Evaluate Remineralization Using an in Situ Model.",
+      "status": "ENROLLING_BY_INVITATION",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Colgate Palmolive",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-23",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Remineralization",
+        "Enamel Lesions",
+        "Enamel Subsurface Lesion"
+      ],
+      "interventions": [
+        {
+          "name": "Fluoride toothpaste containing 750 ppm MFP in a Dical base",
+          "type": "DRUG"
+        },
+        {
+          "name": "Fluoride toothpaste containing 1450 ppm MFP in a Dical base",
+          "type": "DRUG"
+        },
+        {
+          "name": "Fluoride-free toothpaste in a Dical base",
+          "type": "DRUG"
+        },
+        {
+          "name": "Toothbrush",
+          "type": "DEVICE"
+        }
+      ],
+      "drug_names": [
+        "Fluoride toothpaste containing 750 ppm MFP in a Dical base",
+        "Fluoride toothpaste containing 1450 ppm MFP in a Dical base",
+        "Fluoride-free toothpaste in a Dical base"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07625670",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Colgate Palmolive",
+        "ticker": "CL",
+        "cik": "0000021665",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021665&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-07T20:35:54Z"
       }
     }
   ]

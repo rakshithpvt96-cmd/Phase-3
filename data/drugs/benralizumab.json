@@ -1,0 +1,120 @@
+{
+  "drug_name": "Benralizumab",
+  "slug": "benralizumab",
+  "enriched_at": "2026-12-09T22:11:01Z",
+  "source_trial_ids": [
+    "NCT05692180"
+  ],
+  "sponsors": [
+    {
+      "name": "AstraZeneca",
+      "ticker": "AZN",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "1989100",
+      "generic_name": "benralizumab",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1742991",
+    "target_chembl_id": "CHEMBL3580483",
+    "target_name": "Interleukin-5 receptor subunit alpha",
+    "mechanism_of_action_chembl": "Interleukin-5 receptor subunit alpha inhibitor"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Benralizumab is a humanized afucosylated, monoclonal antibody (IgG1, kappa) that directly binds to the alpha subunit of the human interleukin-5 receptor (IL-5Rα) with a dissociation constant of 11 pM. The IL-5 receptor is expressed on the surface of eosinophils and basophils. In an in vitro setting, the absence of fucose in the Fc domain of benralizumab facilitates binding (45.5 nM) to FcɣRIII receptors on immune effector cells, such as natural killer (NK) cells, leading to apoptosis of eosinophils and basophils through antibody-dependent cell-mediated cytotoxicity (ADCC). Inflammation is an important component in the pathogenesis of asthma, EGPA, and HES. Multiple cell types (e.g., mast cells, eosinophils, neutrophils, macrophages, lymphocytes) and mediators (e.g., histamine, eicosanoids, leukotrienes, cytokines) are involved in inflammation. Benralizumab, by binding to the IL-5Rα chain, reduces eosinophils through ADCC; however, the mechanism of benralizumab action in asthma, EGPA, and HES has not been definitively established.",
+    "pharmacokinetics": "12.3 Pharmacokinetics The pharmacokinetic properties of benralizumab below are based on the population pharmacokinetic analyses from the asthma trials. Findings in EGPA and HES were generally consistent with those in asthma, although a lower clearance is predicted for patients with EGPA and HES relative to patients with asthma (see Elimination) . The pharmacokinetics of benralizumab was approximately dose-proportional in adult and pediatric patients aged 12 to 17 years with asthma following subcutaneous administration over a dose range of 20 to 200 mg. Absorption Following subcutaneous administration to patients with asthma, the absorption half-life was approximately 3.5 days. Based on population pharmacokinetic analysis, the estimated absolute bioavailability was approximately 59% and there was no clinically relevant difference in relative bioavailability in the administration to the abdomen, thigh, or arm. Distribution Based on population pharmacokinetic analysis, central and peripheral volume of distribution of benralizumab was 3.1 L and 2.5 L, respectively, for a 70 kg individual. Elimination From population pharmacokinetic analysis, benralizumab exhibited linear pharmacokinetics and no evidence of target receptor-mediated clearance pathway. The estimated typical systemic clearance (CL) for benralizumab was 0.29 L/d for an asthma patient weighing 70 kg. The estimated typical CL was approximately 0.22 L/d for patients with EGPA and HES. Following subcutaneous administration in patients with asthma, the elimination half-life was approximately 15.5 days. Metabolism Benralizumab is a humanized IgG1 monoclonal antibody that is degraded by proteolytic enzymes widely distributed in the body and not restricted to hepatic tissue. Specific Populations Age Based on population pharmacokinetic analysis, age did not affect benralizumab clearance. Gender, Race A population pharmacokinetics analysis indicated that there was no significant effect of gender and race on benralizumab clearance. Patients with Renal Impairment No formal clinical studies have been conducted to investigate the effect of renal impairment on benralizumab. Based on population pharmacokinetic analysis, benralizumab clearance was comparable in patients with creatinine clearance values between 30 and 80 mL/min and patients with normal renal function. There are limited data available in patients with creatinine clearance values less than 30 mL/min; however, benralizumab is not cleared renally. Patients with Hepatic Impairment No formal clinical studies have been conducted to investigate the effect of hepatic impairment on benralizumab. IgG monoclonal antibodies are not primarily cleared via hepatic pathway; change in hepatic function is not expected to influence benralizumab clearance. Based on population pharmacokinetic analysis, baseline hepatic function biomarkers (ALT, AST, and bilirubin) had no clinically relevant effect on benralizumab clearance. Pediatric Patients Benralizumab pharmacokinetics following subcutaneous administration of 10 mg or 30 mg in patients aged 6 to 11 years with severe asthma and with an eosinophilic phenotype asthma was investigated in the initial 16-week treatment phase of TATE, a 48-week open-label trial. Among patients aged 6 to 11 years weighing <35 kg who received 10 mg, the median trough concentration at Week 16 was similar to that of adults and pediatric patients aged 12 to 17 years who received 30 mg. Among pediatric patients aged 6 to 11 years weighing ≥35 kg who received 30 mg, the median trough concentration at Week 16 was 62% higher relative to adults and pediatric patients aged 12 to 17 years receiving the same dose, due to lower body weight in pediatric patients. Drug Interaction Studies No formal drug-drug interaction studies have been conducted. Cytochrome P450 enzymes, efflux pumps and protein-binding mechanisms are not involved in the clearance of benralizumab. There is no evidence of IL-5Rα expression on hepatocytes and eosinophil depletion does not produce chronic systemic alterations of proinflammatory cytokines. An effect of benralizumab on the pharmacokinetics of co-administered medications is not expected. Based on the population analysis, commonly co-administered medications had no effect on benralizumab clearance in patients with asthma.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE FASENRA is an interleukin-5 receptor alpha-directed cytolytic monoclonal antibody (IgG1, kappa) indicated for: • add-on maintenance treatment of adult and pediatric patients aged 6 years and older with severe asthma, and with an eosinophilic phenotype. ( 1.1 ) • treatment of adult patients with eosinophilic granulomatosis with polyangiitis (EGPA). ( 1.2 ) • treatment of adult and pediatric patients aged 12 years and older with hypereosinophilic syndrome (HES) without an identifiable non-hematologic secondary cause. ( 1.3 ) Limitations of Use : Not for relief of acute bronchospasm or status asthmaticus. (1.1) 1.1 Asthma FASENRA is indicated for the add-on maintenance treatment of adult and pediatric patients aged 6 years and older with severe asthma, and with an eosinophilic phenotype. Limitations of Use: • FASENRA is not indicated for the relief of acute bronchospasm or status asthmaticus. 1.2 Eosinophilic Granulomatosis with Polyangiitis FASENRA is indicated for the treatment of adult patients with eosinophilic granulomatosis with polyangiitis (EGPA). 1.3 Hypereosinophilic Syndrome FASENRA is indicated for the treatment of adult and pediatric patients aged 12 years and older with hypereosinophilic syndrome (HES) without an identifiable non-hematologic secondary cause.",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "FASENRA"
+    ],
+    "openfda_generic_names": [
+      "BENRALIZUMAB"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da6aca1a-19ed-44a4-abb7-696c7d58b784",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Asthma",
+    "slug": "asthma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05692180",
+      "title": "A Multicentre, Randomised, Double-blind, Parallel Group, Placebo-controlled, Time-to-first Asthma Exacerbation Phase III Efficacy and Safety Study of Benralizumab in Paediatric Patients With Severe Eosinophilic Asthma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05692180",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43144788",
+        "title": "Patients' experiences of hypereosinophilic syndrome: in-trial interviews from the NATRON Phase 3 clinical trial.",
+        "pubdate": "2026 Dec 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43144788/"
+      },
+      {
+        "pmid": "43113092",
+        "title": "Switching to Twice-Yearly Depemokimab from Mepolizumab/Benralizumab in Severe Asthma: A Multicenter, Randomized, Double-Blind, Phase 3A Clinical Trial (NIMBLE).",
+        "pubdate": "2026 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43113092/"
+      },
+      {
+        "pmid": "42928781",
+        "title": "Beyond Eosinophil Depletion: Toward Multidimensional Remission in Eosinophilic Gastritis and Duodenitis.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42928781/"
+      },
+      {
+        "pmid": "42741441",
+        "title": "Benralizumab in Severe Eosinophilic Asthma: Toward Disease Control and Evolving Treatment Paradigms.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42741441/"
+      },
+      {
+        "pmid": "42716513",
+        "title": "Efficacy and Predictors of Response to Biologic Therapy and Endoscopic Sinus Surgery in Patients With Nasal Polyps: A Systematic Review.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42716513/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Fp/ABS",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Teva Branded Pharmaceutical Products R&D LLC"
+      },
+      {
+        "name": "FP",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Teva Branded Pharmaceutical Products R&D LLC"
+      },
+      {
+        "name": "ABS",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Teva Branded Pharmaceutical Products R&D LLC"
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Teva Branded Pharmaceutical Products R&D LLC"
+      }
+    ]
+  }
+}

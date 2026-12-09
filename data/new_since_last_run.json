@@ -1,6 +1,196 @@
 {
-  "generated_at": "2026-12-08T21:12:43Z",
-  "new_trial_count": 0,
-  "new_trials": [],
-  "removed_trial_ids": []
+  "generated_at": "2026-12-09T22:10:46Z",
+  "new_trial_count": 4,
+  "new_trials": [
+    {
+      "nct_id": "NCT06742190",
+      "title": "A Study to Assess the Efficacy and Safety of Empasiprubart Versus IVIg in Adults With Multifocal Motor Neuropathy",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "argenx",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-10-22",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Multifocal Motor Neuropathy (MMN)",
+        "MMN"
+      ],
+      "interventions": [
+        {
+          "name": "Empasiprubart",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "IVIG (Intravenous Immunoglobulin)",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Empasiprubart-placebo",
+          "type": "OTHER"
+        },
+        {
+          "name": "IVIg-placebo",
+          "type": "OTHER"
+        }
+      ],
+      "drug_names": [
+        "Empasiprubart",
+        "IVIG (Intravenous Immunoglobulin)"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06742190",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "argenx",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=argenx&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-09T22:10:46Z"
+      }
+    },
+    {
+      "nct_id": "NCT04427930",
+      "title": "Follow-up Study for Participants of Jointstem Phase 3 Clinical Trial",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "R-Bio",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-23",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Knee Osteoarthritis"
+      ],
+      "interventions": [
+        {
+          "name": "JOINTSTEM",
+          "type": "BIOLOGICAL"
+        }
+      ],
+      "drug_names": [
+        "JOINTSTEM"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT04427930",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "R-Bio",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=R-Bio&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-09T22:10:46Z"
+      }
+    },
+    {
+      "nct_id": "NCT05692180",
+      "title": "A Multicentre, Randomised, Double-blind, Parallel Group, Placebo-controlled, Time-to-first Asthma Exacerbation Phase III Efficacy and Safety Study of Benralizumab in Paediatric Patients With Severe Eosinophilic Asthma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "AstraZeneca",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-23",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Asthma"
+      ],
+      "interventions": [
+        {
+          "name": "Benralizumab",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Benralizumab",
+        "Placebo"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05692180",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "AstraZeneca",
+        "ticker": "AZN",
+        "cik": "0000901832",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-07T20:35:50Z"
+      }
+    },
+    {
+      "nct_id": "NCT07625670",
+      "title": "Clinical Study to Evaluate Remineralization Using an in Situ Model.",
+      "status": "ENROLLING_BY_INVITATION",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Colgate Palmolive",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-23",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Remineralization",
+        "Enamel Lesions",
+        "Enamel Subsurface Lesion"
+      ],
+      "interventions": [
+        {
+          "name": "Fluoride toothpaste containing 750 ppm MFP in a Dical base",
+          "type": "DRUG"
+        },
+        {
+          "name": "Fluoride toothpaste containing 1450 ppm MFP in a Dical base",
+          "type": "DRUG"
+        },
+        {
+          "name": "Fluoride-free toothpaste in a Dical base",
+          "type": "DRUG"
+        },
+        {
+          "name": "Toothbrush",
+          "type": "DEVICE"
+        }
+      ],
+      "drug_names": [
+        "Fluoride toothpaste containing 750 ppm MFP in a Dical base",
+        "Fluoride toothpaste containing 1450 ppm MFP in a Dical base",
+        "Fluoride-free toothpaste in a Dical base"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07625670",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Colgate Palmolive",
+        "ticker": "CL",
+        "cik": "0000021665",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021665&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-07T20:35:54Z"
+      }
+    }
+  ],
+  "removed_trial_ids": [
+    "NCT06683742"
+  ]
 }

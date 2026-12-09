@@ -1,7 +1,7 @@
 {
   "drug_name": "Placebo",
   "slug": "placebo",
-  "enriched_at": "2026-12-08T19:23:26Z",
+  "enriched_at": "2026-12-09T22:11:55Z",
   "source_trial_ids": [
     "NCT03767244",
     "NCT03817502",
@@ -22,6 +22,7 @@
     "NCT05531565",
     "NCT05653349",
     "NCT05677451",
+    "NCT05692180",
     "NCT05702034",
     "NCT05757869",
     "NCT05778188",
@@ -120,6 +121,12 @@
       "ticker": "AMGN",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000318154&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "AstraZeneca",
+      "ticker": "AZN",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Astria Therapeutics, Inc.",
@@ -597,6 +604,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT05692180",
+      "title": "A Multicentre, Randomised, Double-blind, Parallel Group, Placebo-controlled, Time-to-first Asthma Exacerbation Phase III Efficacy and Safety Study of Benralizumab in Paediatric Patients With Severe Eosinophilic Asthma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05692180",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT05702034",
       "title": "A Study of Milvexian in Participants After an Acute Ischemic Stroke or High-Risk Transient Ischemic Attack- LIBREXIA-STROKE",
       "status": "COMPLETED",
@@ -1028,34 +1042,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43151492",
-        "title": "Sustained efficacy of bimekizumab treatment in patients with psoriatic arthritis regardless of baseline characteristics: 1-year pooled analysis of the BE OPTIMAL and BE COMPLETE phase 3 studies.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43151492/"
+        "pmid": "43158688",
+        "title": "Long COVID symptoms at 24 weeks in the randomized, double-blind, placebo-controlled phase 3 SCORPIO-HR study of ensitrelvir in acute COVID-19.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43158688/"
       },
       {
-        "pmid": "43151233",
-        "title": "Efficacy and safety of Huazhuo Tiaozhi Granule in treating carotid atherosclerotic plaque: a protocol of multi-center, double-blind, randomized, and placebo-controlled trial.",
+        "pmid": "43156659",
+        "title": "Efficacy and safety of tranexamic acid in pediatric patients with isolated traumatic brain injury: a randomized controlled trial.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43151233/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43156659/"
       },
       {
-        "pmid": "43150808",
-        "title": "OnabotulinumtoxinA for Forehead Lines in Chinese Participants: Phase 3 Study Demonstrating Durable, Natural-Looking Results.",
+        "pmid": "43156265",
+        "title": "OnabotulinumtoxinA Injections Targeting the Sphenopalatine Ganglion for Chronic Migraine: A Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43156265/"
+      },
+      {
+        "pmid": "43156113",
+        "title": "Effects of Monoglucosyl Rutin on Systolic Blood Pressure: A Randomized, Double-Blind, Placebo-Controlled Trial.",
         "pubdate": "2026 Dec 8",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43150808/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43156113/"
       },
       {
-        "pmid": "43148743",
-        "title": "The benefit and risk of Consolidation PD-1/PD-L1 Inhibitor Therapy in Patients with Unresectable Stage III NSCLC Without Disease Progression After Chemoradiotherapy: A Meta-analysis of Phase 3 Randomized Controlled Trials.",
-        "pubdate": "2026 Dec 7",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43148743/"
-      },
-      {
-        "pmid": "43147867",
-        "title": "Topical 5% tetracycline accelerates healing of dermonecrotic lesions in cutaneous loxoscelism: A multicentre randomised placebo‑controlled trial.",
-        "pubdate": "2026 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43147867/"
+        "pmid": "43155798",
+        "title": "Early development of LRX712, preclinical chondroanabolic findings and results from a randomized first-in-human study.",
+        "pubdate": "2026 Sep 18",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155798/"
       }
     ]
   },
