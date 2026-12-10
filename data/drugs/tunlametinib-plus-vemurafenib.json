@@ -1,0 +1,119 @@
+{
+  "drug_name": "Tunlametinib plus Vemurafenib",
+  "slug": "tunlametinib-plus-vemurafenib",
+  "enriched_at": "2026-12-10T23:51:29Z",
+  "source_trial_ids": [
+    "NCT06008119"
+  ],
+  "sponsors": [
+    {
+      "name": "Shanghai Kechow Pharma, Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Kechow%20Pharma%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "1147220",
+      "generic_name": "vemurafenib",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1229517",
+    "target_chembl_id": "CHEMBL5145",
+    "target_name": "Serine/threonine-protein kinase B-raf",
+    "mechanism_of_action_chembl": "Serine/threonine-protein kinase B-raf inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Tunlametinib%20plus%20Vemurafenib+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Tunlametinib%20plus%20Vemurafenib+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Tunlametinib%20plus%20Vemurafenib+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Colorectal Cancer Metastatic",
+    "slug": "colorectal-cancer-metastatic"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06008119",
+      "title": "Efficacy and Safety of Tunlametinib Plus Vemurafenib in Patients With BRAF V600E-mutant Metastatic Colorectal Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06008119",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "DABRAFENIB MESYLATE",
+        "chembl_id": "CHEMBL2105729",
+        "reason": "same target: Serine/threonine-protein kinase B-raf"
+      },
+      {
+        "name": "REGORAFENIB",
+        "chembl_id": "CHEMBL1946170",
+        "reason": "same target: Serine/threonine-protein kinase B-raf"
+      },
+      {
+        "name": "SORAFENIB TOSYLATE",
+        "chembl_id": "CHEMBL1200485",
+        "reason": "same target: Serine/threonine-protein kinase B-raf"
+      },
+      {
+        "name": "ARQ-736",
+        "chembl_id": "CHEMBL5314407",
+        "reason": "same target: Serine/threonine-protein kinase B-raf"
+      },
+      {
+        "name": "LIFIRAFENIB",
+        "chembl_id": "CHEMBL4209157",
+        "reason": "same target: Serine/threonine-protein kinase B-raf"
+      },
+      {
+        "name": "CEP-32496",
+        "chembl_id": "CHEMBL2029988",
+        "reason": "same target: Serine/threonine-protein kinase B-raf"
+      },
+      {
+        "name": "LGX-806",
+        "chembl_id": "CHEMBL3545263",
+        "reason": "same target: Serine/threonine-protein kinase B-raf"
+      },
+      {
+        "name": "LY-3009120",
+        "chembl_id": "CHEMBL3577124",
+        "reason": "same target: Serine/threonine-protein kinase B-raf"
+      },
+      {
+        "name": "PLIXORAFENIB",
+        "chembl_id": "CHEMBL4303729",
+        "reason": "same target: Serine/threonine-protein kinase B-raf"
+      },
+      {
+        "name": "RG-7256",
+        "chembl_id": "CHEMBL3545080",
+        "reason": "same target: Serine/threonine-protein kinase B-raf"
+      }
+    ]
+  }
+}

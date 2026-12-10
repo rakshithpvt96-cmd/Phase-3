@@ -1,7 +1,7 @@
 {
   "drug_name": "Vehicle cream",
   "slug": "vehicle-cream",
-  "enriched_at": "2026-12-03T08:51:06Z",
+  "enriched_at": "2026-12-10T23:50:45Z",
   "source_trial_ids": [
     "NCT06403501",
     "NCT06958211",
@@ -36,7 +36,7 @@
     }
   },
   "mechanism": {
-    "chembl_id": null,
+    "chembl_id": "CHEMBL2108947",
     "target_chembl_id": null,
     "target_name": null,
     "mechanism_of_action_chembl": null
@@ -96,6 +96,12 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43148690",
+        "title": "Delgocitinib cream in adults with moderate to severe Chronic Hand Eczema: a pooled post hoc analysis of clinician- and patient-reported outcomes from the randomized, double-blind, phase 3 DELTA 1 and DELTA 2 trials.",
+        "pubdate": "2026 Dec 7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148690/"
+      },
+      {
         "pmid": "43095103",
         "title": "Clinical trial exit interviews in patients with moderate-to-severe chronic hand eczema: perspectives on disease burden and treatment experiences with delgocitinib cream in the phase III DELTA 1 trial.",
         "pubdate": "2026 Dec",
@@ -118,12 +124,6 @@
         "title": "Clascoterone in the Treatment of Acne Vulgaris: A Narrative Review.",
         "pubdate": "2026 Aug 18",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42653799/"
-      },
-      {
-        "pmid": "42473690",
-        "title": "Ruxolitinib cream in adults with moderate atopic dermatitis after failure of other topicals: A randomized trial.",
-        "pubdate": "2026 Jul 20",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42473690/"
       }
     ]
   },

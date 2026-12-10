@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-09T23:56:35Z",
-  "new_trial_count": 0,
-  "new_trials": [],
-  "removed_trial_ids": []
+  "generated_at": "2026-12-10T23:49:36Z",
+  "new_trial_count": 2,
+  "new_trials": [
+    {
+      "nct_id": "NCT07298330",
+      "title": "A Trial Evaluating Brelovitug vs Delayed Treatment for the Treatment of Chronic Hepatitis Delta Infection (AZURE-4)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Mirum Pharmaceuticals, Inc.",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-09-14",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Chronic Hepatitis D Infection"
+      ],
+      "interventions": [
+        {
+          "name": "Brelovitug 300 mg",
+          "type": "DRUG"
+        },
+        {
+          "name": "Brelovitug 900 mg",
+          "type": "DRUG"
+        },
+        {
+          "name": "Delayed Treatment with Brelovitug 300mg",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Brelovitug 300 mg",
+        "Brelovitug 900 mg",
+        "Delayed Treatment with Brelovitug 300mg"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07298330",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Mirum Pharmaceuticals, Inc.",
+        "ticker": "MIRM",
+        "cik": "0001759425",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001759425&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-10T23:49:35Z"
+      }
+    },
+    {
+      "nct_id": "NCT06008119",
+      "title": "Efficacy and Safety of Tunlametinib Plus Vemurafenib in Patients With BRAF V600E-mutant Metastatic Colorectal Cancer",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Shanghai Kechow Pharma, Inc.",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-24",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Colorectal Cancer Metastatic"
+      ],
+      "interventions": [
+        {
+          "name": "Tunlametinib plus Vemurafenib",
+          "type": "DRUG"
+        },
+        {
+          "name": "Doublets Chemotherapy ± Bevacizumab or Doublets Chemotherapy ± Cetuximab",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Tunlametinib plus Vemurafenib",
+        "Doublets Chemotherapy ± Bevacizumab or Doublets Chemotherapy ± Cetuximab"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06008119",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Shanghai Kechow Pharma, Inc.",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Kechow%20Pharma%2C%20Inc.&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-10T23:49:36Z"
+      }
+    }
+  ],
+  "removed_trial_ids": [
+    "NCT05831202",
+    "NCT06208306",
+    "NCT06855160"
+  ]
 }
