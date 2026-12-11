@@ -1,0 +1,99 @@
+{
+  "drug_name": "Gemcitabine hydrochloride and albumin binding paclitaxel",
+  "slug": "gemcitabine-hydrochloride-and-albumin-binding-paclitaxel",
+  "enriched_at": "2026-12-11T00:26:58Z",
+  "source_trial_ids": [
+    "NCT05653453"
+  ],
+  "sponsors": [
+    {
+      "name": "Jiangsu Healthy Life Innovation Medical Technology Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20Healthy%20Life%20Innovation%20Medical%20Technology%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "486610",
+      "generic_name": "paclitaxel protein-bound",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1637",
+    "target_chembl_id": "CHEMBL2095215",
+    "target_name": "Ribonucleoside-diphosphate reductase RR1",
+    "mechanism_of_action_chembl": "Ribonucleoside-diphosphate reductase RR1 inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Gemcitabine%20hydrochloride%20and%20albumin%20binding%20paclitaxel+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Gemcitabine%20hydrochloride%20and%20albumin%20binding%20paclitaxel+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Gemcitabine%20hydrochloride%20and%20albumin%20binding%20paclitaxel+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Locally Advanced Pancreatic Cancer",
+    "slug": "locally-advanced-pancreatic-cancer"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05653453",
+      "title": "Clinical Study of Tumor Treating Fields Combined with Gemcitabine and Albumin-bound Paclitaxel in the First-line Treatment of Locally Advanced Pancreatic Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05653453",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "HYDROXYUREA",
+        "chembl_id": "CHEMBL467",
+        "reason": "same target: Ribonucleoside-diphosphate reductase RR1"
+      },
+      {
+        "name": "CLOFARABINE",
+        "chembl_id": "CHEMBL1750",
+        "reason": "same target: Ribonucleoside-diphosphate reductase RR1"
+      },
+      {
+        "name": "FLUDARABINE PHOSPHATE",
+        "chembl_id": "CHEMBL1096882",
+        "reason": "same target: Ribonucleoside-diphosphate reductase RR1"
+      },
+      {
+        "name": "GALLIUM NITRATE",
+        "chembl_id": "CHEMBL1200983",
+        "reason": "same target: Ribonucleoside-diphosphate reductase RR1"
+      },
+      {
+        "name": "TEZACITABINE",
+        "chembl_id": "CHEMBL3989496",
+        "reason": "same target: Ribonucleoside-diphosphate reductase RR1"
+      },
+      {
+        "name": "MOTEXAFIN GADOLINIUM",
+        "chembl_id": "CHEMBL3544910",
+        "reason": "same target: Ribonucleoside-diphosphate reductase RR1"
+      }
+    ]
+  }
+}
