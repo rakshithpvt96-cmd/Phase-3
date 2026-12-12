@@ -1,7 +1,7 @@
 {
   "drug_name": "Mesenchymal Stem Cells",
   "slug": "mesenchymal-stem-cells",
-  "enriched_at": "2026-12-05T16:57:10Z",
+  "enriched_at": "2026-12-12T23:47:09Z",
   "source_trial_ids": [
     "NCT06570291"
   ],
@@ -60,40 +60,46 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43170924",
+        "title": "Mesenchymal Stem Cell-Based Therapies for Amyotrophic Lateral Sclerosis: Molecular Mechanisms to Clinical Translation.",
+        "pubdate": "2026 Dec 11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43170924/"
+      },
+      {
+        "pmid": "43150162",
+        "title": "Adipose-derived therapeutics for radiation-induced injury and fibrosis: mechanistic and preclinical evidence.",
+        "pubdate": "2026 Sep 12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43150162/"
+      },
+      {
+        "pmid": "43150155",
+        "title": "Obesity impairs endometrial mesenchymal stromal/stem-like cells function and decidualization via NF-κB signaling activation.",
+        "pubdate": "2026 Sep 14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43150155/"
+      },
+      {
+        "pmid": "43147368",
+        "title": "Adipose-Derived Mesenchymal Stem Cell Infusion Alters Circulating MicroRNA Signatures in a Phase I Trial of Diabetic Kidney Disease.",
+        "pubdate": "2026 Dec 7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43147368/"
+      },
+      {
         "pmid": "43134064",
         "title": "Mesenchymal stem cell therapy with darvadstrocel injections for perianal fistulizing Crohn's disease: making sense of the clinical trial evidence.",
-        "pubdate": "2026 Dec 4",
+        "pubdate": "2026 Oct",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43134064/"
-      },
-      {
-        "pmid": "43127648",
-        "title": "Retraction Note: Effect of once versus twice intracoronary injection of allogeneic-derived mesenchymal stromal cells after acute myocardial infarction: BOOSTER-TAHA7 randomized clinical trial.",
-        "pubdate": "2026 Dec 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43127648/"
-      },
-      {
-        "pmid": "43123237",
-        "title": "H(2)S-Pretreated MSC-Derived Extracellular Vesicles Mitigate Testicular I/R Injury via the CCL2/CCR2/GNAI2/PI3K-Akt Axis.",
-        "pubdate": "2026 Dec 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43123237/"
-      },
-      {
-        "pmid": "43099608",
-        "title": "Human mesenchymal stromal cells for Charcot-Marie-Tooth disease 1A treatment: a Phase 1 clinical trial.",
-        "pubdate": "2026 Nov 26",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43099608/"
-      },
-      {
-        "pmid": "43090998",
-        "title": "Therapeutic Potential and Preclinical Trials of Mesenchymal Stem Cells and Their EVs for Atherosclerosis and Clinical Trials of MSC-Derived EVs for Cardiovascular Diseases.",
-        "pubdate": "2026 Nov 16",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43090998/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "JOINTSTEM",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: R-Bio"
+      }
+    ]
   }
 }
