@@ -1,10 +1,11 @@
 {
   "drug_name": "Carboplatin",
   "slug": "carboplatin",
-  "enriched_at": "2026-12-02T04:07:13Z",
+  "enriched_at": "2026-12-12T00:16:32Z",
   "source_trial_ids": [
     "NCT03981796",
     "NCT04129502",
+    "NCT04498117",
     "NCT04634877",
     "NCT05116462",
     "NCT05654454",
@@ -18,6 +19,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Boehringer%20Ingelheim&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "CanariaBio Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=CanariaBio%20Inc.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Innovent Biologics (Suzhou) Co. Ltd.",
@@ -118,6 +125,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT04498117",
+      "title": "Oregovomab Plus Chemo in Newly Diagnosed Patients With Advanced Epithelial Ovarian Cancer Following Optimal Debulking Surgery",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT04498117",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT04634877",
       "title": "Study of Pembrolizumab (MK-3475) in Combination With Adjuvant Chemotherapy With or Without Radiotherapy in Participants With Newly Diagnosed Endometrial Cancer After Surgery With Curative Intent (MK-3475-B21 / KEYNOTE-B21 / ENGOT-en11 / GOG-3053)",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -164,34 +178,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43115743",
-        "title": "Management of unilateral retinoblastoma. Results of the second study of GALOP (Grupo America Latina de Oncologia Pediatrica).",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43115743/"
+        "pmid": "43160232",
+        "title": "Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160232/"
       },
       {
-        "pmid": "43109635",
-        "title": "Practice variation in renal function assessment for anticancer drug therapy: a cross-specialty survey across Japan Clinical Oncology Group Institutions.",
-        "pubdate": "2026 Nov 30",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43109635/"
+        "pmid": "43139048",
+        "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
+        "pubdate": "2026 Dec 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139048/"
       },
       {
-        "pmid": "43101000",
-        "title": "Efficacy and safety of neoadjuvant camrelizumab plus albumin-bound paclitaxel and carboplatin in stage II-IIIB lung squamous cell carcinoma: a single-arm, single-center, phase II trial.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43101000/"
+        "pmid": "43133922",
+        "title": "Correction to \"Aumolertinib with carboplatin-pemetrexed versus aumolertinib for nonsmall cell lung cancer with EGFR and concomitant tumor suppressor genes (ACROSS2): An open-label, multicenter, randomized phase 3 study\".",
+        "pubdate": "2026 Nov-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133922/"
       },
       {
-        "pmid": "43078700",
-        "title": "Variability in carboplatin dosing according to different equations for estimating renal function.",
-        "pubdate": "2026 Nov 24",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43078700/"
+        "pmid": "43131701",
+        "title": "Atezolizumab plus chemotherapy for Asian vs. non-Asian patients with extensive-stage small-cell lung cancer: A propensity score matched pooled analysis of four phase 3 trials.",
+        "pubdate": "2026 Sep 27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131701/"
       },
       {
-        "pmid": "43058872",
-        "title": "Phase IB trial of the BMI-1 inhibitor unesbulin plus neoadjuvant paclitaxel-carboplatin in advanced ovarian cancer.",
-        "pubdate": "2026 Aug 25",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43058872/"
+        "pmid": "43123259",
+        "title": "Dexamethasone-free neurokinin-1 receptor antagonist plus tropisetron versus dexamethasone plus tropisetron for moderately emetogenic chemotherapy: an open-label randomized non-inferiority trial.",
+        "pubdate": "2026 Dec 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43123259/"
       }
     ]
   },

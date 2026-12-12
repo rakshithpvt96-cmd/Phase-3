@@ -1,6 +1,156 @@
 {
-  "generated_at": "2026-12-11T02:24:29Z",
-  "new_trial_count": 0,
-  "new_trials": [],
-  "removed_trial_ids": []
+  "generated_at": "2026-12-12T00:16:13Z",
+  "new_trial_count": 3,
+  "new_trials": [
+    {
+      "nct_id": "NCT06850805",
+      "title": "Efficacy and Safety of 186 mcg of OPN-375 Nasal Spray Twice a Day (BID) in Adolescents With Chronic Rhinosinusitis Without Nasal Polyps",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Optinose US Inc.",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-11",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "lookback",
+      "conditions": [
+        "Chronic Rhinosinusitis Without Nasal Polyps"
+      ],
+      "interventions": [
+        {
+          "name": "OPN-375",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "OPN-375",
+        "Placebo"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06850805",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Optinose US Inc.",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Optinose%20US%20Inc.&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-12T00:16:13Z"
+      }
+    },
+    {
+      "nct_id": "NCT04498117",
+      "title": "Oregovomab Plus Chemo in Newly Diagnosed Patients With Advanced Epithelial Ovarian Cancer Following Optimal Debulking Surgery",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "CanariaBio Inc.",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-26",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Carcinoma, Ovarian Epithelial",
+        "Ovarian Neoplasms",
+        "Ovarian Cancer",
+        "Ovarian Serous Adenocarcinoma",
+        "Fallopian Tube Neoplasms",
+        "Fallopian Tube Adenocarcinoma",
+        "Fallopian Tube Serous Adenocarcinoma",
+        "Peritoneal Cancer",
+        "Peritoneal Carcinoma",
+        "Peritoneal Neoplasms"
+      ],
+      "interventions": [
+        {
+          "name": "Oregovomab",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Paclitaxel",
+          "type": "DRUG"
+        },
+        {
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Carboplatin",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Oregovomab",
+        "Paclitaxel",
+        "Carboplatin",
+        "Placebo"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT04498117",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "CanariaBio Inc.",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=CanariaBio%20Inc.&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-12T00:16:13Z"
+      }
+    },
+    {
+      "nct_id": "NCT06212999",
+      "title": "A Study to Evaluate the Long-Term Safety and Efficacy of Povorcitinib in Participants With Moderate to Severe Hidradenitis Suppurativa",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Incyte Corporation",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-12-26",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Hidradenitis Suppurativa (HS)"
+      ],
+      "interventions": [
+        {
+          "name": "Povorcitinib",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Povorcitinib"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06212999",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Incyte Corporation",
+        "ticker": "INCY",
+        "cik": "0000879169",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879169&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-07T20:35:57Z"
+      }
+    }
+  ],
+  "removed_trial_ids": [
+    "NCT07128550"
+  ]
 }

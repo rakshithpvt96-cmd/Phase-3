@@ -1,11 +1,11 @@
 {
   "drug_name": "Paclitaxel",
   "slug": "paclitaxel",
-  "enriched_at": "2026-11-20T16:43:11Z",
+  "enriched_at": "2026-12-12T00:17:09Z",
   "source_trial_ids": [
     "NCT03981796",
+    "NCT04498117",
     "NCT04634877",
-    "NCT04704934",
     "NCT05116462",
     "NCT05654454",
     "NCT06341335",
@@ -19,10 +19,10 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Akeso&type=10-K&dateb=&owner=include&count=40"
     },
     {
-      "name": "Daiichi Sankyo",
+      "name": "CanariaBio Inc.",
       "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Daiichi%20Sankyo&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=CanariaBio%20Inc.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Innovent Biologics (Suzhou) Co. Ltd.",
@@ -81,13 +81,13 @@
     "openfda_generic_names": [
       "PACLITAXEL"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4df3fda6-0b29-420e-ab91-81441ce914ed",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Gastric Cancer, Adenocarcinoma",
-    "slug": "gastric-cancer-adenocarcinoma"
+    "raw": "Non-Small Cell Lung Cancer",
+    "slug": "non-small-cell-lung-cancer"
   },
   "source_trials": [
     {
@@ -98,17 +98,17 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT04498117",
+      "title": "Oregovomab Plus Chemo in Newly Diagnosed Patients With Advanced Epithelial Ovarian Cancer Following Optimal Debulking Surgery",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT04498117",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT04634877",
       "title": "Study of Pembrolizumab (MK-3475) in Combination With Adjuvant Chemotherapy With or Without Radiotherapy in Participants With Newly Diagnosed Endometrial Cancer After Surgery With Curative Intent (MK-3475-B21 / KEYNOTE-B21 / ENGOT-en11 / GOG-3053)",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT04634877",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT04704934",
-      "title": "Trastuzumab Deruxtecan for Subjects With HER2-Positive Gastric Cancer or Gastro-Esophageal Junction Adenocarcinoma After Progression on or After a Trastuzumab-Containing Regimen (DESTINY-Gastric04)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT04704934",
       "has_results": false
     },
     {
@@ -144,34 +144,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43058872",
-        "title": "Phase IB trial of the BMI-1 inhibitor unesbulin plus neoadjuvant paclitaxel-carboplatin in advanced ovarian cancer.",
+        "pmid": "43151297",
+        "title": "Nab-paclitaxel plus gemcitabine combined with SHR-1701 and apatinib as first-line treatment for metastatic pancreatic ductal adenocarcinoma: a single-center, open-label, phase Ib/II trial protocol.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151297/"
+      },
+      {
+        "pmid": "43101000",
+        "title": "Efficacy and safety of neoadjuvant camrelizumab plus albumin-bound paclitaxel and carboplatin in stage II-IIIB lung squamous cell carcinoma: a single-arm, single-center, phase II trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43101000/"
+      },
+      {
+        "pmid": "43077437",
+        "title": "EPIK-B3: A phase 3 randomized trial of alpelisib and nab-paclitaxel in patients with advanced triple-negative breast cancer with PIK3CA mutation or PTEN loss.",
+        "pubdate": "2026 Nov 24",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43077437/"
+      },
+      {
+        "pmid": "43067927",
+        "title": "Efficacy of Nanocurcumin in Preventing Paclitaxel-Induced Peripheral Neuropathy Among Breast Cancer Patients: Findings from a Double-Blind, Randomized, Placebo-Controlled Clinical Trial.",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43067927/"
+      },
+      {
+        "pmid": "43065084",
+        "title": "Combined effects of aerobic interval training and hesperidin supplementation on inflammatory and oxidative stress markers in a rat model of paclitaxel-induced neuropathy: evidence for additive therapeutic effects.",
         "pubdate": "2026 Aug 25",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43058872/"
-      },
-      {
-        "pmid": "43054860",
-        "title": "Beyond organ-based therapy: Genome-directed treatment of metastatic gastric-type endocervical adenocarcinoma.",
-        "pubdate": "2026 Oct",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43054860/"
-      },
-      {
-        "pmid": "43040603",
-        "title": "Quality of Life Outcomes From the Phase 3 Study of Atezolizumab + Bevacizumab and Chemotherapy (ATTLAS, KCSG-LU19-04) in EGFR/ALK-Mutated Non-Small-Cell Lung Cancer.",
-        "pubdate": "2026 Nov",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43040603/"
-      },
-      {
-        "pmid": "43024239",
-        "title": "Tumor Treating Fields and Quality of Life Among Patients With Locally Advanced Pancreatic Adenocarcinoma: A Secondary Analysis of a Randomized Clinical Trial.",
-        "pubdate": "2026 Nov 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43024239/"
-      },
-      {
-        "pmid": "43018983",
-        "title": "Perioperative Camrelizumab Plus Chemotherapy in Locally Advanced Head and Neck Squamous Cell Carcinoma: A Randomized Clinical Trial.",
-        "pubdate": "2026 Nov 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43018983/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43065084/"
       }
     ]
   },

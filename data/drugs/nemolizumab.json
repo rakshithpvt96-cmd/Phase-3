@@ -1,9 +1,8 @@
 {
   "drug_name": "Nemolizumab",
   "slug": "nemolizumab",
-  "enriched_at": "2026-11-11T16:57:30Z",
+  "enriched_at": "2026-12-12T00:16:46Z",
   "source_trial_ids": [
-    "NCT03989206",
     "NCT04204616"
   ],
   "sponsors": [
@@ -45,17 +44,10 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Moderate-to-Severe Atopic Dermatitis",
-    "slug": "moderate-to-severe-atopic-dermatitis"
+    "raw": "Prurigo Nodularis",
+    "slug": "prurigo-nodularis"
   },
   "source_trials": [
-    {
-      "nct_id": "NCT03989206",
-      "title": "Long-term Safety and Efficacy of Nemolizumab With Moderate-to-severe Atopic Dermatitis",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT03989206",
-      "has_results": false
-    },
     {
       "nct_id": "NCT04204616",
       "title": "A Long-term Study of Nemolizumab (CD14152) in Participants With Prurigo Nodularis (PN)",
@@ -102,6 +94,17 @@
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Povorcitinib",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Incyte Corporation"
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Incyte Corporation"
+      }
+    ]
   }
 }
