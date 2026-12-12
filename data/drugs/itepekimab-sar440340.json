@@ -1,9 +1,8 @@
 {
   "drug_name": "Itepekimab (SAR440340)",
   "slug": "itepekimab-sar440340",
-  "enriched_at": "2026-12-05T16:16:13Z",
+  "enriched_at": "2026-12-12T23:05:46Z",
   "source_trial_ids": [
-    "NCT06208306",
     "NCT06834347",
     "NCT06834360"
   ],
@@ -46,17 +45,10 @@
     }
   },
   "condition": {
-    "raw": "Chronic Obstructive Pulmonary Disease",
-    "slug": "chronic-obstructive-pulmonary-disease"
+    "raw": "Chronic Rhinosinusitis With Nasal Polyps",
+    "slug": "chronic-rhinosinusitis-with-nasal-polyps"
   },
   "source_trials": [
-    {
-      "nct_id": "NCT06208306",
-      "title": "A Study to Investigate Long-term Safety and Tolerability of Itepekimab in Participants With COPD",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT06208306",
-      "has_results": false
-    },
     {
       "nct_id": "NCT06834347",
       "title": "A Phase 3 Study to Assess the Efficacy, Safety, and Tolerability of Itepekimab (Anti-IL-33 mAb) in Participants With Inadequately-controlled Chronic Rhinosinusitis With Nasal Polyps",
