@@ -1,7 +1,7 @@
 {
   "drug_name": "QL1207H injection",
   "slug": "ql1207h-injection",
-  "enriched_at": "2026-12-05T17:25:31Z",
+  "enriched_at": "2026-12-13T00:24:45Z",
   "source_trial_ids": [
     "NCT07489586"
   ],
@@ -56,40 +56,46 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43139071",
-        "title": "Senolytic UBX1325 (foselutoclax) in diabetic macular edema: the ASPIRE phase 2b trial.",
-        "pubdate": "2026 Dec 4",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43139071/"
+        "pmid": "43175217",
+        "title": "Perineural Dexmedetomidine Added to Dexamethasone in Ultrasound-Guided Pudendal Nerve Block: A Randomized Controlled Trial of Block Duration and Neurological Outcomes.",
+        "pubdate": "2026 Nov 25",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43175217/"
       },
       {
-        "pmid": "43138189",
-        "title": "Intraoperative autologous platelet-rich stroma injection as add-on to fistula curettage and closure of the internal orifice for the treatment of patients with therapy-refractory perianal fistulizing Crohn's disease: pilot data compared with data from a prospective cohort.",
-        "pubdate": "2026 Dec 4",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43138189/"
+        "pmid": "43172085",
+        "title": "The effects of facilitated tucking, ShotBlocker®, and their combination on pain intensity during hepatitis B vaccination in healthy full-term infants: A randomized controlled trial.",
+        "pubdate": "2026 Dec 11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43172085/"
       },
       {
-        "pmid": "43134064",
-        "title": "Mesenchymal stem cell therapy with darvadstrocel injections for perianal fistulizing Crohn's disease: making sense of the clinical trial evidence.",
-        "pubdate": "2026 Dec 4",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43134064/"
+        "pmid": "43170434",
+        "title": "Patient-Reported Improvement and Decisional Satisfaction in a Clinical Trial for Autologous Muscle-Derived Cells for Female Stress Urinary Incontinence.",
+        "pubdate": "2026 Dec 11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43170434/"
       },
       {
-        "pmid": "43133368",
-        "title": "Ultrasound-guided superior laryngeal nerve block reduces the cardiovascular response during bronchoscopy in awake patients: a randomised controlled trial.",
-        "pubdate": "2026 Sep 15",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43133368/"
+        "pmid": "43169498",
+        "title": "Effect of Low-Dose Esketamine on Fospropofol Disodium-Induced Paresthesia and Postoperative Recovery in Women Undergoing Laparoscopic Surgery: A Prospective, Randomized, Double-Blind, Controlled Trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43169498/"
       },
       {
-        "pmid": "43133202",
-        "title": "Evaluation of preprocedural hemogram parameters and systemic inflammatory indices following combined pulsed radiofrequency and transforaminal epidural steroid injection: a retrospective study.",
-        "pubdate": "2026 Oct 7",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43133202/"
+        "pmid": "43168889",
+        "title": "Efficacy and safety of intravitreal dexamethasone implant combined with compound danshen dripping pills in refractory diabetic macular edema: a randomized controlled trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43168889/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Aflibercept",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Adverum Biotechnologies, Inc."
+      }
+    ]
   }
 }

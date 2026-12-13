@@ -1,7 +1,7 @@
 {
   "drug_name": "Sodium Hyaluronate Injection",
   "slug": "sodium-hyaluronate-injection",
-  "enriched_at": "2026-12-05T17:28:17Z",
+  "enriched_at": "2026-12-13T00:27:30Z",
   "source_trial_ids": [
     "NCT06570291"
   ],
@@ -60,6 +60,12 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43142592",
+        "title": "Natural Polymer-Based Microparticles and Microgels for Bone Tissue Engineering: From Design Principles to Clinical Translation.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43142592/"
+      },
+      {
         "pmid": "43071835",
         "title": "Systematic Assessment of an Injectable Hybrid-molecular-weight Hyaluronic Acid Formulation in Skin Hydration, Elasticity, and Collagen Remodeling: In vitro, in vivo, and Randomized Controlled Trial Evidence.",
         "pubdate": "2026 Nov 23",
@@ -82,18 +88,18 @@
         "title": "Multiple intra-articular injections of umbilical cord mesenchymal stem cells in treating severe knee osteoarthritis: a triple-blind randomized controlled trial.",
         "pubdate": "2026 Aug 6",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42972476/"
-      },
-      {
-        "pmid": "42878425",
-        "title": "Areas of High Risk and High Reward: Temple, Nose, Lip, and Jawline Filler.",
-        "pubdate": "2026 Nov 1",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42878425/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "JOINTSTEM",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: R-Bio"
+      }
+    ]
   }
 }
