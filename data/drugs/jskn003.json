@@ -1,11 +1,18 @@
 {
   "drug_name": "JSKN003",
   "slug": "jskn003",
-  "enriched_at": "2026-12-12T23:45:27Z",
+  "enriched_at": "2026-12-16T03:00:40Z",
   "source_trial_ids": [
+    "NCT06751485",
     "NCT06846437"
   ],
   "sponsors": [
+    {
+      "name": "Jiangsu Alphamab Biopharmaceuticals Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20Alphamab%20Biopharmaceuticals%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Shanghai JMT-Bio Inc.",
       "ticker": null,
@@ -44,6 +51,13 @@
     "slug": "unrespectable-locally-advanced-and-or-metastatic-her2-positive-breast-cancer-participants"
   },
   "source_trials": [
+    {
+      "nct_id": "NCT06751485",
+      "title": "JSKN003 in Platinum-Resistant, Relapsed Epithelial Ovarian Cancer",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06751485",
+      "has_results": false
+    },
     {
       "nct_id": "NCT06846437",
       "title": "JSKN003 Versus Trastuzumab Emtansine (T-DM1) for HER2-Positive, Advanced Breast Cancer",

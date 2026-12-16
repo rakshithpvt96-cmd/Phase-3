@@ -1,22 +1,15 @@
 {
   "drug_name": "Cisplatin",
   "slug": "cisplatin",
-  "enriched_at": "2026-11-26T17:36:04Z",
+  "enriched_at": "2026-12-16T02:52:34Z",
   "source_trial_ids": [
     "NCT04129502",
     "NCT04634877",
+    "NCT04658862",
     "NCT05116462",
-    "NCT06123884",
-    "NCT06151574",
-    "NCT06687369"
+    "NCT06151574"
   ],
   "sponsors": [
-    {
-      "name": "Bio-Thera Solutions",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Bio-Thera%20Solutions&type=10-K&dateb=&owner=include&count=40"
-    },
     {
       "name": "Boehringer Ingelheim",
       "ticker": null,
@@ -30,6 +23,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Innovent%20Biologics%20%28Suzhou%29%20Co.%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "Janssen Research & Development, LLC",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Janssen%20Research%20%26%20Development%2C%20LLC&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Merck Sharp & Dohme LLC",
       "ticker": null,
       "market_cap_display": null,
@@ -40,12 +39,6 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Takeda&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "mAbxience Research S.L.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=mAbxience%20Research%20S.L.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -80,13 +73,13 @@
     "openfda_generic_names": [
       "CISPLATIN"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93edf309-993c-48ec-be90-27d89c86b62b",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00396546-6a80-4b9f-a5f8-c22c1d1bb173",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Non Squamous Non Small Cell Lung Cancer",
-    "slug": "non-squamous-non-small-cell-lung-cancer"
+    "raw": "Advanced/Metastatic Non-Small Cell Lung Cancer (NSCLC)",
+    "slug": "advanced-metastatic-non-small-cell-lung-cancer-nsclc"
   },
   "source_trials": [
     {
@@ -104,17 +97,17 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT04658862",
+      "title": "A Study of TAR-200 in Combination With Cetrelimab Versus Concurrent Chemoradiotherapy in Participants With Muscle-invasive Bladder Cancer (MIBC) of the Bladder",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT04658862",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT05116462",
       "title": "Neoadjuvant and Adjuvant Therapy Studies of Sindilizumab in Resectable Lung Cancer",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05116462",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT06123884",
-      "title": "BAT1308 Combined with Platinum-Based Chemotherapy± Bevacizumab for PDL1-Positive (CPS ≥1) Cervical Cancer",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06123884",
       "has_results": false
     },
     {
@@ -123,53 +116,67 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06151574",
       "has_results": false
-    },
-    {
-      "nct_id": "NCT06687369",
-      "title": "A Study to Compare Pharmacokinetics, Efficacy, Safety, and Immunogenicity of MB12 (Proposed Pembrolizumab Biosimilar) to Keytruda® in Non-small Cell Lung Cancer (BENITO Study)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06687369",
-      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43082482",
-        "title": "Update on the Systemic Treatment of Biliary Tract Cancer in Canada.",
-        "pubdate": "2026 Nov 19",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43082482/"
+        "pmid": "43163061",
+        "title": "Metastatic Neuroendocrine Carcinoma of the Cervix With Negative HPV Testing: A Case Report.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163061/"
       },
       {
-        "pmid": "43063870",
-        "title": "Co-targeting VEGF and PD-(L)1 in gastrointestinal cancers: biology, clinical landscape, and therapeutic frontiers.",
-        "pubdate": "2026 Nov 18",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43063870/"
+        "pmid": "43161361",
+        "title": "Multicenter randomized phase II trial comparing chemoradiotherapy and triplet chemotherapy as initial induction therapy for clinical T4b esophageal cancer: long term results.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161361/"
       },
       {
-        "pmid": "43045680",
-        "title": "Cadonilimab plus gemcitabine and cisplatin as first-line treatment for unresectable locally advanced or metastatic biliary tract malignancies: the phase II bicureX clinical trial.",
-        "pubdate": "2026 Oct 19",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43045680/"
+        "pmid": "43160232",
+        "title": "Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160232/"
       },
       {
-        "pmid": "43040603",
-        "title": "Quality of Life Outcomes From the Phase 3 Study of Atezolizumab + Bevacizumab and Chemotherapy (ATTLAS, KCSG-LU19-04) in EGFR/ALK-Mutated Non-Small-Cell Lung Cancer.",
-        "pubdate": "2026 Nov",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43040603/"
+        "pmid": "43143480",
+        "title": "After VOLGA: How Much Perioperative Therapy Does Muscle-invasive Bladder Cancer Need?",
+        "pubdate": "2026 Dec 5",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43143480/"
       },
       {
-        "pmid": "43037986",
-        "title": "Study Rationale, Enrollment Characteristics, and Central Review of Clinical Stage: The INTACT Randomized Clinical Trial.",
-        "pubdate": "2026 Nov 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43037986/"
+        "pmid": "43139048",
+        "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
+        "pubdate": "2026 Dec 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139048/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "eftilagimod alfa",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Immutep S.A.S."
+      },
+      {
+        "name": "carboplatin plus paclitaxel",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Immutep S.A.S."
+      },
+      {
+        "name": "cisplatin or carboplatin + pemetrexed",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Immutep S.A.S."
+      },
+      {
+        "name": "pembrolizumab (KEYTRUDA®)",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Immutep S.A.S."
+      }
+    ]
   }
 }

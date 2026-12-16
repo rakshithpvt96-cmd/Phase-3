@@ -1,10 +1,9 @@
 {
   "drug_name": "Carfilzomib",
   "slug": "carfilzomib",
-  "enriched_at": "2026-11-14T14:02:09Z",
+  "enriched_at": "2026-12-16T02:52:06Z",
   "source_trial_ids": [
-    "NCT05552976",
-    "NCT06152575"
+    "NCT05552976"
   ],
   "sponsors": [
     {
@@ -12,12 +11,6 @@
       "ticker": "BMY",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Pfizer",
-      "ticker": "PFE",
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -34,10 +27,10 @@
     }
   },
   "mechanism": {
-    "chembl_id": null,
-    "target_chembl_id": null,
-    "target_name": null,
-    "mechanism_of_action_chembl": null
+    "chembl_id": "CHEMBL451887",
+    "target_chembl_id": "CHEMBL2364701",
+    "target_name": "26S proteasome",
+    "mechanism_of_action_chembl": "26S proteasome inhibitor"
   },
   "fda_label": {
     "has_label": true,
@@ -57,8 +50,8 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Multiple Myeloma",
-    "slug": "multiple-myeloma"
+    "raw": "Relapsed or Refractory Multiple Myeloma",
+    "slug": "relapsed-or-refractory-multiple-myeloma"
   },
   "source_trials": [
     {
@@ -67,63 +60,71 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05552976",
       "has_results": false
-    },
-    {
-      "nct_id": "NCT06152575",
-      "title": "MagnetisMM-32: A Study to Learn About the Study Medicine Called Elranatamab in People With Multiple Myeloma (MM) That Has Come Back After Taking Other Treatments (Including Prior Treatment With an Anti-CD38 Antibody and Lenalidomide)",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06152575",
-      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43190629",
+        "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
+        "pubdate": "2026 Dec 15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43190629/"
+      },
+      {
+        "pmid": "43180180",
+        "title": "Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43180180/"
+      },
+      {
+        "pmid": "43172233",
+        "title": "Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial.",
+        "pubdate": "2026 Dec 11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43172233/"
+      },
+      {
+        "pmid": "43164428",
+        "title": "Carfilzomib and Lenalidomide-Based Treatment for Elderly Patients With Primary Plasma Cell Leukemia: Long-Term Follow-Up of the EMN12/HOVON-129 Study.",
+        "pubdate": "2026 Dec 10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43164428/"
+      },
+      {
         "pmid": "42970164",
         "title": "Teclistamab Plus Daratumumab Versus Standard Daratumumab-Based Proteasome Inhibitor Combinations for Relapsed/Refractory Multiple Myeloma: An Inverse Probability of Treatment Weighting Analysis.",
         "pubdate": "2026 Nov 2",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42970164/"
-      },
-      {
-        "pmid": "42699035",
-        "title": "From toxicity to immunity: Evaluating CAR-T and conventional therapies in multiple myeloma through quality-adjusted life year (QALY) outcomes.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42699035/"
-      },
-      {
-        "pmid": "42515832",
-        "title": "A Simulation-Based Assessment of Dosage Regimen Appropriateness for Multiple Myeloma Medicines Reflecting Demographic and Ethnic Differences.",
-        "pubdate": "2026 Aug",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42515832/"
-      },
-      {
-        "pmid": "42456135",
-        "title": "Continuous or Fixed-Duration Maintenance Therapy in Multiple Myeloma.",
-        "pubdate": "2026 Jul 16",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42456135/"
-      },
-      {
-        "pmid": "42363804",
-        "title": "Plain language summary of publication of how long people with relapsed multiple myeloma lived after treatment in the IKEMA study: Isatuximab plus carfilzomib and dexamethasone versus carfilzomib and dexamethasone.",
-        "pubdate": "2026 Jun",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42363804/"
       }
     ]
   },
   "related_drugs": {
-    "method": "ctgov_same_condition",
+    "method": "chembl_same_target",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
       {
-        "name": "Motixafortide+G-CSF",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Guangzhou Gloria Biosciences Co., Ltd."
+        "name": "BORTEZOMIB",
+        "chembl_id": "CHEMBL325041",
+        "reason": "same target: 26S proteasome"
       },
       {
-        "name": "Placebo+G-CSF",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Guangzhou Gloria Biosciences Co., Ltd."
+        "name": "IXAZOMIB CITRATE",
+        "chembl_id": "CHEMBL3545432",
+        "reason": "same target: 26S proteasome"
+      },
+      {
+        "name": "OPROZOMIB",
+        "chembl_id": "CHEMBL2103884",
+        "reason": "same target: 26S proteasome"
+      },
+      {
+        "name": "IXAZOMIB",
+        "chembl_id": "CHEMBL2141296",
+        "reason": "same target: 26S proteasome"
+      },
+      {
+        "name": "BORTEZOMIB D-MANNITOL",
+        "chembl_id": "CHEMBL5315122",
+        "reason": "same target: 26S proteasome"
       }
     ]
   }

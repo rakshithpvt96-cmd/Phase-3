@@ -1,0 +1,105 @@
+{
+  "drug_name": "Acotiamide",
+  "slug": "acotiamide",
+  "enriched_at": "2026-12-16T02:57:27Z",
+  "source_trial_ids": [
+    "NCT07174297"
+  ],
+  "sponsors": [
+    {
+      "name": "Getz Pharma",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Getz%20Pharma&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 5282338,
+    "iupac_name": "N-[2-[di(propan-2-yl)amino]ethyl]-2-[(2-hydroxy-4,5-dimethoxybenzoyl)amino]-1,3-thiazole-4-carboxamide",
+    "molecular_formula": "C21H30N4O5S",
+    "molecular_weight": "450.6",
+    "canonical_smiles": null,
+    "inchikey": "TWHZNAUBXFZMCA-UHFFFAOYSA-N",
+    "rxnorm": {
+      "rxcui": "1948209",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2107723",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Acotiamide+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Acotiamide+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Acotiamide+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Postprandial Distress Syndrome",
+    "slug": "postprandial-distress-syndrome"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07174297",
+      "title": "Acotiamide vs Itopride in Postprandial Distress Syndrome",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07174297",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "41692899",
+        "title": "Efficacy and safety of acotiamide in esophagogastric junction outflow obstruction: a placebo-controlled phase II trial.",
+        "pubdate": "2026 Apr",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41692899/"
+      },
+      {
+        "pmid": "41553253",
+        "title": "Clinical Trial: Efficacy and Safety of Velusetrag in Chronic Intestinal Pseudo-Obstruction: A Randomized, Phase 2, Placebo-Controlled, Crossover, Multiple (n = 1), Proof-of-Concept Study.",
+        "pubdate": "2026 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41553253/"
+      },
+      {
+        "pmid": "39370871",
+        "title": "Is It Possible to Regenerate the Underactive Detrusor? Part 1. Molecular and Stem Cell Therapies Targeting the Urinary Bladder and Neural Axis - ICI-RS 2024.",
+        "pubdate": "2025 Mar",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39370871/"
+      },
+      {
+        "pmid": "34692320",
+        "title": "Efficacy and Safety of Acotiamide Versus Mosapride in Patients With Functional Dyspepsia Associated With Meal-Induced Postprandial Distress Syndrome: A Phase III Randomized Clinical Trial.",
+        "pubdate": "2021 Sep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34692320/"
+      },
+      {
+        "pmid": "33968542",
+        "title": "Efficacy and Safety of Orally Administered Acotiamide Extended-Release Tablets Among Functional Dyspepsia-Postprandial Distress Syndrome Patients: A Randomized, Double-Blind, Multicenter Study.",
+        "pubdate": "2021 Apr 8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33968542/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

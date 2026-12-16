@@ -1,0 +1,83 @@
+{
+  "drug_name": "IBI343",
+  "slug": "ibi343",
+  "enriched_at": "2026-12-16T02:54:04Z",
+  "source_trial_ids": [
+    "NCT06238843"
+  ],
+  "sponsors": [
+    {
+      "name": "Innovent Biologics (Suzhou) Co. Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Innovent%20Biologics%20%28Suzhou%29%20Co.%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": null,
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=IBI343+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=IBI343+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=IBI343+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Unresectable or Metastatic Gastric or Gastroesophageal Junction Adenocarcinoma",
+    "slug": "unresectable-or-metastatic-gastric-or-gastroesophageal-junction-adenocarcinoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06238843",
+      "title": "A Multicenter, Phase 3 Study of IBI343 Monotherapy Versus Treatment of Investigator's Choice in Subjects With Previously Treated, Claudin (CLDN) 18.2-positive, HER2-negative, Gastric or Gastroesophageal Junction Adenocarcinoma (G-HOPE-001)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06238843",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43142269",
+        "title": "Glycan-mediated site-specific conjugation for antibody-drug conjugates: enzymatic platforms, developability, manufacturing, and clinical translation.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43142269/"
+      },
+      {
+        "pmid": "39568595",
+        "title": "Technical, preclinical, and clinical developments of Fc-glycan-specific antibody-drug conjugates.",
+        "pubdate": "2025 Jan 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39568595/"
+      },
+      {
+        "pmid": "39183320",
+        "title": "Targeting Claudin-18.2 for cancer therapy: updates from 2024 ASCO annual meeting.",
+        "pubdate": "2024 Aug 26",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39183320/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

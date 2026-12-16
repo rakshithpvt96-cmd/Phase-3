@@ -1,0 +1,87 @@
+{
+  "drug_name": "B007",
+  "slug": "b007",
+  "enriched_at": "2026-12-16T02:57:39Z",
+  "source_trial_ids": [
+    "NCT06447597"
+  ],
+  "sponsors": [
+    {
+      "name": "Shanghai Jiaolian Drug Research and Development Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Jiaolian%20Drug%20Research%20and%20Development%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4464151",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=B007+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=B007+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=B007+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Generalized Myasthenia Gravis",
+    "slug": "generalized-myasthenia-gravis"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06447597",
+      "title": "A Clinical Study of B007 in the Treatment of Generalized Myasthenia Gravis.",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06447597",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "39587825",
+        "title": "Rationale and Design of Dual Antiplatelet Therapy in Patients with Coronary Multi-Vessel Disease (DAPT-MVD): A Multicenter, Randomized, Controlled Trial.",
+        "pubdate": "2024 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39587825/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "rozanolixizumab",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: UCB Biopharma SRL"
+      },
+      {
+        "name": "Remibrutinib (Blinded)",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
+      },
+      {
+        "name": "Remibrutinib (Open Label)",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
+      }
+    ]
+  }
+}

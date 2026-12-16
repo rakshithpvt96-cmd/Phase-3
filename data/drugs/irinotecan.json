@@ -1,12 +1,19 @@
 {
   "drug_name": "Irinotecan",
   "slug": "irinotecan",
-  "enriched_at": "2026-11-26T17:36:14Z",
+  "enriched_at": "2026-12-16T02:54:12Z",
   "source_trial_ids": [
+    "NCT06194734",
     "NCT06351020",
     "NCT06356311"
   ],
   "sponsors": [
+    {
+      "name": "Beijing Konruns Pharmaceutical Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Beijing%20Konruns%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "LaNova Medicines Zhejiang Co., Ltd.",
       "ticker": null,
@@ -62,6 +69,13 @@
   },
   "source_trials": [
     {
+      "nct_id": "NCT06194734",
+      "title": "A Study of KC1036 Versus Investigator's Choice of Chemotherapy in Patients With Advanced Esophageal Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06194734",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06351020",
       "title": "LM-302 for the Treatment of Subjects With Claudin18.2-Positive Gastric and Gastroesophageal Junction Adenocarcinoma.",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -80,6 +94,24 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43182829",
+        "title": "Adebrelimab beyond progression plus chemotherapy or targeted therapy as second-line treatment for extensive-stage small cell lung cancer (Able): A single-arm, exploratory trial.",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43182829/"
+      },
+      {
+        "pmid": "43146807",
+        "title": "Tislelizumab, Bevacizumab, and Chemotherapy in PD-L1-Positive, RAS-Mutant Metastatic Colorectal Cancer: A Phase II Clinical Trial.",
+        "pubdate": "2026 Dec 7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43146807/"
+      },
+      {
+        "pmid": "43143305",
+        "title": "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial.",
+        "pubdate": "2026 Dec 5",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43143305/"
+      },
+      {
         "pmid": "43019770",
         "title": "Interpretable Prediction of Lymphopenia Following Neoadjuvant Chemoradiotherapy for rectal Cancer: An Analysis of the ARISTOTLE randomized phase 3 Trial.",
         "pubdate": "2026 Oct 14",
@@ -90,24 +122,6 @@
         "title": "Izalontamab Brengitecan in Recurrent or Metastatic Esophageal Squamous Cell Carcinoma: The PANKU-Esophagus01 Randomized Clinical Trial.",
         "pubdate": "2026 Nov 12",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43018949/"
-      },
-      {
-        "pmid": "42971611",
-        "title": "Chidamide combined with dinutuximab beta, irinotecan and temozolomide for relapsed or refractory neuroblastoma in children: protocol for a prospective, single-centre, open-label, single-arm, phase II study in China.",
-        "pubdate": "2026 Nov 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42971611/"
-      },
-      {
-        "pmid": "42955495",
-        "title": "Treatment Options After Recurrence Following Perioperative Durvalumab Plus FLOT for Gastric and Gastroesophageal Junction Adenocarcinoma: A Biology-First Sequencing Framework.",
-        "pubdate": "2026 Oct 28",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42955495/"
-      },
-      {
-        "pmid": "42914998",
-        "title": "Perioperative chemotherapy and stereotactic body radiotherapy versus perioperative chemotherapy alone in patients with high-risk, localised pancreatic cancer (MASTERPLAN): an open-label, phase 2, multicentre, randomised trial of the Australasian Gastro-Intestinal Trials Group.",
-        "pubdate": "2026 Oct 23",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42914998/"
       }
     ]
   },

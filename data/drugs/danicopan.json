@@ -1,7 +1,7 @@
 {
   "drug_name": "Danicopan",
   "slug": "danicopan",
-  "enriched_at": "2026-11-14T14:02:51Z",
+  "enriched_at": "2026-12-16T02:58:50Z",
   "source_trial_ids": [
     "NCT05389449"
   ],
@@ -27,10 +27,10 @@
     }
   },
   "mechanism": {
-    "chembl_id": null,
-    "target_chembl_id": null,
-    "target_name": null,
-    "mechanism_of_action_chembl": null
+    "chembl_id": "CHEMBL4250860",
+    "target_chembl_id": "CHEMBL2176771",
+    "target_name": "Complement factor D",
+    "mechanism_of_action_chembl": "Complement factor D inhibitor"
   },
   "fda_label": {
     "has_label": true,
@@ -57,7 +57,7 @@
     {
       "nct_id": "NCT05389449",
       "title": "A Long-term Safety and Efficacy Study of Danicopan as an Add-on Therapy to Complement Component 5 Inhibitor (C5i) in Participants With PNH",
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "url": "https://clinicaltrials.gov/study/NCT05389449",
       "has_results": false
     }
@@ -98,38 +98,13 @@
     ]
   },
   "related_drugs": {
-    "method": "ctgov_same_condition",
+    "method": "chembl_same_target",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
       {
-        "name": "Ravulizumab",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Regeneron Pharmaceuticals"
-      },
-      {
-        "name": "Pozelimab",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Regeneron Pharmaceuticals"
-      },
-      {
-        "name": "Cemdisiran",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Regeneron Pharmaceuticals"
-      },
-      {
-        "name": "Eculizumab",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Regeneron Pharmaceuticals"
-      },
-      {
-        "name": "NTQ5082 capsules 200 mg",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Nanjing Chia-tai Tianqing Pharmaceutical"
-      },
-      {
-        "name": "Eculizumab Injection",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Nanjing Chia-tai Tianqing Pharmaceutical"
+        "name": "LAMPALIZUMAB",
+        "chembl_id": "CHEMBL2109408",
+        "reason": "same target: Complement factor D"
       }
     ]
   }

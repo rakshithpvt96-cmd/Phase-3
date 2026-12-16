@@ -1,7 +1,7 @@
 {
   "drug_name": "Paclitaxel",
   "slug": "paclitaxel",
-  "enriched_at": "2026-12-12T00:17:09Z",
+  "enriched_at": "2026-12-16T02:55:11Z",
   "source_trial_ids": [
     "NCT03981796",
     "NCT04498117",
@@ -9,7 +9,8 @@
     "NCT05116462",
     "NCT05654454",
     "NCT06341335",
-    "NCT06356311"
+    "NCT06356311",
+    "NCT06751485"
   ],
   "sponsors": [
     {
@@ -29,6 +30,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Innovent%20Biologics%20%28Suzhou%29%20Co.%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Jiangsu Alphamab Biopharmaceuticals Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20Alphamab%20Biopharmaceuticals%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Mabscale, LLC",
@@ -138,11 +145,36 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06356311",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT06751485",
+      "title": "JSKN003 in Platinum-Resistant, Relapsed Epithelial Ovarian Cancer",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06751485",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43189882",
+        "title": "Comprehensive genomic profiling identifies an actionable ERBB2 p.Ser310Phe mutation leading to tucatinib, trastuzumab and capecitabine treatment in metastatic cervical cancer: a case report.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189882/"
+      },
+      {
+        "pmid": "43182829",
+        "title": "Adebrelimab beyond progression plus chemotherapy or targeted therapy as second-line treatment for extensive-stage small cell lung cancer (Able): A single-arm, exploratory trial.",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43182829/"
+      },
+      {
+        "pmid": "43179152",
+        "title": "Effectiveness of Combined Herbal Medicine and Paclitaxel-Based Chemotherapy: A Systematic Review and Meta-Analysis.",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179152/"
+      },
       {
         "pmid": "43151297",
         "title": "Nab-paclitaxel plus gemcitabine combined with SHR-1701 and apatinib as first-line treatment for metastatic pancreatic ductal adenocarcinoma: a single-center, open-label, phase Ib/II trial protocol.",
@@ -154,24 +186,6 @@
         "title": "Efficacy and safety of neoadjuvant camrelizumab plus albumin-bound paclitaxel and carboplatin in stage II-IIIB lung squamous cell carcinoma: a single-arm, single-center, phase II trial.",
         "pubdate": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43101000/"
-      },
-      {
-        "pmid": "43077437",
-        "title": "EPIK-B3: A phase 3 randomized trial of alpelisib and nab-paclitaxel in patients with advanced triple-negative breast cancer with PIK3CA mutation or PTEN loss.",
-        "pubdate": "2026 Nov 24",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43077437/"
-      },
-      {
-        "pmid": "43067927",
-        "title": "Efficacy of Nanocurcumin in Preventing Paclitaxel-Induced Peripheral Neuropathy Among Breast Cancer Patients: Findings from a Double-Blind, Randomized, Placebo-Controlled Clinical Trial.",
-        "pubdate": "2026 Jan-Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43067927/"
-      },
-      {
-        "pmid": "43065084",
-        "title": "Combined effects of aerobic interval training and hesperidin supplementation on inflammatory and oxidative stress markers in a rat model of paclitaxel-induced neuropathy: evidence for additive therapeutic effects.",
-        "pubdate": "2026 Aug 25",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43065084/"
       }
     ]
   },

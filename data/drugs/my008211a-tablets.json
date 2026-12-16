@@ -1,0 +1,95 @@
+{
+  "drug_name": "MY008211A tablets",
+  "slug": "my008211a-tablets",
+  "enriched_at": "2026-12-16T03:01:37Z",
+  "source_trial_ids": [
+    "NCT06933914"
+  ],
+  "sponsors": [
+    {
+      "name": "Wuhan Createrna Science and Technology Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Wuhan%20Createrna%20Science%20and%20Technology%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL942",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": "Unknown"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=MY008211A%20tablets+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=MY008211A%20tablets+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=MY008211A%20tablets+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+    "slug": "paroxysmal-nocturnal-hemoglobinuria-pnh"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06933914",
+      "title": "Long-term Safety and Tolerability of MY008211A Tablets in Patients With Paroxysmal Nocturnal Hemoglobinuria",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06933914",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43190886",
+        "title": "Clinical Considerations for the Management of Peripheral Edema in Individuals Receiving Diazoxide Choline Extended-Release Tablet in the PWS Trials: A Vodcast.",
+        "pubdate": "2026 Dec 15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43190886/"
+      },
+      {
+        "pmid": "43189143",
+        "title": "Fitness of Routinely Collected Data in Community Oncology: A Retrospective Cohort Study of Palbociclib Practice.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189143/"
+      },
+      {
+        "pmid": "43189117",
+        "title": "Creatine monohydrate supplementation for persistent postconcussive symptoms 6-18 months after concussion: a randomized controlled pilot study.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189117/"
+      },
+      {
+        "pmid": "43181387",
+        "title": "Efficacy and Safety of Orforglipron in Japanese Participants With Obesity or Overweight: Subpopulation Analysis of the ATTAIN-1 Trial.",
+        "pubdate": "2026 Dec 13",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181387/"
+      },
+      {
+        "pmid": "43181161",
+        "title": "Oral ADT Adherence and Persistence: A Narrative Review of Indirect Evidence on Relugolix Versus Injectable Therapies.",
+        "pubdate": "2026 Nov 24",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181161/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

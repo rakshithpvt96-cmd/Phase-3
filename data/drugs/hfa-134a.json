@@ -1,0 +1,131 @@
+{
+  "drug_name": "HFA-134a",
+  "slug": "hfa-134a",
+  "enriched_at": "2026-12-16T03:00:19Z",
+  "source_trial_ids": [
+    "NCT07645248"
+  ],
+  "sponsors": [
+    {
+      "name": "GlaxoSmithKline",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=GlaxoSmithKline&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 13129,
+    "iupac_name": "1,1,1,2-tetrafluoroethane",
+    "molecular_formula": "C2H2F4",
+    "molecular_weight": "102.03",
+    "canonical_smiles": null,
+    "inchikey": "LVGUZGTVOIAKKC-UHFFFAOYSA-N",
+    "rxnorm": {
+      "rxcui": "1311560",
+      "generic_name": "norflurane",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2104432",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=HFA-134a+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=HFA-134a+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=HFA-134a+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Asthma",
+    "slug": "asthma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07645248",
+      "title": "A Study to Compare Safety of 4 Weeks Exposure to Propellants Hydrofluoroalkane 1,1-difluoroethane (HFA-152a) and HFA-1,1,1,2-tetrafluoroethane (134a)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07645248",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42954429",
+        "title": "Pharmacodynamic Equivalence and Safety of Budesonide/Glycopyrrolate/Formoterol Fumarate With a Next-Generation Propellant Versus Hydrofluoroalkane-134a Propellant: A Randomized Phase 3 Study in Chronic Obstructive Pulmonary Disease.",
+        "pubdate": "2026 Nov 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42954429/"
+      },
+      {
+        "pmid": "42461285",
+        "title": "Mucociliary Clearance Following a Next-Generation Propellant Versus Hydrofluoroalkane-134a via Pressurized Metered-Dose Inhaler: A Randomized, Double-Blind, Two-Way Crossover Study in Healthy Adults.",
+        "pubdate": "2026 Jul 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42461285/"
+      },
+      {
+        "pmid": "40831469",
+        "title": "Safety of budesonide/glycopyrronium/formoterol fumarate dihydrate delivered by HFO-1234ze versus HFA-134a in chronic obstructive pulmonary disease: a phase 3, multi-site, randomised, double-blind, parallel-group, active-comparator study.",
+        "pubdate": "2025 Sep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40831469/"
+      },
+      {
+        "pmid": "27269661",
+        "title": "Clinical Comparison: Fast-Acting and Traditional Topical Dental Anesthetic.",
+        "pubdate": "2016 Summer",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27269661/"
+      },
+      {
+        "pmid": "17368328",
+        "title": "Use of the cold test as a measure of pulpal anesthesia during endodontic therapy: a randomized, blinded, placebo-controlled clinical trial.",
+        "pubdate": "2007 Apr",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17368328/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Fp/ABS",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Teva Branded Pharmaceutical Products R&D LLC"
+      },
+      {
+        "name": "FP",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Teva Branded Pharmaceutical Products R&D LLC"
+      },
+      {
+        "name": "ABS",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Teva Branded Pharmaceutical Products R&D LLC"
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Teva Branded Pharmaceutical Products R&D LLC"
+      },
+      {
+        "name": "Benralizumab",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AstraZeneca"
+      }
+    ]
+  }
+}

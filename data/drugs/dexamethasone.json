@@ -1,10 +1,9 @@
 {
   "drug_name": "Dexamethasone",
   "slug": "dexamethasone",
-  "enriched_at": "2026-11-14T14:03:06Z",
+  "enriched_at": "2026-12-16T02:53:00Z",
   "source_trial_ids": [
-    "NCT05552976",
-    "NCT06152575"
+    "NCT05552976"
   ],
   "sponsors": [
     {
@@ -12,12 +11,6 @@
       "ticker": "BMY",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Pfizer",
-      "ticker": "PFE",
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -52,13 +45,13 @@
     "openfda_generic_names": [
       "DEXAMETHASONE"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b15200fb-1826-472b-a907-e677a272513b",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d9b22ca-c619-4ee3-98eb-74544d0d5cb3",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Multiple Myeloma",
-    "slug": "multiple-myeloma"
+    "raw": "Relapsed or Refractory Multiple Myeloma",
+    "slug": "relapsed-or-refractory-multiple-myeloma"
   },
   "source_trials": [
     {
@@ -67,64 +60,46 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05552976",
       "has_results": false
-    },
-    {
-      "nct_id": "NCT06152575",
-      "title": "MagnetisMM-32: A Study to Learn About the Study Medicine Called Elranatamab in People With Multiple Myeloma (MM) That Has Come Back After Taking Other Treatments (Including Prior Treatment With an Anti-CD38 Antibody and Lenalidomide)",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06152575",
-      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43031491",
-        "title": "EBNEO Commentary: Dexamethasone Eye Drops to Prevent Treatment-Requiring Retinopathy of Prematurity: The DROPROP Randomised Clinical Trial.",
-        "pubdate": "2026 Nov 14",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43031491/"
+        "pmid": "43190629",
+        "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
+        "pubdate": "2026 Dec 15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43190629/"
       },
       {
-        "pmid": "43022007",
-        "title": "Transcutaneous electrical acupoint stimulation versus sham stimulation and dexamethasone versus amisulpride for preventing postoperative nausea and vomiting after laparoscopic gynecologic surgery: protocol for a randomized 2 × 2 factorial trial.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43022007/"
+        "pmid": "43184026",
+        "title": "Association of Baseline Characteristics and Intraocular Pressure Elevation Following Dexamethasone Implant in Phase 3 MEAD Studies.",
+        "pubdate": "2026 Dec 14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43184026/"
       },
       {
-        "pmid": "43021552",
-        "title": "Olanzapine or prochlorperazine added to antiemetic therapy for persistent chemotherapy-induced nausea: an NCORP phase 3 RCT.",
-        "pubdate": "2026 Nov 13",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43021552/"
+        "pmid": "43180180",
+        "title": "Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43180180/"
       },
       {
-        "pmid": "43005137",
-        "title": "PC6 injection enhanced the preventive effect against postoperative nausea of granisetron compared with intravenous injection in gynecological laparoscopic patients: a randomized controlled study.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43005137/"
+        "pmid": "43179928",
+        "title": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
+        "pubdate": "2026 Dec 12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179928/"
       },
       {
-        "pmid": "42970164",
-        "title": "Teclistamab Plus Daratumumab Versus Standard Daratumumab-Based Proteasome Inhibitor Combinations for Relapsed/Refractory Multiple Myeloma: An Inverse Probability of Treatment Weighting Analysis.",
-        "pubdate": "2026 Nov 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42970164/"
+        "pmid": "43175217",
+        "title": "Perineural Dexmedetomidine Added to Dexamethasone in Ultrasound-Guided Pudendal Nerve Block: A Randomized Controlled Trial of Block Duration and Neurological Outcomes.",
+        "pubdate": "2026 Nov 25",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43175217/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": [
-      {
-        "name": "Motixafortide+G-CSF",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Guangzhou Gloria Biosciences Co., Ltd."
-      },
-      {
-        "name": "Placebo+G-CSF",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Guangzhou Gloria Biosciences Co., Ltd."
-      }
-    ]
+    "items": []
   }
 }

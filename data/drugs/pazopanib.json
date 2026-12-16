@@ -1,0 +1,105 @@
+{
+  "drug_name": "Pazopanib",
+  "slug": "pazopanib",
+  "enriched_at": "2026-12-16T03:02:02Z",
+  "source_trial_ids": [
+    "NCT03592472"
+  ],
+  "sponsors": [
+    {
+      "name": "Xynomic Pharmaceuticals, Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Xynomic%20Pharmaceuticals%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 10113978,
+    "iupac_name": "5-[[4-[(2,3-dimethylindazol-6-yl)-methylamino]pyrimidin-2-yl]amino]-2-methylbenzenesulfonamide",
+    "molecular_formula": "C21H23N7O2S",
+    "molecular_weight": "437.5",
+    "canonical_smiles": null,
+    "inchikey": "CUIHSIWYWATEQL-UHFFFAOYSA-N",
+    "rxnorm": {
+      "rxcui": "714438",
+      "generic_name": "pazopanib",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL477772",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Pazopanib is a multi-tyrosine kinase inhibitor of vascular endothelial growth factor receptor (VEGFR)-1, VEGFR-2, VEGFR-3, platelet-derived growth factor receptor (PDGFR)-ɑ and -β, fibroblast growth factor receptor (FGFR)-1 and -3, cytokine receptor (Kit), interleukin-2 receptor-inducible T-cell kinase (Itk), lymphocyte-specific protein tyrosine kinase (Lck), and transmembrane glycoprotein receptor tyrosine kinase (c­-Fms). In vitro, pazopanib inhibited ligand-induced autophosphorylation of VEGFR-2, Kit, and PDGFR-β receptors. In vivo, pazopanib inhibited VEGF-induced VEGFR-2 phosphorylation in mouse lungs, angiogenesis in a mouse model, and the growth of some human tumor xenografts in mice.",
+    "pharmacokinetics": "12.3 Pharmacokinetics The recommended dosage of 800 mg once daily results in mean AUC of 1,037 mcg•h/mL and C max of 58.1 mcg/mL. There was no consistent increase in AUC or C max at pazopanib doses above 800 mg. Administration of a single 400-mg crushed tablet increased AUC 0-72h by 46% and C max by approximately 2-fold and decreased T max by approximately 2 hours compared with administration of the whole tablet [see Dosage and Administration ( 2.1 )]. Absorption The median time to achieve peak concentrations was 2 to 4 hours after a dose. Effect of Food Systemic exposure to pazopanib is increased when administered with food. Administration of pazopanib with a high-fat (approximately 50% fat) or low-fat (approximately 5% fat) meal results in an approximately 2-fold increase in AUC and C max . Distribution Binding of pazopanib to human plasma protein in vivo was > 99% with no concentration dependence over the range of 10 to 100 mcg/mL. In vitro studies suggest that pazopanib is a substrate for P-gp and BCRP. Elimination Pazopanib has a mean half-life of 31 hours after administration of the recommended dose of 800 mg. Metabolism In vitro studies demonstrated that pazopanib is metabolized by CYP3A4 with a minor contribution from CYP1A2 and CYP2C8. Excretion Elimination is primarily via feces with renal elimination accounting for < 4% of the administered dose. Specific Populations Patients with Hepatic Impairment Table 7 presents a comparison of the median steady-state C max and the median AUC 0-24h values for patients with normal, mild, moderate and severe hepatic impairment. The median steady-state of pazopanib C max and AUC 0-24h after a once-daily dose of 800 mg in patients with mild impairment were in a similar range as the median steady-state C max and median AUC 0-24h in patients with no hepatic impairment. The maximum tolerated pazopanib dose in patients with moderate hepatic impairment was 200 mg once daily. The median steady-state C max and the median AUC 0-24h were approximately 43% and 29%, respectively, of the corresponding median values after administration of 800 mg once daily in patients with no hepatic impairment. The median steady-state C max and the median AUC 0-24h were approximately 18% and 15%, respectively, of the corresponding median values after administration of 800 mg once daily in patients with no hepatic impairment. Table 7. Pharmacokinetic Parameters of Pazopanib in Patients with Hepatic Impairment No Hepatic Impairment Mild Hepatic Impairment (total bilirubin ≤ ULN and ALT > ULN or total bilirubin > 1 to 1.5 x ULN and any ALT value) Moderate Hepatic Impairment (total bilirubin > 1.5 to 3 x ULN and any ALT value ) Severe Hepatic Impairment (total bilirubin > 3 x ULN and any ALT value) Dose 800 mg once daily 800 mg once daily 200 mg once daily 200 mg once daily Median steady- state C max (range) mcg/mL 52 (17 to 86) 34 (11 to 104) 22 (4.2 to 33) 9.4 (2.4 to 24) Median AUC 0-24h (range) mcg•h/mL 888 (346 to 1482) 774 (215 to 2034) 257 (66 to 488) 131 (47 to 473) Abbreviations: ALT, alanine aminotransferase; AUC, area under the curve; C max , maximum concentration; ULN, upper limit of normal. Drug Interactions Studies Clinical Studies Strong CYP3A4 Inhibitor: Coadministration of multiple doses of oral pazopanib tablets 400 mg with multiple doses of oral ketoconazole 400 mg (strong CYP3A4/P-gp inhibitor) resulted in a 1.7-fold increase in the AUC 0-24h and a 1.5-fold increase in the C max of pazopanib [see Dosage and Administration ( 2.4 ), Drug Interactions ( 7.1 )]. Weak CYP3A4 Inhibitor: Coadministration of 1,500 mg lapatinib, a substrate and weak inhibitor of CYP3A4, P-gp, and BCRP, with pazopanib tablets 800 mg resulted in an approximately 50% to 60% increase in mean pazopanib AUC 0-24h and C max . CYP1A2, CYP2C9 and CYP2C19 Substrates: Clinical studies, using pazopanib tablets 800 mg once daily, have demonstrated that pazopanib does not have a clinically relevant effect on the pharmacokinetics of caffeine (CYP1A2 probe substrate), warfarin (CYP2C9 probe substrate), or omeprazole (CYP2C19 probe substrate) in patients with cancer. CYP3A4, CYP2D6, and CYP2C8 Substrates: Coadministration of pazopanib tablets resulted in an increase of approximately 30% in the mean AUC and C max of midazolam (CYP3A4 probe substrate) and increases of 33% to 64% in the ratio of dextromethorphan to dextrorphan concentrations in the urine after oral administration of dextromethorphan (CYP2D6 probe substrate). Coadministration of pazopanib tablets 800 mg once daily and paclitaxel 80 mg/m 2 (CYP3A4 and CYP2C8 substrate) once weekly resulted in a mean increase of 26% and 31% in paclitaxel AUC and C max , respectively [see Drug Interactions ( 7.2 )]. Gastric Acid-Reducing Agents: Coadministration of pazopanib tablets with esomeprazole, a PPI, decreased the exposure of pazopanib by approximately 40% (AUC and C max ) [see Dosage and Administration ( 2.4 ), Drug Interactions ( 7.4 )]. In Vitro Studies In vitro studies with human liver microsomes showed that pazopanib inhibited the activities of CYP enzymes 1A2, 3A4, 2B6, 2C8, 2C9, 2Cl9, 2D6, and 2El. Potential induction of human CYP3A4 was demonstrated in an in vitro human pregnane X receptor (PXR) assay. In vitro studies also showed that pazopanib inhibits UGT1A1 and organic anion-transporting polypeptide (OATP1B1) with IC 50 s of 1.2 and 0.79 mcM, respectively.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE Pazopanib tablets are a kinase inhibitor indicated for the treatment of adults with: advanced renal cell carcinoma (RCC). ( 1.1 ) advanced soft tissue sarcoma (STS) who have received prior chemotherapy. ( 1.2 ) Limitations of Use: The efficacy of pazopanib tablets for the treatment of patients with adipocytic soft tissue sarcoma or gastrointestinal stromal tumors has not been demonstrated. 1.1 Renal Cell Carcinoma Pazopanib tablets are indicated for the treatment of adults with advanced renal cell carcinoma (RCC). 1.2 Soft Tissue Sarcoma Pazopanib tablets are indicated for the treatment of adults with advanced soft tissue sarcoma (STS) who have received prior chemotherapy. Limitations of Use : The efficacy of pazopanib tablets for the treatment of patients with adipocytic STS or gastrointestinal stromal tumors has not been demonstrated.",
+    "boxed_warning": "WARNING: HEPATOTOXICITY Severe and fatal hepatotoxicity has been observed in clinical trials. Monitor hepatic function and interrupt, reduce, or discontinue dosing as recommended [see Warnings and Precautions ( 5.1 )] . WARNING: HEPATOTOXICITY See full prescribing information for complete boxed warning. Severe and fatal hepatotoxicity has been observed in clinical trials. Monitor hepatic function and interrupt, reduce, or discontinue dosing as recommended. ( 5.1 )",
+    "openfda_brand_names": [
+      "Pazopanib"
+    ],
+    "openfda_generic_names": [
+      "PAZOPANIB"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Renal Cell Carcinoma",
+    "slug": "renal-cell-carcinoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT03592472",
+      "title": "A Study of Pazopanib With or Without Abexinostat in Patients With Locally Advanced or Metastatic Renal Cell Carcinoma (RENAVIV)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT03592472",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43036976",
+        "title": "Integrated evaluation of pharmacokinetics and pharmacogenomics of sunitinib and pazopanib in patients with metastatic renal carcinoma.",
+        "pubdate": "2026 Nov 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43036976/"
+      },
+      {
+        "pmid": "42945979",
+        "title": "Pazopanib alternating with bevacizumab in patients with metastatic clear-cell renal cell carcinoma naive to treatment: a multicentre, single-arm, phase 1/2 trial.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42945979/"
+      },
+      {
+        "pmid": "42308169",
+        "title": "CT Perfusion Blood Flow Provides an Early Response Marker for Progression-free Survival in a Prospective Randomized Clinical Trial of Metastatic Renal Cell Carcinoma.",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42308169/"
+      },
+      {
+        "pmid": "42273705",
+        "title": "Case Report: donor cell-derived leukemia after allogeneic stem cell transplantation for metastatic renal cell carcinoma.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42273705/"
+      },
+      {
+        "pmid": "42028236",
+        "title": "Combination of metronomic oral pazopanib and topotecan for recurrent glioblastoma with and without previous bevacizumab: Results from a phase 2 clinical trial.",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42028236/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

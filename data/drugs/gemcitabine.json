@@ -1,10 +1,10 @@
 {
-  "drug_name": "Gemcitabine",
+  "drug_name": "gemcitabine",
   "slug": "gemcitabine",
-  "enriched_at": "2026-11-20T16:17:25Z",
+  "enriched_at": "2026-12-16T02:53:56Z",
   "source_trial_ids": [
+    "NCT04658862",
     "NCT04969731",
-    "NCT05254171",
     "NCT06118333"
   ],
   "sponsors": [
@@ -15,10 +15,10 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=GC%20Cell%20Corporation&type=10-K&dateb=&owner=include&count=40"
     },
     {
-      "name": "Panbela Therapeutics, Inc.",
+      "name": "Janssen Research & Development, LLC",
       "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Panbela%20Therapeutics%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Janssen%20Research%20%26%20Development%2C%20LLC&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Sichuan Baili Pharmaceutical Co., Ltd.",
@@ -59,27 +59,27 @@
     "openfda_generic_names": [
       "GEMCITABINE HYDROCHLORIDE"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e18ed1cb-7dd0-4001-bfda-17d1f4587fb8",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Pancreatic Cancer Metastatic",
-    "slug": "pancreatic-cancer-metastatic"
+    "raw": "Nasopharyngeal Carcinoma",
+    "slug": "nasopharyngeal-carcinoma"
   },
   "source_trials": [
+    {
+      "nct_id": "NCT04658862",
+      "title": "A Study of TAR-200 in Combination With Cetrelimab Versus Concurrent Chemoradiotherapy in Participants With Muscle-invasive Bladder Cancer (MIBC) of the Bladder",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT04658862",
+      "has_results": false
+    },
     {
       "nct_id": "NCT04969731",
       "title": "Safety and Efficacy of Immuncell-LC With Gemcitabine in Resectable Pancreatic Cancer",
       "status": "RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT04969731",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT05254171",
-      "title": "Study of Nab-Paclitaxel and Gemcitabine With or Without SBP-101 in Pancreatic Cancer",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT05254171",
       "has_results": false
     },
     {
@@ -94,34 +94,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43054860",
-        "title": "Beyond organ-based therapy: Genome-directed treatment of metastatic gastric-type endocervical adenocarcinoma.",
-        "pubdate": "2026 Oct",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43054860/"
+        "pmid": "43189882",
+        "title": "Comprehensive genomic profiling identifies an actionable ERBB2 p.Ser310Phe mutation leading to tucatinib, trastuzumab and capecitabine treatment in metastatic cervical cancer: a case report.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189882/"
       },
       {
-        "pmid": "43045680",
-        "title": "Cadonilimab plus gemcitabine and cisplatin as first-line treatment for unresectable locally advanced or metastatic biliary tract malignancies: the phase II bicureX clinical trial.",
-        "pubdate": "2026 Oct 19",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43045680/"
+        "pmid": "43160232",
+        "title": "Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160232/"
       },
       {
-        "pmid": "43037986",
-        "title": "Study Rationale, Enrollment Characteristics, and Central Review of Clinical Stage: The INTACT Randomized Clinical Trial.",
-        "pubdate": "2026 Nov 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43037986/"
+        "pmid": "43151297",
+        "title": "Nab-paclitaxel plus gemcitabine combined with SHR-1701 and apatinib as first-line treatment for metastatic pancreatic ductal adenocarcinoma: a single-center, open-label, phase Ib/II trial protocol.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151297/"
       },
       {
-        "pmid": "43026905",
-        "title": "Pulmonary Large-Cell Neuroendocrine Carcinoma: Molecular Heterogeneity, Current Treatment and the Emerging Precision-Oncology Paradigm.",
-        "pubdate": "2026 Nov 7",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43026905/"
+        "pmid": "43127346",
+        "title": "Tislelizumab plus gemcitabine-cisplatin induction chemotherapy followed by concurrent chemoradiotherapy for high-risk locally advanced nasopharyngeal carcinoma in a non-endemic region of China: a prospective single-center pilot phase II study.",
+        "pubdate": "2026 Sep 14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43127346/"
       },
       {
-        "pmid": "43024239",
-        "title": "Tumor Treating Fields and Quality of Life Among Patients With Locally Advanced Pancreatic Adenocarcinoma: A Secondary Analysis of a Randomized Clinical Trial.",
-        "pubdate": "2026 Nov 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43024239/"
+        "pmid": "43082482",
+        "title": "Update on the Systemic Treatment of Biliary Tract Cancer in Canada.",
+        "pubdate": "2026 Nov 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43082482/"
       }
     ]
   },

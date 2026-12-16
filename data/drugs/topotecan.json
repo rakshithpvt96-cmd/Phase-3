@@ -1,11 +1,18 @@
 {
   "drug_name": "Topotecan",
   "slug": "topotecan",
-  "enriched_at": "2026-11-20T16:51:04Z",
+  "enriched_at": "2026-12-16T02:56:55Z",
   "source_trial_ids": [
-    "NCT06500026"
+    "NCT06500026",
+    "NCT06751485"
   ],
   "sponsors": [
+    {
+      "name": "Jiangsu Alphamab Biopharmaceuticals Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20Alphamab%20Biopharmaceuticals%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Sichuan Baili Pharmaceutical Co., Ltd.",
       "ticker": null,
@@ -60,40 +67,47 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06500026",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT06751485",
+      "title": "JSKN003 in Platinum-Resistant, Relapsed Epithelial Ovarian Cancer",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06751485",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43182829",
+        "title": "Adebrelimab beyond progression plus chemotherapy or targeted therapy as second-line treatment for extensive-stage small cell lung cancer (Able): A single-arm, exploratory trial.",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43182829/"
+      },
+      {
+        "pmid": "43143305",
+        "title": "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial.",
+        "pubdate": "2026 Dec 5",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43143305/"
+      },
+      {
+        "pmid": "43115743",
+        "title": "Management of unilateral retinoblastoma. Results of the second study of GALOP (Grupo America Latina de Oncologia Pediatrica).",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43115743/"
+      },
+      {
+        "pmid": "43112883",
+        "title": "Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial.",
+        "pubdate": "2026 Nov 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112883/"
+      },
+      {
         "pmid": "42734213",
         "title": "Tambotatug Pelitecan in Small-Cell Lung Cancer after Platinum-Based Therapy.",
         "pubdate": "2026 Oct 22",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42734213/"
-      },
-      {
-        "pmid": "42377743",
-        "title": "Matching-Adjusted Indirect Comparison of Tarlatamab for Patients with Platinum-Refractory or Platinum-Resistant Extensive-Stage Small-Cell Lung Cancer.",
-        "pubdate": "2026 Sep",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42377743/"
-      },
-      {
-        "pmid": "42229339",
-        "title": "Comparative efficacy of tarlatamab and second-line therapies in extensive-stage small cell lung cancer: A network meta-analysis.",
-        "pubdate": "2026 Jul",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42229339/"
-      },
-      {
-        "pmid": "42202757",
-        "title": "Quadruple immunotherapy with allogeneic natural killer cell infusion for recurrent neuroblastoma.",
-        "pubdate": "2026 Jul",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42202757/"
-      },
-      {
-        "pmid": "42028236",
-        "title": "Combination of metronomic oral pazopanib and topotecan for recurrent glioblastoma with and without previous bevacizumab: Results from a phase 2 clinical trial.",
-        "pubdate": "2026 Jan-Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42028236/"
       }
     ]
   },

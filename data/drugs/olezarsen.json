@@ -1,0 +1,99 @@
+{
+  "drug_name": "Olezarsen",
+  "slug": "olezarsen",
+  "enriched_at": "2026-12-16T03:01:56Z",
+  "source_trial_ids": [
+    "NCT05185843"
+  ],
+  "sponsors": [
+    {
+      "name": "Ionis Pharmaceuticals, Inc.",
+      "ticker": "IONS",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874015&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2701418",
+      "generic_name": "olezarsen",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4650438",
+    "target_chembl_id": "CHEMBL4834388",
+    "target_name": "Apolipoprotein C-III mRNA",
+    "mechanism_of_action_chembl": "Apolipoprotein C-III mRNA antisense inhibitor"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Olezarsen is an ASO-GalNAc 3 conjugate that binds to apoC-III mRNA leading to mRNA degradation and resulting in a reduction of serum apoC-III protein. Reduction of apoC-III protein leads to increased clearance of plasma TG and very low-density lipoprotein (VLDL).",
+    "pharmacokinetics": "12.3 Pharmacokinetics Olezarsen steady-state geometric mean (geometric % coefficient of variation [geometric %CV]) maximum concentrations (C max ) is 659 (88.5%) ng/mL and area under the curve (AUC τ ) is 8,030 (83.7%) ng*h/mL at the approved recommended dosage in patients with FCS (80 mg per month); 157 (90%) ng/mL and 3,470 (104%) ng*h/mL, respectively, at 50 mg once monthly in patients with sHTG, and 251 (90%) ng/mL and 5,550 (104%) ng*h/mL, respectively, at 80 mg once monthly in patients with sHTG. Olezarsen C max and AUC increase dose-proportionally following single subcutaneous doses ranging from 10 to 120 mg (i.e., 0.13- to 1.5-times the approved recommended dose) in healthy volunteers. No olezarsen accumulation occurs with repeat dosing. Absorption Olezarsen time to C max (T max ) is approximately 2 hours following subcutaneous administration. Distribution The population estimates for the apparent central volume of distribution is 96.1 L and 127 L and the apparent peripheral volume of distribution is 3,920 L and 6,660 L, for patients with FCS and sHTG, respectively, for olezarsen. Olezarsen is greater than 99% bound to plasma proteins, in vitro . Olezarsen distributes primarily to the liver and kidney after subcutaneous dosing. Elimination Olezarsen terminal elimination half-life is approximately 4 weeks. Metabolism Olezarsen is metabolized by endo- and exonucleases to short oligonucleotide fragments of varying sizes within the liver. Excretion Less than 1% of olezarsen administered dose is eliminated unchanged in urine within 24 hours. Specific Populations No clinically significant differences in the pharmacokinetics of olezarsen were observed based on age (<65 to ≥75 years), body weight, sex, race (White, Black or African American, Asian, Japanese, American Indian or Alaska Native, Native Hawaiian or Pacific Islander), mild-to-moderate renal impairment (eGFR ≥30 to <90 mL/min) [CKD-EPI], mild hepatic impairment (total bilirubin ≤ULN and AST >ULN, or total bilirubin >1 to 1.5 x ULN and any AST, National Cancer Institute Organ Dysfunction Working Group criteria), or moderate hepatic impairment (Child-Pugh Class B score of 7 to 9). The effect of severe renal impairment (eGFR<30 mL/min), end-stage renal disease, or severe hepatic impairment (total bilirubin >3x ULN with any AST) on olezarsen pharmacokinetics is unknown. Drug Interaction Studies In Vitro Studies CYP450 Enzymes: Olezarsen is not an inhibitor or inducer of CYP450 enzymes. Transporter Systems: Olezarsen is not a substrate or inhibitor of OAT1, OAT3, OCT1, OCT2, OATP1B1, OATP1B3, MATE1, MATE2-K, BCRP, P-gp, and BSEP. Protein Binding: Olezarsen does not displace warfarin and ibuprofen from plasma protein binding sites.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE TRYNGOLZA ® is indicated as an adjunct to diet: To reduce triglycerides (TG) in adults with familial chylomicronemia syndrome (FCS). To reduce TG and the risk of acute pancreatitis in adults with severe hypertriglyceridemia (sHTG: TG greater than or equal to 500 mg/dL). TRYNGOLZA is an apolipoprotein C-III (apoC-III)-directed antisense oligonucleotide (ASO) indicated as an adjunct to diet: To reduce triglycerides (TG) in adults with familial chylomicronemia syndrome (FCS). ( 1 ) To reduce TG and the risk of acute pancreatitis in adults with severe hypertriglyceridemia (sHTG: TG greater than or equal to 500 mg/dL). ( 1 )",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "TRYNGOLZA"
+    ],
+    "openfda_generic_names": [
+      "OLEZARSEN SODIUM"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f51aa8e-8475-8cf9-e063-6394a90a6848",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Familial Chylomicronemia Syndrome",
+    "slug": "familial-chylomicronemia-syndrome"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05185843",
+      "title": "A Study of Olezarsen (Formerly Known as AKCEA-APOCIII-LRX) Administered to Adults With Familial Chylomicronemia Syndrome (FCS) Previously Treated With Volanesorsen",
+      "status": "COMPLETED",
+      "url": "https://clinicaltrials.gov/study/NCT05185843",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43048772",
+        "title": "Translating clinical trial efficacy data into population-level impact: a microsimulation model to compare APOC3 RNA inhibition on lowering triglycerides.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43048772/"
+      },
+      {
+        "pmid": "42932094",
+        "title": "Targeting Apolipoprotein C-III in Hypertriglyceridemia: Implications for Pancreatitis and Cardiovascular risk.",
+        "pubdate": "2026 Oct 26",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42932094/"
+      },
+      {
+        "pmid": "42833459",
+        "title": "Deficiency of the lipoprotein lipase pathway modifies the phenotypic expression of genetically determined lipoprotein(a).",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42833459/"
+      },
+      {
+        "pmid": "42674889",
+        "title": "Efficacy and safety of olezarsen in patients with vs without baseline fibrate use.",
+        "pubdate": "2026 Oct",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42674889/"
+      },
+      {
+        "pmid": "42771752",
+        "title": "",
+        "pubdate": "2026 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42771752/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

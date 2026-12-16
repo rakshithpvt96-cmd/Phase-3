@@ -1,16 +1,16 @@
 {
   "drug_name": "Doxorubicin",
   "slug": "doxorubicin",
-  "enriched_at": "2026-11-20T16:12:28Z",
+  "enriched_at": "2026-12-16T02:59:11Z",
   "source_trial_ids": [
-    "NCT04824092"
+    "NCT06751485"
   ],
   "sponsors": [
     {
-      "name": "Incyte Corporation",
-      "ticker": "INCY",
+      "name": "Jiangsu Alphamab Biopharmaceuticals Co., Ltd",
+      "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879169&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20Alphamab%20Biopharmaceuticals%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -45,26 +45,44 @@
     "openfda_generic_names": [
       "DOXORUBICIN HYDROCHLORIDE"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae80bd3a-b99a-4e01-a444-b9d05687f00e",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Diffuse Large B-cell Lymphoma",
-    "slug": "diffuse-large-b-cell-lymphoma"
+    "raw": "Ovarian Cancer",
+    "slug": "ovarian-cancer"
   },
   "source_trials": [
     {
-      "nct_id": "NCT04824092",
-      "title": "Tafasitamab + Lenalidomide + R-CHOP Versus R-CHOP in Newly Diagnosed High-intermediate and High Risk DLBCL Patients",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT04824092",
+      "nct_id": "NCT06751485",
+      "title": "JSKN003 in Platinum-Resistant, Relapsed Epithelial Ovarian Cancer",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06751485",
       "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43171212",
+        "title": "Frontline therapy of diffuse large B-cell lymphoma.",
+        "pubdate": "2026 Dec 11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43171212/"
+      },
+      {
+        "pmid": "43103980",
+        "title": "Systematic minimal/measurable residual disease analysis during rituximab maintenance in follicular lymphoma: the Fondazione Italiana Linfomi-FOLL12 trial.",
+        "pubdate": "2026 Nov 27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43103980/"
+      },
+      {
+        "pmid": "43080370",
+        "title": "Distinct Clinical Outcomes and Infectious Vulnerability in Immune Deficiency/Dysregulation-Associated Lymphoproliferative Disorders Versus De Novo Diffuse Large B-Cell Lymphoma.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43080370/"
+      },
       {
         "pmid": "43037769",
         "title": "Fluzoparib combined with docetaxel followed by epirubicin and cyclophosphamide as neoadjuvant therapy in HRD-positive and/or gBRCA-mutated HR+/HER2- early breast cancer: a single-arm phase II study.",
@@ -76,30 +94,33 @@
         "title": "[Treatment strategies for lymphoma in older adults].",
         "pubdate": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43000151/"
-      },
-      {
-        "pmid": "42949735",
-        "title": "Surgical Margin and Risk of Local Recurrence in Children and Young Adults With Nonrhabdomyosarcoma Soft Tissue Sarcoma: A Nonrandomized Clinical Trial.",
-        "pubdate": "2026 Oct 28",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42949735/"
-      },
-      {
-        "pmid": "42933460",
-        "title": "Sacituzumab tirumotecan versus treatment of physician's choice in previously treated endometrial cancer (TroFuse-005/ENGOT-en23/GOG-3095): a randomised, open-label, phase 3 trial.",
-        "pubdate": "2026 Nov 21",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42933460/"
-      },
-      {
-        "pmid": "42911610",
-        "title": "Rilvegostomig Plus Trastuzumab-Deruxtecan for Early-Stage Breast Cancer: The I-SPY2.2 Randomized Clinical Trial.",
-        "pubdate": "2026 Oct 22",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42911610/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Oregovomab",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: CanariaBio Inc."
+      },
+      {
+        "name": "Paclitaxel",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: CanariaBio Inc."
+      },
+      {
+        "name": "Carboplatin",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: CanariaBio Inc."
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: CanariaBio Inc."
+      }
+    ]
   }
 }

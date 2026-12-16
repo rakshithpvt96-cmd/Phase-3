@@ -1,0 +1,150 @@
+{
+  "drug_name": "cisplatin or carboplatin + pemetrexed",
+  "slug": "cisplatin-or-carboplatin-pemetrexed",
+  "enriched_at": "2026-12-16T02:58:14Z",
+  "source_trial_ids": [
+    "NCT06726265"
+  ],
+  "sponsors": [
+    {
+      "name": "Immutep S.A.S.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Immutep%20S.A.S.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2555",
+      "generic_name": "cisplatin",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1351",
+    "target_chembl_id": "CHEMBL2311221",
+    "target_name": "DNA",
+    "mechanism_of_action_chembl": "DNA inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=cisplatin%20or%20carboplatin%20%2B%20pemetrexed+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=cisplatin%20or%20carboplatin%20%2B%20pemetrexed+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=cisplatin%20or%20carboplatin%20%2B%20pemetrexed+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Advanced/Metastatic Non-Small Cell Lung Cancer (NSCLC)",
+    "slug": "advanced-metastatic-non-small-cell-lung-cancer-nsclc"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06726265",
+      "title": "Study of Eftilagimod Alfa (Efti) in Combination With Pembrolizumab and Chemotherapy Versus Placebo in Combination With Pembrolizumab and Chemotherapy in Participants With Metastatic Non-Small Cell Lung Cancer (NSCLC) (TACTI-004)",
+      "status": "TERMINATED",
+      "url": "https://clinicaltrials.gov/study/NCT06726265",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43163061",
+        "title": "Metastatic Neuroendocrine Carcinoma of the Cervix With Negative HPV Testing: A Case Report.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163061/"
+      },
+      {
+        "pmid": "43161361",
+        "title": "Multicenter randomized phase II trial comparing chemoradiotherapy and triplet chemotherapy as initial induction therapy for clinical T4b esophageal cancer: long term results.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161361/"
+      },
+      {
+        "pmid": "43160232",
+        "title": "Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160232/"
+      },
+      {
+        "pmid": "43143480",
+        "title": "After VOLGA: How Much Perioperative Therapy Does Muscle-invasive Bladder Cancer Need?",
+        "pubdate": "2026 Dec 5",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43143480/"
+      },
+      {
+        "pmid": "43139048",
+        "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
+        "pubdate": "2026 Dec 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139048/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "DORNASE ALFA",
+        "chembl_id": "CHEMBL1201431",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "DESOXYRIBONUCLEASE",
+        "chembl_id": "CHEMBL1201459",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "GEMTUZUMAB OZOGAMICIN",
+        "chembl_id": "CHEMBL1201506",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "BENDAMUSTINE HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1201734",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "DACTINOMYCIN",
+        "chembl_id": "CHEMBL1554",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "CYCLOPHOSPHAMIDE",
+        "chembl_id": "CHEMBL1200796",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "MECHLORETHAMINE HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1201001",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "STREPTOZOCIN",
+        "chembl_id": "CHEMBL1977579",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "NELARABINE",
+        "chembl_id": "CHEMBL1201112",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "EPIRUBICIN HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1200981",
+        "reason": "same target: DNA"
+      }
+    ]
+  }
+}

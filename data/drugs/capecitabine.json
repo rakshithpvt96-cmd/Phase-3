@@ -1,24 +1,17 @@
 {
-  "drug_name": "Capecitabine",
+  "drug_name": "capecitabine",
   "slug": "capecitabine",
-  "enriched_at": "2026-11-20T16:08:28Z",
+  "enriched_at": "2026-12-16T02:51:56Z",
   "source_trial_ids": [
-    "NCT05568095",
-    "NCT05717764",
-    "NCT06118333"
+    "NCT06118333",
+    "NCT06206733"
   ],
   "sponsors": [
     {
-      "name": "Arcus Biosciences, Inc.",
-      "ticker": "RCUS",
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001724521&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "CSPC Zhongnuo Pharmaceutical (Shijiazhuang) Co., Ltd.",
+      "name": "AskGene Pharma, Inc.",
       "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=CSPC%20Zhongnuo%20Pharmaceutical%20%28Shijiazhuang%29%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=AskGene%20Pharma%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Sichuan Baili Pharmaceutical Co., Ltd.",
@@ -59,40 +52,51 @@
     "openfda_generic_names": [
       "CAPECITABINE"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b59e98c-5b34-4b93-90f6-20526f4d4f88",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Advanced Upper Gastrointestinal Tract Adenocarcinoma",
-    "slug": "advanced-upper-gastrointestinal-tract-adenocarcinoma"
+    "raw": "Nasopharyngeal Carcinoma",
+    "slug": "nasopharyngeal-carcinoma"
   },
   "source_trials": [
-    {
-      "nct_id": "NCT05568095",
-      "title": "A Clinical Trial of a New Combination Treatment, Domvanalimab and Zimberelimab, Plus Chemotherapy, for People With an Upper Gastrointestinal Tract Cancer That Cannot be Removed With Surgery That Has Spread to Other Parts of the Body",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT05568095",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT05717764",
-      "title": "Clinical Study of Mitoxantrone Hydrochloride Liposome Injection Combined With Capecitabine Versus Capecitabine Monotherapy in Patients With Recurrent Metastatic Nasopharyngeal Carcinoma Who Failed Platinum-containing Treatment",
-      "status": "NOT_YET_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT05717764",
-      "has_results": false
-    },
     {
       "nct_id": "NCT06118333",
       "title": "A Study Comparing BL-B01D1 With Physician's Choice of Chemotherapy in Patients With Recurrent or Metastatic Nasopharyngeal Carcinoma(PANKU-NPC01)",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06118333",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT06206733",
+      "title": "ASKB589 in Combination With CAPOX and PD-1 Inhibitor in Patients With Advanced or Metastatic GC/GEJ Adenocarcinoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06206733",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43189882",
+        "title": "Comprehensive genomic profiling identifies an actionable ERBB2 p.Ser310Phe mutation leading to tucatinib, trastuzumab and capecitabine treatment in metastatic cervical cancer: a case report.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189882/"
+      },
+      {
+        "pmid": "43100889",
+        "title": "PD--1 inhibitor and chemotherapy combined with online adaptive short-course radiotherapy as neoadjuvant therapy in mid-to-low locally advanced rectal cancer: a study protocol for a prospective, two-arm, randomized controlled phase II trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43100889/"
+      },
+      {
+        "pmid": "43082482",
+        "title": "Update on the Systemic Treatment of Biliary Tract Cancer in Canada.",
+        "pubdate": "2026 Nov 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43082482/"
+      },
       {
         "pmid": "43025953",
         "title": "Neoadjuvant chemotherapy followed by surgery versus upfront surgery for mid-to-high rectal cancer with cT3a-bN0-1 (NESAR): study protocol for a multicentre, randomised, phase 3 trial.",
@@ -104,24 +108,6 @@
         "title": "Interpretable Prediction of Lymphopenia Following Neoadjuvant Chemoradiotherapy for rectal Cancer: An Analysis of the ARISTOTLE randomized phase 3 Trial.",
         "pubdate": "2026 Oct 14",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43019770/"
-      },
-      {
-        "pmid": "42979888",
-        "title": "[Sustained disease control with sacituzumab govitecan in a patient with HR+/HER2- metastatic breast cancer resistant to endocrine therapy, with a high tumour burden and limited benefit from standard chemotherapy.].",
-        "pubdate": "2026 Nov",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42979888/"
-      },
-      {
-        "pmid": "42970014",
-        "title": "Glycoprotein nonmetastatic melanoma protein B overexpression-a marker of resistance to cyclin-dependent kinase 4 and 6 inhibitors.",
-        "pubdate": "2026 Nov 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42970014/"
-      },
-      {
-        "pmid": "42933459",
-        "title": "Izalontamab brengitecan for HR+/HER2- breast cancer in China (PANKU-Breast01): a randomised, phase 3 trial.",
-        "pubdate": "2026 Oct 26",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42933459/"
       }
     ]
   },

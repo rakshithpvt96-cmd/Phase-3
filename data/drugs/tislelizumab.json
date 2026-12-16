@@ -1,16 +1,16 @@
 {
   "drug_name": "Tislelizumab",
   "slug": "tislelizumab",
-  "enriched_at": "2026-09-16T12:32:05Z",
+  "enriched_at": "2026-12-16T02:56:48Z",
   "source_trial_ids": [
-    "NCT05152147"
+    "NCT06206733"
   ],
   "sponsors": [
     {
-      "name": "Jazz Pharmaceuticals",
-      "ticker": "JAZZ",
+      "name": "AskGene Pharma, Inc.",
+      "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001232524&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=AskGene%20Pharma%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -44,15 +44,15 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Gastric Neoplasms",
-    "slug": "gastric-neoplasms"
+    "raw": "Gastroesophageal Junction Adenocarcinoma",
+    "slug": "gastroesophageal-junction-adenocarcinoma"
   },
   "source_trials": [
     {
-      "nct_id": "NCT05152147",
-      "title": "A Study of Zanidatamab in Combination With Chemotherapy Plus or Minus Tislelizumab in Patients With HER2-positive Advanced or Metastatic Gastric and Esophageal Cancers",
+      "nct_id": "NCT06206733",
+      "title": "ASKB589 in Combination With CAPOX and PD-1 Inhibitor in Patients With Advanced or Metastatic GC/GEJ Adenocarcinoma",
       "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT05152147",
+      "url": "https://clinicaltrials.gov/study/NCT06206733",
       "has_results": false
     }
   ],
@@ -60,34 +60,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "42702927",
-        "title": "A Pilot Clinical Trial of Cetuximab Combined With Tislelizumab as Neoadjuvant Therapy for Locally Advanced Oral Squamous Cell Carcinoma.",
-        "pubdate": "2026 Sep 6",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42702927/"
+        "pmid": "43146807",
+        "title": "Tislelizumab, Bevacizumab, and Chemotherapy in PD-L1-Positive, RAS-Mutant Metastatic Colorectal Cancer: A Phase II Clinical Trial.",
+        "pubdate": "2026 Dec 7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43146807/"
       },
       {
-        "pmid": "42639047",
-        "title": "Urinary protein semi-quantification in immunochemotherapy for bladder cancer: markers of clinical outcomes.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42639047/"
+        "pmid": "43127346",
+        "title": "Tislelizumab plus gemcitabine-cisplatin induction chemotherapy followed by concurrent chemoradiotherapy for high-risk locally advanced nasopharyngeal carcinoma in a non-endemic region of China: a prospective single-center pilot phase II study.",
+        "pubdate": "2026 Sep 14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43127346/"
       },
       {
-        "pmid": "42636656",
-        "title": "B cells in nasopharyngeal carcinoma: From prognostic signal to therapeutic hypothesis-A critical appraisal of the RATIONALE-309 biomarker analysis.",
-        "pubdate": "2026 Oct",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42636656/"
+        "pmid": "43045988",
+        "title": "Low-dose interval radiotherapy combined with tirelizumab and SOX chemotherapy neoadjuvant therapy for locally advanced gastric/gastroesophageal junction adenocarcinoma: study protocol of a prospective, single-center, single-arm clinical trial.",
+        "pubdate": "2026 Aug 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43045988/"
       },
       {
-        "pmid": "42578486",
-        "title": "First-line systemic treatment for people with extensive-stage small cell lung cancer: a network meta-analysis.",
-        "pubdate": "2026 Aug 11",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42578486/"
+        "pmid": "43025422",
+        "title": "Targeting F. nucleatum with metronidazole plus tislelizumab and fruquintinib in MSS colorectal cancer: A multicenter phase 2 study.",
+        "pubdate": "2026 Dec 14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43025422/"
       },
       {
-        "pmid": "42529140",
-        "title": "RATIONALE-303: Long-Term Outcomes of Tislelizumab in Previously Treated Advanced/Metastatic NSCLC.",
-        "pubdate": "2026 Aug",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42529140/"
+        "pmid": "42995001",
+        "title": "Zanidatamab in the treatment of esophagogastric adenocarcinoma.",
+        "pubdate": "2026 Nov 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42995001/"
       }
     ]
   },

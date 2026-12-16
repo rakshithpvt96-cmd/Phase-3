@@ -1,0 +1,80 @@
+{
+  "drug_name": "ASKB589",
+  "slug": "askb589",
+  "enriched_at": "2026-12-16T02:51:45Z",
+  "source_trial_ids": [
+    "NCT06206733"
+  ],
+  "sponsors": [
+    {
+      "name": "AskGene Pharma, Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=AskGene%20Pharma%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": null,
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=ASKB589+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=ASKB589+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=ASKB589+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Gastroesophageal Junction Adenocarcinoma",
+    "slug": "gastroesophageal-junction-adenocarcinoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06206733",
+      "title": "ASKB589 in Combination With CAPOX and PD-1 Inhibitor in Patients With Advanced or Metastatic GC/GEJ Adenocarcinoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06206733",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Disitamab Vedotin Injection",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: RemeGen Co., Ltd."
+      },
+      {
+        "name": "Cadonilimab Injection",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: RemeGen Co., Ltd."
+      },
+      {
+        "name": "Paclitaxel Injection",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: RemeGen Co., Ltd."
+      }
+    ]
+  }
+}

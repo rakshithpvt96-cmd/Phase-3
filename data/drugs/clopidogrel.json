@@ -1,0 +1,105 @@
+{
+  "drug_name": "Clopidogrel",
+  "slug": "clopidogrel",
+  "enriched_at": "2026-12-16T02:58:21Z",
+  "source_trial_ids": [
+    "NCT06577519"
+  ],
+  "sponsors": [
+    {
+      "name": "Jiangsu vcare pharmaceutical technology co., LTD",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20vcare%20pharmaceutical%20technology%20co.%2C%20LTD&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 60606,
+    "iupac_name": "methyl (2S)-2-(2-chlorophenyl)-2-(6,7-dihydro-4H-thieno[3,2-c]pyridin-5-yl)acetate",
+    "molecular_formula": "C16H16ClNO2S",
+    "molecular_weight": "321.8",
+    "canonical_smiles": null,
+    "inchikey": "GKTWGGQPFAXNFI-HNNXBMFYSA-N",
+    "rxnorm": {
+      "rxcui": "32968",
+      "generic_name": "clopidogrel",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1771",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Clopidogrel is an inhibitor of platelet activation and aggregation through the irreversible binding of its active metabolite to the P2Y 12 class of ADP receptors on platelets.",
+    "pharmacokinetics": "12.3 Pharmacokinetics Clopidogrel is a prodrug and is metabolized to a pharmacologically active metabolite and inactive metabolites. Absorption After single and repeated oral doses of 75 mg per day, clopidogrel is rapidly absorbed. Absorption is at least 50%, based on urinary excretion of clopidogrel metabolites. Effect of food Clopidogrel can be administered with or without food. In a study in healthy male subjects when clopidogrel 75 mg per day was given with a standard breakfast, mean inhibition of ADP-induced platelet aggregation was reduced by less than 9%. The active metabolite AUC 0-24 was unchanged in the presence of food, while there was a 57% decrease in active metabolite C max . Similar results were observed when a clopidogrel 300 mg loading dose was administered with a high-fat breakfast. Metabolism Clopidogrel is extensively metabolized by two main metabolic pathways: one mediated by esterases and leading to hydrolysis into an inactive carboxylic acid derivative (85% of circulating metabolites) and one mediated by multiple cytochrome P450 enzymes. Cytochromes first oxidize clopidogrel to a 2-oxo-clopidogrel intermediate metabolite. Subsequent metabolism of the 2-oxo-clopidogrel intermediate metabolite results in formation of the active metabolite, a thiol derivative of clopidogrel. The active metabolite is formed mostly by CYP2C19 with contributions from several other CYP enzymes, including CYP1A2, CYP2B6 and CYP3A. The active thiol metabolite binds rapidly and irreversibly to platelet receptors, thus inhibiting platelet aggregation for the lifespan of the platelet. The C max of the active metabolite is twice as high following a single 300 mg clopidogrel loading dose as it is after four days of 75 mg maintenance dose. C max occurs approximately 30 to 60 minutes after dosing. In the 75 to 300 mg dose range, the pharmacokinetics of the active metabolite deviates from dose proportionality: 4-fold the dose results in 2-fold and 2.7-fold the C max and AUC, respectively. Elimination Following an oral dose of 14 C-labeled clopidogrel in humans, approximately 50% of total radioactivity was excreted in urine and approximately 46% in feces over the 5 days post dosing. After a single, oral dose of 75 mg, clopidogrel has a half-life of approximately 6 hours. The half-life of the active metabolite is about 30 minutes. Drug Interactions Effect of other drugs on clopidogrel Clopidogrel is metabolized to its active metabolite in part by CYP2C19. CYP2C19 inducers Concomitant use of strong inducers of CYP2C19 results in increased plasma concentration of the active metabolite of clopidogrel and an increase in platelet inhibition. Rifampin: Coadministration of rifampin 300 mg twice daily for 7 days with 600 mg loading dose of clopidogrel in healthy adults increased the mean AUC and C max of clopidogrel’s thiol metabolites by 3.8-fold. Mean inhibition of platelet aggregation at 4 hours post dose was 34% higher in the presence of rifampin compared to clopidogrel administered alone. CYP2C19 inhibitors Concomitant use of certain inhibitors of this enzyme results in reduced plasma concentrations of the active metabolite of clopidogrel and a reduction in platelet inhibition. Proton pump inhibitors (PPI) The effect of proton pump inhibitors (PPI) on the systemic exposure to the clopidogrel active metabolite following multiple doses of clopidogrel 75 mg evaluated in dedicated drug interaction studies is presented in Figure 1. Pharmacodynamic and pharmacokinetic parameters measured in these studies showed that the interaction was highest with omeprazole and least with dexlansoprazole. Opioids Coadministration of 5 mg intravenous morphine with 600 mg loading dose of clopidogrel in healthy adults decreased the AUC and C max of clopidogrel’s thiol metabolites by 34%. Mean platelet aggregation was higher up to 2 to 4 hours with morphine coadministration. Effect of clopidogrel on other drugs In vitro studies have shown that the glucuronide metabolite of clopidogrel is a strong inhibitor of CYP2C8. Concomitant administration of repaglinide with clopidogrel increased the systemic exposure to repaglinide (AUC 0-∞ ) by 5.1-fold following the loading dose (300 mg) and by 3.9-fold on day 3 of the maintenance dose (75 mg) of clopidogrel [see Drug Interactions (7.8) ] . Figure 1",
+    "indications_and_usage": "1 INDICATIONS AND USAGE Clopidogrel tablets are a P2Y 12 platelet inhibitor indicated for: Acute coronary syndrome – For patients with non–ST-segment elevation ACS (unstable angina [UA]/non–ST-elevation myocardial infarction [NSTEMI]), clopidogrel tablets have been shown to reduce the rate of myocardial infarction (MI) and stroke. (1.1) – For patients with ST-elevation myocardial infarction (STEMI), clopidogrel tablets have been shown to reduce the rate of MI and stroke. (1.1) Recent MI, recent stroke, or established peripheral arterial disease. Clopidogrel tablets have been shown to reduce the rate of MI and stroke. (1.2) 1.1 Acute Coronary Syndrome (ACS) Clopidogrel tablets are indicated to reduce the rate of myocardial infarction (MI) and stroke in patients with non–ST-segment elevation ACS (unstable angina [UA]/non–ST-elevation myocardial infarction [NSTEMI]), including patients who are to be managed medically and those who are to be managed with coronary revascularization. Clopidogrel tablets should be administered in conjunction with aspirin. Clopidogrel tablets are indicated to reduce the rate of myocardial infarction and stroke in patients with acute ST-elevation myocardial infarction (STEMI) who are to be managed medically. Clopidogrel tablets should be administered in conjunction with aspirin. 1.2 Recent MI, Recent Stroke, or Established Peripheral Arterial Disease In patients with established peripheral arterial disease or with a history of recent myocardial infarction (MI) or recent stroke clopidogrel tablets are indicated to reduce the rate of MI and stroke.",
+    "boxed_warning": "WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE The effectiveness of clopidogrel results from its antiplatelet activity, which is dependent on its conversion to an active metabolite by the cytochrome P450 (CYP) system, principally CYP2C19 [see Warnings and Precautions (5.1) , Clinical Pharmacology (12.3) ] . Clopidogrel at recommended doses forms less of the active metabolite and so has a reduced effect on platelet activity in patients who are homozygous for nonfunctional alleles of the CYP2C19 gene, (termed “CYP2C19 poor metabolizers”). Tests are available to identify patients who are CYP2C19 poor metabolizers [see Clinical Pharmacology (12.5) ] . Consider use of another platelet P2Y 12 inhibitor in patients identified as CYP2C19 poor metabolizers. WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE See full prescribing information for complete boxed warning. Effectiveness of clopidogrel depends on conversion to an active metabolite by the cytochrome P450 (CYP) system, principally CYP2C19. ( 5.1 , 12.3 ) Tests are available to identify patients who are CYP2C19 poor metabolizers. (12.5) Consider use of another platelet P2Y 12 inhibitor in patients identified as CYP2C19 poor metabolizers. ( 5.1)",
+    "openfda_brand_names": [
+      "Clopidogrel"
+    ],
+    "openfda_generic_names": [
+      "CLOPIDOGREL BISULFATE"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2619ccc2-02de-09ba-e063-6394a90a7f2d",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Acute Coronary Syndrome (ACS) Undergoing Percutaneous Coronary Intervention (PCI)",
+    "slug": "acute-coronary-syndrome-acs-undergoing-percutaneous-coronary-intervention-pci"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06577519",
+      "title": "Efficacy and Safety Study of Vicagrel in Patients With Acute Coronary Syndrome (ACS) Undergoing Percutaneous Coronary Intervention (PCI)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06577519",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43104404",
+        "title": "Closing gaps in evidence-based care for Acute Myocardial Infarction in northern Tanzania: insights from a prospective study.",
+        "pubdate": "2026 Sep 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43104404/"
+      },
+      {
+        "pmid": "42979093",
+        "title": "OVER-TIME II trial: design and rationale of a multicentre randomized study evaluating antithrombotic strategies in patients with acute coronary syndrome and coronary artery ectasia.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42979093/"
+      },
+      {
+        "pmid": "42969104",
+        "title": "Long-Term Outcomes of Endoscopic or Open Vein Harvesting for Coronary Artery Bypass Grafting: A 10-Year Follow-Up of the REGROUP Randomized Clinical Trial.",
+        "pubdate": "2026 Nov 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42969104/"
+      },
+      {
+        "pmid": "42953922",
+        "title": "F2R Polymorphisms and Efficacy of Clopidogrel Initiated Within 72 Hours for Ischemic Stroke.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42953922/"
+      },
+      {
+        "pmid": "42894564",
+        "title": "Tirofiban vs standard antiplatelet therapy in acute branch atheromatous disease-related stroke: a multicenter, randomized, open-label, blinded-endpoint, parallel-group, phase III clinical trial.",
+        "pubdate": "2026 Oct",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42894564/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

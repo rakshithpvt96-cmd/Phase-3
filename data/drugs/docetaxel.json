@@ -1,27 +1,27 @@
 {
-  "drug_name": "docetaxel",
+  "drug_name": "Docetaxel",
   "slug": "docetaxel",
-  "enriched_at": "2026-12-02T04:07:24Z",
+  "enriched_at": "2026-12-16T02:53:11Z",
   "source_trial_ids": [
     "NCT04634877",
-    "NCT05132075",
     "NCT06118333",
+    "NCT06194734",
     "NCT06356311",
     "NCT06382129",
     "NCT06747338"
   ],
   "sponsors": [
     {
+      "name": "Beijing Konruns Pharmaceutical Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Beijing%20Konruns%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Merck Sharp & Dohme LLC",
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Merck%20Sharp%20%26%20Dohme%20LLC&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Novartis Pharmaceuticals",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Novartis%20Pharmaceuticals&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Shanghai JMT-Bio Inc.",
@@ -73,8 +73,8 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Non-Small Cell Lung Cancer",
-    "slug": "non-small-cell-lung-cancer"
+    "raw": "Gastroesophageal Cancer",
+    "slug": "gastroesophageal-cancer"
   },
   "source_trials": [
     {
@@ -85,17 +85,17 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT05132075",
-      "title": "Study of JDQ443 in Comparison With Docetaxel in Participants With Locally Advanced or Metastatic KRAS G12C Mutant Non-small Cell Lung Cancer",
-      "status": "TERMINATED",
-      "url": "https://clinicaltrials.gov/study/NCT05132075",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT06118333",
       "title": "A Study Comparing BL-B01D1 With Physician's Choice of Chemotherapy in Patients With Recurrent or Metastatic Nasopharyngeal Carcinoma(PANKU-NPC01)",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06118333",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06194734",
+      "title": "A Study of KC1036 Versus Investigator's Choice of Chemotherapy in Patients With Advanced Esophageal Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06194734",
       "has_results": false
     },
     {
@@ -124,34 +124,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43098296",
-        "title": "Rucaparib versus docetaxel or second-generation androgen pathway inhibitor therapy for metastatic castration-resistant prostate cancer: final overall survival and safety from the phase III TRITON3 study.",
-        "pubdate": "2026 Nov 26",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43098296/"
+        "pmid": "43161361",
+        "title": "Multicenter randomized phase II trial comparing chemoradiotherapy and triplet chemotherapy as initial induction therapy for clinical T4b esophageal cancer: long term results.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161361/"
       },
       {
-        "pmid": "43037769",
-        "title": "Fluzoparib combined with docetaxel followed by epirubicin and cyclophosphamide as neoadjuvant therapy in HRD-positive and/or gBRCA-mutated HR+/HER2- early breast cancer: a single-arm phase II study.",
-        "pubdate": "2026 Nov 16",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43037769/"
+        "pmid": "43139050",
+        "title": "Talazoparib plus enzalutamide versus placebo plus enzalutamide in patients with metastatic castration-sensitive prostate cancer and homologous recombination repair gene alterations: patient-reported outcomes from the randomised, double-blind, placebo-controlled, phase 3 TALAPRO-3 trial.",
+        "pubdate": "2026 Dec 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139050/"
       },
       {
-        "pmid": "43018949",
-        "title": "Izalontamab Brengitecan in Recurrent or Metastatic Esophageal Squamous Cell Carcinoma: The PANKU-Esophagus01 Randomized Clinical Trial.",
-        "pubdate": "2026 Nov 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43018949/"
-      },
-      {
-        "pmid": "43013307",
-        "title": "Circulating Tumor DNA in Oligoprogressive Prostate Cancer Treated With Stereotactic Radiotherapy: A Prespecified Secondary Analysis of a Nonrandomized Clinical Trial.",
-        "pubdate": "2026 Nov 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43013307/"
-      },
-      {
-        "pmid": "42999607",
-        "title": "CEACAM5-Targeted Therapies in Solid Tumors: Biological Barriers and Next-Generation Precision Strategies.",
+        "pmid": "43138863",
+        "title": "Second androgen receptor signaling inhibitor as a control arm in clinical trials for metastatic castration-resistant prostate cancer: a single-center, retrospective cohort study.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42999607/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138863/"
+      },
+      {
+        "pmid": "43131493",
+        "title": "Erratum: Pragmatic Clinical Trial Assessing Response to Neoadjuvant Docetaxel and Trastuzumab in Nigerian Women With Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer (ARETTA).",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131493/"
+      },
+      {
+        "pmid": "43131051",
+        "title": "Cryotherapy Using Frozen Gloves and Socks for Docetaxel-Induced Nail Toxic Effects in Early Breast Cancer: The BANQUISE Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131051/"
       }
     ]
   },

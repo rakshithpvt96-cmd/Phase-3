@@ -1,7 +1,7 @@
 {
   "drug_name": "Fp/ABS",
   "slug": "fp-abs",
-  "enriched_at": "2026-12-07T20:42:34Z",
+  "enriched_at": "2026-12-16T02:59:51Z",
   "source_trial_ids": [
     "NCT06664619"
   ],
@@ -70,6 +70,27 @@
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Benralizumab",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AstraZeneca"
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AstraZeneca"
+      },
+      {
+        "name": "HFA-152a",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: GlaxoSmithKline"
+      },
+      {
+        "name": "HFA-134a",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: GlaxoSmithKline"
+      }
+    ]
   }
 }

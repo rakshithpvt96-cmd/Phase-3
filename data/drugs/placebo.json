@@ -1,7 +1,7 @@
 {
   "drug_name": "Placebo",
   "slug": "placebo",
-  "enriched_at": "2026-12-12T00:17:16Z",
+  "enriched_at": "2026-12-16T02:55:19Z",
   "source_trial_ids": [
     "NCT03767244",
     "NCT03817502",
@@ -14,7 +14,6 @@
     "NCT05066217",
     "NCT05115110",
     "NCT05116462",
-    "NCT05202509",
     "NCT05327114",
     "NCT05360446",
     "NCT05397639",
@@ -30,6 +29,7 @@
     "NCT06125951",
     "NCT06132893",
     "NCT06200207",
+    "NCT06206733",
     "NCT06239311",
     "NCT06245408",
     "NCT06297603",
@@ -37,9 +37,11 @@
     "NCT06339008",
     "NCT06341335",
     "NCT06413433",
+    "NCT06447597",
     "NCT06468228",
     "NCT06516952",
     "NCT06516965",
+    "NCT06559306",
     "NCT06568367",
     "NCT06582485",
     "NCT06588855",
@@ -78,7 +80,6 @@
     "NCT07365826",
     "NCT07392125",
     "NCT07435428",
-    "NCT07446439",
     "NCT07500506",
     "NCT07555392",
     "NCT07669454",
@@ -122,6 +123,12 @@
       "ticker": "AMGN",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000318154&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "AskGene Pharma, Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=AskGene%20Pharma%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "AstraZeneca",
@@ -328,12 +335,6 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Natureceuticals%20Sdn%20Bhd&type=10-K&dateb=&owner=include&count=40"
     },
     {
-      "name": "NewAmsterdam Pharma",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=NewAmsterdam%20Pharma&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
       "name": "Novartis Pharmaceuticals",
       "ticker": null,
       "market_cap_display": null,
@@ -382,6 +383,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001121404&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "Shanghai Jiaolian Drug Research and Development Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Jiaolian%20Drug%20Research%20and%20Development%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Suven Life Sciences Limited",
       "ticker": null,
       "market_cap_display": null,
@@ -404,12 +411,6 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Teva%20Branded%20Pharmaceutical%20Products%20R%26D%20LLC&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Vanda Pharmaceuticals",
-      "ticker": "VNDA",
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001347178&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Vaxcyte, Inc.",
@@ -479,8 +480,8 @@
     }
   },
   "condition": {
-    "raw": "Nausea and Vomiting",
-    "slug": "nausea-and-vomiting"
+    "raw": "Obesity & Overweight",
+    "slug": "obesity-overweight"
   },
   "source_trials": [
     {
@@ -558,13 +559,6 @@
       "title": "Neoadjuvant and Adjuvant Therapy Studies of Sindilizumab in Resectable Lung Cancer",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05116462",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT05202509",
-      "title": "Cardiovascular Outcome Study to Evaluate the Effect of Obicetrapib in Patients With Cardiovascular Disease",
-      "status": "UNKNOWN",
-      "url": "https://clinicaltrials.gov/study/NCT05202509",
       "has_results": false
     },
     {
@@ -673,6 +667,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT06206733",
+      "title": "ASKB589 in Combination With CAPOX and PD-1 Inhibitor in Patients With Advanced or Metastatic GC/GEJ Adenocarcinoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06206733",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06239311",
       "title": "Efficacy and Safety of Methotrexate Versus Placebo in Adults With Atopic Dermatitis.",
       "status": "RECRUITING",
@@ -722,6 +723,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT06447597",
+      "title": "A Clinical Study of B007 in the Treatment of Generalized Myasthenia Gravis.",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06447597",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06468228",
       "title": "A Study to Assess Disease Activity and Safety of Lutikizumab in Adult and Adolescent Participants With Moderate to Severe Hidradenitis Suppurativa",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -740,6 +748,13 @@
       "title": "A Study to Evaluate the Efficacy and Safety Study of Povorcitinib in Participants With Prurigo Nodularis (STOP-PN2)",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06516965",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06559306",
+      "title": "Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06559306",
       "has_results": false
     },
     {
@@ -1009,13 +1024,6 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT07446439",
-      "title": "A Study to Evaluate Tradipitant on Treating Nausea and Vomiting Induced by GLP-1R Agonist Use",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT07446439",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT07500506",
       "title": "A Study to Learn About the Safety, Tolerability, and Immunogenicity of a Fifth Dose of 6-Valent OspA-Based Lyme Disease Vaccine",
       "status": "RECRUITING",
@@ -1062,34 +1070,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43171142",
-        "title": "Safety and Immunogenicity of the Bivalent RSV Prefusion Subunit Vaccine in Adults with Kidney Diseases.",
-        "pubdate": "2026 Dec 11",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43171142/"
+        "pmid": "43191520",
+        "title": "Milrinone and Oxygenation in Congenital Diaphragmatic Hernia: A Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43191520/"
       },
       {
-        "pmid": "43170398",
-        "title": "RETRACTED: Ud-Din et al. Pre-Emptive Priming of Human Skin Improves Cutaneous Scarring and Is Superior to Immediate and Delayed Topical Anti-Scarring Treatment Post-Wounding: A Double-Blind Randomised Placebo-Controlled Clinical Trial. Pharmaceutics 2021, 13, 510.",
-        "pubdate": "2026 Dec 11",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43170398/"
+        "pmid": "43190795",
+        "title": "Comparative efficacy of pharmacological add-on agents in resistant hypertension including aldosterone synthase inhibitors: a Bayesian network meta-analysis.",
+        "pubdate": "2026 Dec 15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43190795/"
       },
       {
-        "pmid": "43169494",
-        "title": "Optimizing the Diagnostic Approach to Cephalosporin Allergy Testing trial: Protocol design and synopsis.",
-        "pubdate": "2027 Jan",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43169494/"
+        "pmid": "43190641",
+        "title": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.",
+        "pubdate": "2026 Dec 15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43190641/"
       },
       {
-        "pmid": "43168985",
-        "title": "Acupuncture (Jin's three-needle) versus placebo acupuncture for Parkinson's disease patients with levodopa-induced dyskinesia: study protocol for a randomized controlled trial.",
+        "pmid": "43189810",
+        "title": "Dupilumab efficacy on exacerbations and lung function by cough and sputum score: pooled results from the phase 3 BOREAS and NOTUS trials.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189810/"
+      },
+      {
+        "pmid": "43189788",
+        "title": "Sibeprenlimab and the four-hit cascade: a narrative review of the first approved APRIL inhibitor in IgA nephropathy.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43168985/"
-      },
-      {
-        "pmid": "43168856",
-        "title": "Effect of lactoferrin on inflammatory markers in critically ill ICU patients: A randomized controlled trial.",
-        "pubdate": "2026 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43168856/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189788/"
       }
     ]
   },
