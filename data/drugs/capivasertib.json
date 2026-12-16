@@ -1,7 +1,7 @@
 {
   "drug_name": "Capivasertib",
   "slug": "capivasertib",
-  "enriched_at": "2026-11-16T18:00:53Z",
+  "enriched_at": "2026-12-16T18:14:08Z",
   "source_trial_ids": [
     "NCT06635447"
   ],
@@ -27,10 +27,10 @@
     }
   },
   "mechanism": {
-    "chembl_id": null,
-    "target_chembl_id": null,
-    "target_name": null,
-    "mechanism_of_action_chembl": null
+    "chembl_id": "CHEMBL2325741",
+    "target_chembl_id": "CHEMBL2111353",
+    "target_name": "Serine/threonine-protein kinase AKT",
+    "mechanism_of_action_chembl": "Serine/threonine-protein kinase AKT inhibitor"
   },
   "fda_label": {
     "has_label": true,
@@ -68,7 +68,7 @@
       {
         "pmid": "43008349",
         "title": "Analytical and clinical validation of Ion Torrent™ Oncomine™ Dx Express Test for identifying PIK3CA/AKT1/PTEN-altered tumors in patients with hormone receptor-positive advanced breast cancer for treatment with capivasertib.",
-        "pubdate": "2026 Nov 10",
+        "pubdate": "2027 Jan",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43008349/"
       },
       {
@@ -98,48 +98,58 @@
     ]
   },
   "related_drugs": {
-    "method": "ctgov_same_condition",
+    "method": "chembl_same_target",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
       {
-        "name": "Afuresertib",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Laekna Limited"
+        "name": "MIRANSERTIB",
+        "chembl_id": "CHEMBL4297188",
+        "reason": "same target: Serine/threonine-protein kinase AKT"
       },
       {
-        "name": "Afuresertib/placebo",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Laekna Limited"
+        "name": "GSK-690693",
+        "chembl_id": "CHEMBL494089",
+        "reason": "same target: Serine/threonine-protein kinase AKT"
       },
       {
-        "name": "Nuvastatic 300",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Natureceuticals Sdn Bhd"
+        "name": "LY-2780301",
+        "chembl_id": "CHEMBL3545134",
+        "reason": "same target: Serine/threonine-protein kinase AKT"
       },
       {
-        "name": "Placebo",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Natureceuticals Sdn Bhd"
+        "name": "MK-2201",
+        "chembl_id": "CHEMBL3545000",
+        "reason": "same target: Serine/threonine-protein kinase AKT"
       },
       {
-        "name": "Palazestrant",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+        "name": "XL-418",
+        "chembl_id": "CHEMBL2016893",
+        "reason": "same target: Serine/threonine-protein kinase AKT"
       },
       {
-        "name": "Fulvestrant",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+        "name": "AFURESERTIB",
+        "chembl_id": "CHEMBL2219422",
+        "reason": "same target: Serine/threonine-protein kinase AKT"
       },
       {
-        "name": "Anastrozole",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+        "name": "UPROSERTIB",
+        "chembl_id": "CHEMBL3137336",
+        "reason": "same target: Serine/threonine-protein kinase AKT"
       },
       {
-        "name": "Letrozole",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+        "name": "MK-2206",
+        "chembl_id": "CHEMBL1079175",
+        "reason": "same target: Serine/threonine-protein kinase AKT"
+      },
+      {
+        "name": "IPATASERTIB",
+        "chembl_id": "CHEMBL2177390",
+        "reason": "same target: Serine/threonine-protein kinase AKT"
+      },
+      {
+        "name": "TRICIRIBINE PHOSPHATE",
+        "chembl_id": "CHEMBL462018",
+        "reason": "same target: Serine/threonine-protein kinase AKT"
       }
     ]
   }

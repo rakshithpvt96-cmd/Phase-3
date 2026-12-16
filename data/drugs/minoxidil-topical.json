@@ -1,7 +1,7 @@
 {
   "drug_name": "Minoxidil Topical",
   "slug": "minoxidil-topical",
-  "enriched_at": "2026-11-16T18:05:12Z",
+  "enriched_at": "2026-12-16T18:23:11Z",
   "source_trial_ids": [
     "NCT05888922"
   ],
@@ -23,7 +23,7 @@
   "mechanism": {
     "chembl_id": "CHEMBL802",
     "target_chembl_id": "CHEMBL2095198",
-    "target_name": "Sulfonylurea receptor 2, Kir6.2",
+    "target_name": null,
     "mechanism_of_action_chembl": "Sulfonylurea receptor 2, Kir6.2 opener"
   },
   "fda_label": {
@@ -39,7 +39,7 @@
     "openfda_generic_names": [
       "MINOXIDIL TOPICAL SOLUTION 2%"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f4f1848-f90a-b018-e063-6394a90ad26d",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62033eda-b392-b231-e063-6294a90aa1ee",
     "note": null,
     "further_reading": null
   },
@@ -59,6 +59,12 @@
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43049345",
+        "title": "Topical Minoxidil for Female Pattern Hair Loss: Clinical Outcomes in Postmenopausal Women.",
+        "pubdate": "2026 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43049345/"
+      },
       {
         "pmid": "42808078",
         "title": "Clinical Outcomes of Adding Topical Cetirizine to Minoxidil Therapy in Patients with Androgenetic Alopeci.",
@@ -82,12 +88,6 @@
         "title": "Photobiomodulation therapy and 5% minoxidil in female pattern hair loss: a case series focusing on hair growth phases over a shorter timeframe.",
         "pubdate": "2025 Dec 10",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41369788/"
-      },
-      {
-        "pmid": "41331712",
-        "title": "Updates in Treatment for Androgenetic Alopecia.",
-        "pubdate": "2025 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41331712/"
       }
     ]
   },
@@ -98,7 +98,7 @@
       {
         "name": "PINACIDIL",
         "chembl_id": "CHEMBL1200338",
-        "reason": "same target: Sulfonylurea receptor 2, Kir6.2"
+        "reason": "same target: CHEMBL2095198"
       }
     ]
   }

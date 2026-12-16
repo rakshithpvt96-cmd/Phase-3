@@ -1,9 +1,8 @@
 {
   "drug_name": "Fulvestrant",
   "slug": "fulvestrant",
-  "enriched_at": "2026-11-16T18:03:12Z",
+  "enriched_at": "2026-12-16T18:18:05Z",
   "source_trial_ids": [
-    "NCT05646862",
     "NCT06016738",
     "NCT06635447",
     "NCT06954961"
@@ -14,12 +13,6 @@
       "ticker": "AZN",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Hoffmann-La Roche",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Hoffmann-La%20Roche&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "InventisBio Co., Ltd",
@@ -66,7 +59,7 @@
     "openfda_generic_names": [
       "FULVESTRANT"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46086fe7-190d-4963-97bc-1fe22d36e6d2",
     "note": null,
     "further_reading": null
   },
@@ -75,13 +68,6 @@
     "slug": "breast-cancer"
   },
   "source_trials": [
-    {
-      "nct_id": "NCT05646862",
-      "title": "A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, HER2-Negative, PIK3CA Mutated, Locally Advanced or Metastatic Breast Cancer Post CDK4/6i and Endocrine Combination Therapy",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT05646862",
-      "has_results": false
-    },
     {
       "nct_id": "NCT06016738",
       "title": "OP-1250 (Palazestrant) vs. Standard of Care for the Treatment of ER+/HER2- Advanced Breast Cancer",
@@ -108,15 +94,21 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43153227",
+        "title": "Quality of Life With Ribociclib Among Patients With Advanced Breast Cancer: Secondary Analysis of Pooled Data From MONALEESA-2, -3, and -7.",
+        "pubdate": "2026 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43153227/"
+      },
+      {
         "pmid": "43008349",
         "title": "Analytical and clinical validation of Ion Torrent™ Oncomine™ Dx Express Test for identifying PIK3CA/AKT1/PTEN-altered tumors in patients with hormone receptor-positive advanced breast cancer for treatment with capivasertib.",
-        "pubdate": "2026 Nov 10",
+        "pubdate": "2027 Jan",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43008349/"
       },
       {
         "pmid": "43002362",
         "title": "Imlunestrant as Monotherapy or in Combination with Abemaciclib in ER+, HER2- Advanced Breast Cancer: Chinese Subgroup Analysis of the Phase III Randomized EMBER-3 Study.",
-        "pubdate": "2026 Nov 9",
+        "pubdate": "2026 Nov",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43002362/"
       },
       {
@@ -130,12 +122,6 @@
         "title": "Giredestrant plus Everolimus in Advanced Breast Cancer.",
         "pubdate": "2026 Oct 1",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42814929/"
-      },
-      {
-        "pmid": "42543051",
-        "title": "Cost-effectiveness of inavolisib-based therapy in PIK3CA-mutated advanced breast cancer in the USA.",
-        "pubdate": "2026 Oct",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42543051/"
       }
     ]
   },
@@ -169,19 +155,19 @@
         "reason": "same indication trial, sponsor: AstraZeneca"
       },
       {
-        "name": "Inavolisib",
+        "name": "D-0502",
         "chembl_id": null,
-        "reason": "same indication trial, sponsor: Hoffmann-La Roche"
+        "reason": "same indication trial, sponsor: InventisBio Co., Ltd"
       },
       {
-        "name": "Alpelisib",
+        "name": "TQB3616 capsules, Letrozole, Anastrozole, Tamoxifen",
         "chembl_id": null,
-        "reason": "same indication trial, sponsor: Hoffmann-La Roche"
+        "reason": "same indication trial, sponsor: Chia Tai Tianqing Pharmaceutical Group Co., Ltd."
       },
       {
-        "name": "Bupropion",
+        "name": "Placebo capsules, Letrozole, Anastrozole, Tamoxifen",
         "chembl_id": null,
-        "reason": "same indication trial, sponsor: Hoffmann-La Roche"
+        "reason": "same indication trial, sponsor: Chia Tai Tianqing Pharmaceutical Group Co., Ltd."
       }
     ]
   }

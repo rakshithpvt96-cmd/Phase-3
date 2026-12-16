@@ -1,9 +1,8 @@
 {
   "drug_name": "Atezolizumab",
   "slug": "atezolizumab",
-  "enriched_at": "2026-11-16T17:57:47Z",
+  "enriched_at": "2026-12-16T18:26:57Z",
   "source_trial_ids": [
-    "NCT03148418",
     "NCT04770896"
   ],
   "sponsors": [
@@ -50,16 +49,9 @@
   },
   "source_trials": [
     {
-      "nct_id": "NCT03148418",
-      "title": "A Study in Participants Previously Enrolled in a Genentech- and/or F. Hoffmann-La Roche Ltd-Sponsored Atezolizumab Study (IMbrella A)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT03148418",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT04770896",
       "title": "A Study of Atezolizumab With Lenvatinib or Sorafenib Versus Lenvatinib or Sorafenib Alone in Hepatocellular Carcinoma Previously Treated With Atezolizumab and Bevacizumab",
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "url": "https://clinicaltrials.gov/study/NCT04770896",
       "has_results": false
     }
@@ -68,34 +60,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43018951",
-        "title": "Perioperative immunotherapy in muscle-invasive bladder cancer: a narrative review of neoadjuvant, adjuvant, and antibody-drug conjugate-based strategies.",
-        "pubdate": "2026 Nov 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43018951/"
+        "pmid": "43173780",
+        "title": "Immune Checkpoint Inhibitors in Microsatellite Stable Colorectal Cancer.",
+        "pubdate": "2026 Nov 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173780/"
       },
       {
-        "pmid": "42985426",
-        "title": "The consolidation paradox: rethinking thoracic radiotherapy in extensive-stage small cell lung cancer in the immunotherapy era.",
+        "pmid": "43131701",
+        "title": "Atezolizumab plus chemotherapy for Asian vs. non-Asian patients with extensive-stage small-cell lung cancer: A propensity score matched pooled analysis of four phase 3 trials.",
+        "pubdate": "2026 Sep 27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131701/"
+      },
+      {
+        "pmid": "43128220",
+        "title": "Relative Bevacizumab Exposure and Outcomes in Unresectable Hepatocellular Carcinoma Treated With Atezolizumab Plus Bevacizumab.",
+        "pubdate": "2027 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43128220/"
+      },
+      {
+        "pmid": "43121988",
+        "title": "Two survival cuts with unequal evidentiary weight: the lurbinectedin Joint Clinical Assessment.",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121988/"
+      },
+      {
+        "pmid": "43121578",
+        "title": "First-Line Serplulimab versus Other Anti-PD-(L)1 Inhibitors Combined with Chemotherapy for Squamous Non-Small Cell Lung Cancer: A Benefit-Risk Assessment via Matching-Adjusted Indirect Comparison Analysis Using Individual Patient Data.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42985426/"
-      },
-      {
-        "pmid": "42902603",
-        "title": "Study protocol of a prospective, non-interventional cohort study evaluating the benefits of transjugular intrahepatic portosystemic shunt in patients with hepatocellular carcinoma receiving first-line atezolizumab plus bevacizumab (NISTIPS TRITICC-4, IKF092).",
-        "pubdate": "2026 Oct",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42902603/"
-      },
-      {
-        "pmid": "42900351",
-        "title": "Vibostolimab Coformulated with Pembrolizumab Plus Chemotherapy as First-Line Therapy for Extensive-Stage Small-Cell Lung Cancer.",
-        "pubdate": "2026 Oct 20",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42900351/"
-      },
-      {
-        "pmid": "42867445",
-        "title": "Combination therapies for the treatment of locally advanced and advanced cervical cancer.",
-        "pubdate": "2026 Oct 20",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42867445/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121578/"
       }
     ]
   },
