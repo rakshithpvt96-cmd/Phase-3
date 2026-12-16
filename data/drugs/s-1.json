@@ -1,0 +1,99 @@
+{
+  "drug_name": "S-1",
+  "slug": "s-1",
+  "enriched_at": "2026-12-16T03:33:52Z",
+  "source_trial_ids": [
+    "NCT06194734"
+  ],
+  "sponsors": [
+    {
+      "name": "Beijing Konruns Pharmaceutical Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Beijing%20Konruns%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "1185",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2105757",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "DailyMed",
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7be4d4f0-d1f3-468a-9a04-b9742cc16790",
+    "note": "A label exists in DailyMed but structured sections could not be parsed automatically -- see dailymed_url for the full label.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=S-1+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=S-1+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=S-1+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Esophageal Squamous Cell Carcinoma",
+    "slug": "esophageal-squamous-cell-carcinoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06194734",
+      "title": "A Study of KC1036 Versus Investigator's Choice of Chemotherapy in Patients With Advanced Esophageal Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06194734",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43167094",
+        "title": "Preoperative chemotherapy with intra-arterial etoposide, epirubicin, and oxaliplatin plus S-1 vs. intravenous oxaliplatin plus S-1 for stage IIIb/IIIc gastric cancer (SVOSA): An open-label, phase 3 randomized controlled trial.",
+        "pubdate": "2026 Dec 7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167094/"
+      },
+      {
+        "pmid": "43131080",
+        "title": "S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial.",
+        "pubdate": "2026 Dec 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131080/"
+      },
+      {
+        "pmid": "43060223",
+        "title": "Acute and Chronic Effects of Aerobic Exercise on Circulating T-Cell Phenotypes and Mitochondrial Bioenergetics in Colorectal Cancer Survivors: A Pilot Ancillary Study of a Randomized Trial.",
+        "pubdate": "2026 Nov 13",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43060223/"
+      },
+      {
+        "pmid": "43045988",
+        "title": "Low-dose interval radiotherapy combined with tirelizumab and SOX chemotherapy neoadjuvant therapy for locally advanced gastric/gastroesophageal junction adenocarcinoma: study protocol of a prospective, single-center, single-arm clinical trial.",
+        "pubdate": "2026 Aug 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43045988/"
+      },
+      {
+        "pmid": "42964102",
+        "title": "Prospective evaluation of combination oral S-1 and intravenous cisplatin in cancer patients with severe hepatic dysfunction - a feasibility, safety, and pharmacokinetic study.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42964102/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

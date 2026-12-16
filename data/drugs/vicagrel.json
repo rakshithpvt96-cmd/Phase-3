@@ -1,0 +1,105 @@
+{
+  "drug_name": "Vicagrel",
+  "slug": "vicagrel",
+  "enriched_at": "2026-12-16T03:34:55Z",
+  "source_trial_ids": [
+    "NCT06577519"
+  ],
+  "sponsors": [
+    {
+      "name": "Jiangsu vcare pharmaceutical technology co., LTD",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20vcare%20pharmaceutical%20technology%20co.%2C%20LTD&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 53378151,
+    "iupac_name": "methyl (2S)-2-(2-acetyloxy-6,7-dihydro-4H-thieno[3,2-c]pyridin-5-yl)-2-(2-chlorophenyl)acetate",
+    "molecular_formula": "C18H18ClNO4S",
+    "molecular_weight": "379.9",
+    "canonical_smiles": null,
+    "inchikey": "GNHHCBSBCDGWND-KRWDZBQOSA-N",
+    "rxnorm": {
+      "rxcui": "1382177",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2042273",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Vicagrel+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Vicagrel+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Vicagrel+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Acute Coronary Syndrome (ACS) Undergoing Percutaneous Coronary Intervention (PCI)",
+    "slug": "acute-coronary-syndrome-acs-undergoing-percutaneous-coronary-intervention-pci"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06577519",
+      "title": "Efficacy and Safety Study of Vicagrel in Patients With Acute Coronary Syndrome (ACS) Undergoing Percutaneous Coronary Intervention (PCI)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06577519",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "39367653",
+        "title": "The first in-human study to evaluate the antiplatelet properties of the clopidogrel conjugate DT-678 in acute coronary syndrome patients and healthy volunteers.",
+        "pubdate": "2025 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39367653/"
+      },
+      {
+        "pmid": "34910929",
+        "title": "Inhibition of cytochrome P450 enzymes and uridine 5'-diphospho-glucuronosyltransferases by vicagrel in human liver microsomes: A prediction of potential drug-drug interactions.",
+        "pubdate": "2022 Jan 25",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34910929/"
+      },
+      {
+        "pmid": "33424602",
+        "title": "Predicting the Effects of CYP2C19 and Carboxylesterases on Vicagrel, a Novel P2Y12 Antagonist, by Physiologically Based Pharmacokinetic/Pharmacodynamic Modeling Approach.",
+        "pubdate": "2020",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33424602/"
+      },
+      {
+        "pmid": "29973877",
+        "title": "Evaluation of Tolerability, Pharmacokinetics and Pharmacodynamics of Vicagrel, a Novel P2Y12 Antagonist, in Healthy Chinese Volunteers.",
+        "pubdate": "2018",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29973877/"
+      },
+      {
+        "pmid": "29209217",
+        "title": "Arylacetamide Deacetylase Is Involved in Vicagrel Bioactivation in Humans.",
+        "pubdate": "2017",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29209217/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

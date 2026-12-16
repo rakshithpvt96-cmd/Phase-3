@@ -1,0 +1,95 @@
+{
+  "drug_name": "Verorab®",
+  "slug": "verorab",
+  "enriched_at": "2026-12-16T03:34:48Z",
+  "source_trial_ids": [
+    "NCT07055295"
+  ],
+  "sponsors": [
+    {
+      "name": "Sinovac Biotech Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sinovac%20Biotech%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": null,
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Verorab%C2%AE+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Verorab%C2%AE+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Verorab%C2%AE+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Rabies",
+    "slug": "rabies"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07055295",
+      "title": "Immunogenicity and Safety of Rabies Vaccine (Serum-free Vero Cell) in a Pre-exposure Prophylaxis Regimen",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07055295",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "41418800",
+        "title": "Efficacy of ProC6C-AlOH/Matrix-M against Plasmodium falciparum infection and mosquito transmission: a phase 2, randomised, controlled human malaria infection study.",
+        "pubdate": "2026 May",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41418800/"
+      },
+      {
+        "pmid": "38478634",
+        "title": "Immunogenicity and Safety of a Purified Vero Rabies Vaccine-Serum Free, Compared With 2 Licensed Vaccines, in a Simulated Rabies Post-Exposure Regimen in Healthy Adults in France: A Randomized, Controlled, Phase 3 Trial.",
+        "pubdate": "2024 Jun 14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38478634/"
+      },
+      {
+        "pmid": "33837774",
+        "title": "Efficacy of one-dose intramuscular rabies vaccine as pre-exposure prophylaxis in travellers.",
+        "pubdate": "2021 Jul 7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33837774/"
+      },
+      {
+        "pmid": "33526271",
+        "title": "Safety and immunogenicity of SURE RAB™, an inactivated cell culture derived rabies vaccine: A comparative, phase III clinical trial.",
+        "pubdate": "2021 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33526271/"
+      },
+      {
+        "pmid": "30561539",
+        "title": "Controlled Human Malaria Infection of Healthy Adults With Lifelong Malaria Exposure to Assess Safety, Immunogenicity, and Efficacy of the Asexual Blood Stage Malaria Vaccine Candidate GMZ2.",
+        "pubdate": "2019 Sep 27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30561539/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

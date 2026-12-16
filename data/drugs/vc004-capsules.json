@@ -1,0 +1,115 @@
+{
+  "drug_name": "VC004 Capsules",
+  "slug": "vc004-capsules",
+  "enriched_at": "2026-12-16T03:34:42Z",
+  "source_trial_ids": [
+    "NCT06658353"
+  ],
+  "sponsors": [
+    {
+      "name": "Jiangsu vcare pharmaceutical technology co., LTD",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20vcare%20pharmaceutical%20technology%20co.%2C%20LTD&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL139",
+    "target_chembl_id": "CHEMBL2094253",
+    "target_name": "Cyclooxygenase",
+    "mechanism_of_action_chembl": "Cyclooxygenase inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=VC004%20Capsules+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=VC004%20Capsules+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=VC004%20Capsules+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Locally Advanced Solid Tumor",
+    "slug": "locally-advanced-solid-tumor"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06658353",
+      "title": "Phase III Clinical Study of VC004 in Patients With Localized Advanced/ Metastatic Solid Tumors",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06658353",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "IBUPROFEN SODIUM",
+        "chembl_id": "CHEMBL3989408",
+        "reason": "same target: Cyclooxygenase"
+      },
+      {
+        "name": "ACETAMINOPHEN",
+        "chembl_id": "CHEMBL112",
+        "reason": "same target: Cyclooxygenase"
+      },
+      {
+        "name": "NAPROXEN",
+        "chembl_id": "CHEMBL154",
+        "reason": "same target: Cyclooxygenase"
+      },
+      {
+        "name": "NAPROXEN SODIUM",
+        "chembl_id": "CHEMBL1200806",
+        "reason": "same target: Cyclooxygenase"
+      },
+      {
+        "name": "DICLOFENAC EPOLAMINE",
+        "chembl_id": "CHEMBL1201180",
+        "reason": "same target: Cyclooxygenase"
+      },
+      {
+        "name": "DICLOFENAC SODIUM",
+        "chembl_id": "CHEMBL1034",
+        "reason": "same target: Cyclooxygenase"
+      },
+      {
+        "name": "FENOPROFEN CALCIUM",
+        "chembl_id": "CHEMBL2103736",
+        "reason": "same target: Cyclooxygenase"
+      },
+      {
+        "name": "DIFLUNISAL",
+        "chembl_id": "CHEMBL898",
+        "reason": "same target: Cyclooxygenase"
+      },
+      {
+        "name": "SULFASALAZINE",
+        "chembl_id": "CHEMBL421",
+        "reason": "same target: Cyclooxygenase"
+      },
+      {
+        "name": "IBUPROFEN",
+        "chembl_id": "CHEMBL521",
+        "reason": "same target: Cyclooxygenase"
+      }
+    ]
+  }
+}

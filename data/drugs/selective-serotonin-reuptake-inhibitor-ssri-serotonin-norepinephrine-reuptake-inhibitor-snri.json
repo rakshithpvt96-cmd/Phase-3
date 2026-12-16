@@ -1,0 +1,99 @@
+{
+  "drug_name": "Selective Serotonin Reuptake Inhibitor (SSRI)/Serotonin-Norepinephrine Reuptake Inhibitor (SNRI)",
+  "slug": "selective-serotonin-reuptake-inhibitor-ssri-serotonin-norepinephrine-reuptake-inhibitor-snri",
+  "enriched_at": "2026-12-16T03:34:06Z",
+  "source_trial_ids": [
+    "NCT06559306"
+  ],
+  "sponsors": [
+    {
+      "name": "Janssen Research & Development, LLC",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Janssen%20Research%20%26%20Development%2C%20LLC&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "107715",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL535832",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Selective%20Serotonin%20Reuptake%20Inhibitor%20%28SSRI%29/Serotonin-Norepinephrine%20Reuptake%20Inhibitor%20%28SNRI%29+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Selective%20Serotonin%20Reuptake%20Inhibitor%20%28SSRI%29/Serotonin-Norepinephrine%20Reuptake%20Inhibitor%20%28SNRI%29+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Selective%20Serotonin%20Reuptake%20Inhibitor%20%28SSRI%29/Serotonin-Norepinephrine%20Reuptake%20Inhibitor%20%28SNRI%29+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Depressive Disorder, Major",
+    "slug": "depressive-disorder-major"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06559306",
+      "title": "Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06559306",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "41091477",
+        "title": "Pragmatic Comparative Effectiveness of Primary Care Treatments for Posttraumatic Stress Disorder: A Randomized Clinical Trial.",
+        "pubdate": "2025 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41091477/"
+      },
+      {
+        "pmid": "38520045",
+        "title": "Effects of discontinuation of serotonergic antidepressants prior to psilocybin therapy versus escitalopram for major depression.",
+        "pubdate": "2024 May",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38520045/"
+      },
+      {
+        "pmid": "38130041",
+        "title": "Concurrent administration of serotonergic antidepressants and ozanimod in participants with relapsing multiple sclerosis from the open-label extension DAYBREAK trial.",
+        "pubdate": "2024 Feb",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38130041/"
+      },
+      {
+        "pmid": "25097285",
+        "title": "Clinical effectiveness and safety of escitalopram and desvenlafaxine in patients of depression with anxiety: a randomized, open-label controlled trial.",
+        "pubdate": "2014 Jul-Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25097285/"
+      },
+      {
+        "pmid": "25075188",
+        "title": "Pharmacology and clinical potential of vortioxetine in the treatment of major depressive disorder.",
+        "pubdate": "2014",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25075188/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}
