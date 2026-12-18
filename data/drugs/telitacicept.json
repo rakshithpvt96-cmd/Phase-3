@@ -1,9 +1,9 @@
 {
   "drug_name": "Telitacicept",
   "slug": "telitacicept",
-  "enriched_at": "2026-08-30T13:05:10Z",
+  "enriched_at": "2026-12-18T14:21:24Z",
   "source_trial_ids": [
-    "NCT05799287"
+    "NCT07249632"
   ],
   "sponsors": [
     {
@@ -44,15 +44,15 @@
     }
   },
   "condition": {
-    "raw": "Primary IgA Nephropathy",
-    "slug": "primary-iga-nephropathy"
+    "raw": "Myasthenia Gravis, Ocular",
+    "slug": "myasthenia-gravis-ocular"
   },
   "source_trials": [
     {
-      "nct_id": "NCT05799287",
-      "title": "A Study of Telitacicept for IgA Nephropathy (TELIGAN)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT05799287",
+      "nct_id": "NCT07249632",
+      "title": "A Study of Telitacicept in Patients With Ocular Myasthenia Gravis (OMG)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07249632",
       "has_results": false
     }
   ],
@@ -60,51 +60,40 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "42587279",
-        "title": "Efficacy and safety of BAFF/APRIL-pathway inhibitors versus placebo in adults with IgA nephropathy: a systematic review with pairwise and network meta-analysis.",
-        "pubdate": "2026 Aug 11",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42587279/"
+        "pmid": "43193901",
+        "title": "APRIL- and BAFF/APRIL-targeted therapies for IgA nephropathy: meta-analysis of placebo-controlled trials.",
+        "pubdate": "2026 Sep 24",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193901/"
       },
       {
-        "pmid": "42127391",
-        "title": "Telitacicept for IgA Nephropathy - Interim Analysis of a Phase 3 Trial.",
-        "pubdate": "2026 May 14",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42127391/"
+        "pmid": "43072469",
+        "title": "From pathway to patient: Mapping the new wave of targeted therapies in systemic lupus erythematosus.",
+        "pubdate": "2026 Nov 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43072469/"
       },
       {
-        "pmid": "42043506",
-        "title": "[Current treatment, foreseeable newcomer and new treatment approaches for Sjögren's disease].",
-        "pubdate": "2026 Apr 27",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42043506/"
+        "pmid": "42989727",
+        "title": "Update on biologics in SLE.",
+        "pubdate": "2026 Nov 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42989727/"
       },
       {
-        "pmid": "42024542",
-        "title": "BLyS/APRIL dual inhibition for systemic sclerosis: a single-centre, single-arm, open-label clinical trial of telitacicept.",
-        "pubdate": "2026 Aug",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42024542/"
+        "pmid": "42840135",
+        "title": "Targeting the B-Cell Activating Factor and a Proliferation-Inducing Ligand Pathway in IgAN: From Disease Pathogenesis to Clinical Trial Evidence.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42840135/"
       },
       {
-        "pmid": "41780098",
-        "title": "Clinical trials and new therapies in Sjögren's disease.",
-        "pubdate": "2026 Jun",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41780098/"
+        "pmid": "42836361",
+        "title": "Targeted therapies in pemphigus vulgaris: Emerging horizons beyond rituximab.",
+        "pubdate": "2026 Oct 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42836361/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": [
-      {
-        "name": "Sefaxersen (RO7434656)",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Hoffmann-La Roche"
-      },
-      {
-        "name": "Placebo",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Hoffmann-La Roche"
-      }
-    ]
+    "items": []
   }
 }

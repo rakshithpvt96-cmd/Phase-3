@@ -1,0 +1,99 @@
+{
+  "drug_name": "standard treatment",
+  "slug": "standard-treatment",
+  "enriched_at": "2026-12-18T14:21:03Z",
+  "source_trial_ids": [
+    "NCT06961201"
+  ],
+  "sponsors": [
+    {
+      "name": "Changchun GeneScience Pharmaceutical Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Changchun%20GeneScience%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "215502",
+      "generic_name": "Azo Urinary Pain Relief",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL261657",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=standard%20treatment+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=standard%20treatment+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=standard%20treatment+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Extensive-stage Small Cell Lung Cancer (ES-SCLC)",
+    "slug": "extensive-stage-small-cell-lung-cancer-es-sclc"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06961201",
+      "title": "Nano-crystalline Megestrol Acetate Combined With Standard Treatment Versus Standard Treatment for First-line Extensive-stage Small Cell Lung Cancer in the Cachexia Phase",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06961201",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43208458",
+        "title": "Nanotherapeutics for Diabetic Foot Ulcers: Nanocarrier Design, Biological Rationale, and Translational Challenges.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208458/"
+      },
+      {
+        "pmid": "43208089",
+        "title": "Trastuzumab Deruxtecan in Early-Stage HER2-Positive Breast Cancer: A New Era, Unresolved Questions.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208089/"
+      },
+      {
+        "pmid": "43206926",
+        "title": "Outpatient versus telephone follow-up and blood pressure control in China: a longitudinal study in primary care.",
+        "pubdate": "2026 Sep 28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206926/"
+      },
+      {
+        "pmid": "43206759",
+        "title": "Usability and acceptability of capillary blood self-collection devices among adults living with HIV in Zambia: a randomized crossover trial.",
+        "pubdate": "2026 Sep 29",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206759/"
+      },
+      {
+        "pmid": "43206718",
+        "title": "The precision medicine potential of LDL-C-lowering therapies for cardiovascular prevention: a meta-analysis.",
+        "pubdate": "2026 Dec 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206718/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

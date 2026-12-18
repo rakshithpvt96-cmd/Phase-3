@@ -1,0 +1,105 @@
+{
+  "drug_name": "Sodium picosulfate",
+  "slug": "sodium-picosulfate",
+  "enriched_at": "2026-12-18T14:20:49Z",
+  "source_trial_ids": [
+    "NCT07218523"
+  ],
+  "sponsors": [
+    {
+      "name": "Norgine",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Norgine&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 68654,
+    "iupac_name": "disodium;[4-[pyridin-2-yl-(4-sulfonatooxyphenyl)methyl]phenyl] sulfate",
+    "molecular_formula": "C18H13NNa2O8S2",
+    "molecular_weight": "481.4",
+    "canonical_smiles": null,
+    "inchikey": "GOZDTZWAMGHLDY-UHFFFAOYSA-L",
+    "rxnorm": {
+      "rxcui": "33688",
+      "generic_name": "picosulfate sodium",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1697768",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": "Stimulant laxative"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Sodium picosulfate is hydrolyzed by colonic bacteria to form an active metabolite: bis-(p-hydroxy-phenyl)-pyridyl-2-methane, BHPM, which acts directly on the colonic mucosa to stimulate colonic peristalsis. Magnesium oxide and citric acid react to create magnesium citrate in solution, which is an osmotic agent that causes water to be retained within the gastrointestinal tract.",
+    "pharmacokinetics": "12.3 Pharmacokinetics Absorption After administration of the first dose of another oral sodium picosulfate, magnesium oxide, and anhydrous citric acid product in 16 healthy subjects, the mean ± SD maximum plasma concentration (C max ) for picosulfate of 2.3 ± 1.4 ng/mL was reached at 2 hours. After administration of two doses separated by 6 hours, the mean ± SD plasma C max for picosulfate of 3.2 ± 2.6 ng/mL was reached at approximately 7 hours after the first dose administration. In the same study, the uncorrected plasma magnesium concentration reached a C max of approximately 1.9 mEq/L at 10 hours after the first dose administration, which represents an approximately 20% increase from baseline. In patients scheduled to have an elective colonoscopy who received the Split-Dose dosage regimen of CLENPIQ, the mean ± SD plasma concentration for picosulfate was 1.05 ± 0.83 ng/mL at 15 minutes pre-second dose, 2.98 ± 1.27 ng/mL at 1-2 hours post-second dose, and 1.81 ± 0.86 ng/mL at 3-6 hours post-second dose. Metabolism and Elimination Metabolism and Excretion Plasma concentrations of the free BHPM were below the lower limit of quantification (0.1 ng/mL) in 13 out of 16 subjects studied. The fraction of the sodium picosulfate dose excreted unchanged in urine was 0.1%. In urine, the majority of excreted BHPM was in the glucuronide-conjugated form. The terminal half-life of sodium picosulfate was 7.4 hours. Use in Specific Populations Pediatric Patients Pharmacokinetics of picosulfate was studied in pediatric patients aged from 9 to 16 years old. The half-life of picosulfate was 7 hours. The picosulfate reached the mean ± SD C max of 3.5 ± 2.1 ng/mL at approximately 6 to 7 hours. The baseline uncorrected mean serum magnesium concentration was 2.02 mEq/L at 10 hours after the first dose of sodium picosulfate, magnesium oxide, and anhydrous citric acid and ranged from 1.7 to 2.46 mEq/L. Drug Interaction Studies In an in vitro study using human liver microsomes, sodium picosulfate did not inhibit the major CYP enzymes (CYP 1A2, 2B6, 2C8, 2C9, 2C19, 2D6, and 3A4/5) evaluated. Based on an in vitro study using freshly isolated hepatocyte culture, sodium picosulfate is not an inducer of CYP1A2, CYP2B6, or CYP3A4/5.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE CLENPIQ is indicated for cleansing of the colon as a preparation for colonoscopy in adults and pediatric patients 9 years of age and older. CLENPIQ ® is a combination of sodium picosulfate, a stimulant laxative, and magnesium oxide and anhydrous citric acid, which form magnesium citrate, an osmotic laxative, indicated for cleansing of the colon as a preparation for colonoscopy in adults and pediatric patients ages 9 years and older. ( 1 )",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "CLENPIQ"
+    ],
+    "openfda_generic_names": [
+      "SODIUM PICOSULFATE, MAGNESIUM OXIDE, AND ANHYDROUS CITRIC ACID"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e95fff66-4ec0-4001-a727-33e66a5ec7d5",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Bowel Cleansing Prior to Clinical Procedures",
+    "slug": "bowel-cleansing-prior-to-clinical-procedures"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07218523",
+      "title": "A Study to Investigate Bowel Cleansing With PLENVU® Compared to Sodium Picosulfate in Participants Aged 1 to < 18 Years of Age in Preparation for Colonoscopy",
+      "status": "COMPLETED",
+      "url": "https://clinicaltrials.gov/study/NCT07218523",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "41695285",
+        "title": "Efficacy and safety of a novel sodium picosulfate oral tablet in a randomized controlled trial for bowel preparation.",
+        "pubdate": "2026 Feb 14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41695285/"
+      },
+      {
+        "pmid": "41042416",
+        "title": "Comparative Cleansing Efficacy, Safety, and Tolerability of Bowel Preparation Agents in Pediatric Patients: A Network and Proportional Meta-Analyses of Randomized Controlled Trials.",
+        "pubdate": "2026 Mar",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41042416/"
+      },
+      {
+        "pmid": "39778910",
+        "title": "Effects of Different Bowel Preparation Regimens and Age Factors on the Gut Microbiota: A Prospective Randomized Controlled Study.",
+        "pubdate": "2025 Mar",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39778910/"
+      },
+      {
+        "pmid": "39069266",
+        "title": "Adenoma detection rate and tolerability of 2 ultra-low-volume bowel preparations in screening: a noninferiority randomized controlled trial.",
+        "pubdate": "2025 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39069266/"
+      },
+      {
+        "pmid": "38213079",
+        "title": "An intraprocedural bowel cleansing system for difficult-to-prepare patients-A multicenter prospective feasibility study.",
+        "pubdate": "2024 Feb",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38213079/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

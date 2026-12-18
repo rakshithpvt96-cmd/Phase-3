@@ -1,0 +1,120 @@
+{
+  "drug_name": "Quadrivalent Human Papillomavirus (Types 6,11,16,18) Recombinant Vaccine",
+  "slug": "quadrivalent-human-papillomavirus-types-6-11-16-18-recombinant-vaccine",
+  "enriched_at": "2026-12-18T14:19:29Z",
+  "source_trial_ids": [
+    "NCT07824310"
+  ],
+  "sponsors": [
+    {
+      "name": "PT Bio Farma",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=PT%20Bio%20Farma&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "798271",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1201718",
+    "target_chembl_id": "CHEMBL4495554",
+    "target_name": "Hyaluronic acid",
+    "mechanism_of_action_chembl": "Hyaluronic acid hydrolytic enzyme"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "DailyMed",
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30952400-0572-4431-9150-3a41affffb9a",
+    "note": "A label exists in DailyMed but structured sections could not be parsed automatically -- see dailymed_url for the full label.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Quadrivalent%20Human%20Papillomavirus%20%28Types%206%2C11%2C16%2C18%29%20Recombinant%20Vaccine+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Quadrivalent%20Human%20Papillomavirus%20%28Types%206%2C11%2C16%2C18%29%20Recombinant%20Vaccine+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Quadrivalent%20Human%20Papillomavirus%20%28Types%206%2C11%2C16%2C18%29%20Recombinant%20Vaccine+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Human Papillomavirus (HPV) Infection",
+    "slug": "human-papillomavirus-hpv-infection"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07824310",
+      "title": "Immunogenicity and Safety of HPV-4 Vaccine With or Without Td Vaccine in Children",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07824310",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42976512",
+        "title": "Rationale and design of randomized, double-blind trial evaluating the efficacy of single-dose HPV vaccine efficacy in women aged 18 to 30: The PRISMA trial.",
+        "pubdate": "2027 Jan 15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42976512/"
+      },
+      {
+        "pmid": "41932289",
+        "title": "Immunogenicity and safety of a quadrivalent recombinant human papillomavirus vaccine (type 6/11/16/18) (Hansenula polymorpha): A randomized controlled phase 2 non-inferiority clinical trial.",
+        "pubdate": "2026 Apr 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41932289/"
+      },
+      {
+        "pmid": "40627355",
+        "title": "Protection Against Persistent HPV-16/18 Infection After Different Number of Doses of Quadrivalent Vaccine in Girls and Young Women: A Randomized Clinical Trial.",
+        "pubdate": "2025 Jul 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40627355/"
+      },
+      {
+        "pmid": "40120437",
+        "title": "Head-to-head immunogenicity comparison of one-dose Cecolin and Gardasil in Chinese girls aged 9-14 years: A randomized and open-label clinical trial.",
+        "pubdate": "2025 May 10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40120437/"
+      },
+      {
+        "pmid": "40056255",
+        "title": "Efficacy of intralesional acyclovir versus quadrivalent human papillomavirus vaccine for treatment of recalcitrant cutaneous warts: a clinical trial.",
+        "pubdate": "2025 Mar 8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40056255/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "CONDOLIASE",
+        "chembl_id": "CHEMBL2107876",
+        "reason": "same target: Hyaluronic acid"
+      },
+      {
+        "name": "PEGVORHYALURONIDASE ALFA",
+        "chembl_id": "CHEMBL3989976",
+        "reason": "same target: Hyaluronic acid"
+      },
+      {
+        "name": "HYALURONIDASE",
+        "chembl_id": "CHEMBL1201636",
+        "reason": "same target: Hyaluronic acid"
+      },
+      {
+        "name": "HYALURONIDASE (OVINE)",
+        "chembl_id": "CHEMBL2108607",
+        "reason": "same target: Hyaluronic acid"
+      }
+    ]
+  }
+}

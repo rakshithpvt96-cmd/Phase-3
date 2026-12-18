@@ -1,0 +1,105 @@
+{
+  "drug_name": "BTK inhibitor",
+  "slug": "btk-inhibitor",
+  "enriched_at": "2026-12-18T14:11:51Z",
+  "source_trial_ids": [
+    "NCT06104566"
+  ],
+  "sponsors": [
+    {
+      "name": "Ascentage Pharma Group Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Ascentage%20Pharma%20Group%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 71748056,
+    "iupac_name": "9-(1-methylpyrazol-4-yl)-1-(1-prop-2-enoyl-2,3-dihydroindol-6-yl)benzo[h][1,6]naphthyridin-2-one",
+    "molecular_formula": "C27H21N5O2",
+    "molecular_weight": "447.5",
+    "canonical_smiles": null,
+    "inchikey": "RTRNJQOBEOISFQ-UHFFFAOYSA-N",
+    "rxnorm": {
+      "rxcui": "2623843",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL5715921",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=BTK%20inhibitor+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=BTK%20inhibitor+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=BTK%20inhibitor+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "CLL/SLL",
+    "slug": "cll-sll"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06104566",
+      "title": "Global Trial in APG2575 for Patients With CLL/SLL",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06104566",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43149607",
+        "title": "Phase 1/2 studies of birelentinib (DZD8586), a novel LYN/BTK dual inhibitor, for relapsed or refractory chronic lymphocytic leukemia/small lymphocytic lymphoma.",
+        "pubdate": "2026 Dec 8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149607/"
+      },
+      {
+        "pmid": "43144036",
+        "title": "Prospect of Bruton's tyrosine kinase inhibition as an upstream therapeutic approach in myasthenia gravis.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43144036/"
+      },
+      {
+        "pmid": "43108075",
+        "title": "Safety and efficacy of birelentinib, a novel LYN/BTK dual inhibitor, in relapsed/refractory diffuse large B-cell lymphoma: a phase 2 study (TAI-SHAN9).",
+        "pubdate": "2026 Sep 8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43108075/"
+      },
+      {
+        "pmid": "43106288",
+        "title": "Non-Covalent BTK Inhibitors and Next-Generation BTK Targeting in Chronic Lymphocytic Leukemia.",
+        "pubdate": "2026 Nov 28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106288/"
+      },
+      {
+        "pmid": "43023406",
+        "title": "New anti-inflammatory and remodelling drugs for unmet clinical needs in severe asthma and chronic obstructive pulmonary disease (COPD).",
+        "pubdate": "2026 Nov 13",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43023406/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

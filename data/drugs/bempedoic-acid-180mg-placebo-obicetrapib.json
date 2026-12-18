@@ -1,0 +1,68 @@
+{
+  "drug_name": "Bempedoic Acid 180mg/Placebo Obicetrapib",
+  "slug": "bempedoic-acid-180mg-placebo-obicetrapib",
+  "enriched_at": "2026-12-18T14:11:42Z",
+  "source_trial_ids": [
+    "NCT07614958"
+  ],
+  "sponsors": [
+    {
+      "name": "A. Menarini International Licensing S.A.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=A.%20Menarini%20International%20Licensing%20S.A.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2282404",
+      "generic_name": "bempedoic acid 180 MG",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3545313",
+    "target_chembl_id": "CHEMBL3720",
+    "target_name": "ATP-citrate synthase",
+    "mechanism_of_action_chembl": "ATP-citrate synthase inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Bempedoic%20Acid%20180mg/Placebo%20Obicetrapib+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Bempedoic%20Acid%20180mg/Placebo%20Obicetrapib+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Bempedoic%20Acid%20180mg/Placebo%20Obicetrapib+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Mixed Dyslipidemia",
+    "slug": "mixed-dyslipidemia"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07614958",
+      "title": "Phase 3 Clinical Study Evaluating Efficacy, Safety, and Tolerability of Obicetrapib Vs Bempedoic Acid to Treat Dyslipidemia in Adults With Primary Non-familial Hypercholesterolemia or Mixed Dyslipidemia at High to Very High Cardiovascular Risk, During a Treatment Period of Approximately 84 Days",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07614958",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

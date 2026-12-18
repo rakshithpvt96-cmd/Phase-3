@@ -1,0 +1,93 @@
+{
+  "drug_name": "PLENVU®",
+  "slug": "plenvu",
+  "enriched_at": "2026-12-18T14:18:44Z",
+  "source_trial_ids": [
+    "NCT07218523"
+  ],
+  "sponsors": [
+    {
+      "name": "Norgine",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Norgine&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2056077",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL591665",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "DailyMed",
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79f930fa-5674-4f30-8ae8-9448d6243797",
+    "note": "A label exists in DailyMed but structured sections could not be parsed automatically -- see dailymed_url for the full label.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=PLENVU%C2%AE+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=PLENVU%C2%AE+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=PLENVU%C2%AE+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Bowel Cleansing Prior to Clinical Procedures",
+    "slug": "bowel-cleansing-prior-to-clinical-procedures"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07218523",
+      "title": "A Study to Investigate Bowel Cleansing With PLENVU® Compared to Sodium Picosulfate in Participants Aged 1 to < 18 Years of Age in Preparation for Colonoscopy",
+      "status": "COMPLETED",
+      "url": "https://clinicaltrials.gov/study/NCT07218523",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "41594313",
+        "title": "Comparison of the Effectiveness of Three Different Combinations for Colonoscopy Preparation: A Multicenter Randomized Clinical Trial.",
+        "pubdate": "2026 Jan 20",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41594313/"
+      },
+      {
+        "pmid": "36004636",
+        "title": "Comparison of Two Types of 1-L Polyethylene Glycol-ascorbic Acid as Colonoscopic Bowel Preparation: A Prospective Randomized Study.",
+        "pubdate": "2022 Aug 25",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36004636/"
+      },
+      {
+        "pmid": "34653425",
+        "title": "Efficacy and safety of split-dose bowel preparation with 1 L polyethylene glycol and ascorbate compared with 2 L polyethylene glycol and ascorbate in a Korean population: a phase IV, multicenter, randomized, endoscopist-blinded study.",
+        "pubdate": "2022 Mar",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34653425/"
+      },
+      {
+        "pmid": "32390705",
+        "title": "Effectiveness of very low-volume preparation for colonoscopy: A prospective, multicenter observational study.",
+        "pubdate": "2020 Apr 28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32390705/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

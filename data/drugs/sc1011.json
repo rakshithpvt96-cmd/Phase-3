@@ -1,0 +1,81 @@
+{
+  "drug_name": "SC1011",
+  "slug": "sc1011",
+  "enriched_at": "2026-12-18T14:20:32Z",
+  "source_trial_ids": [
+    "NCT06125327"
+  ],
+  "sponsors": [
+    {
+      "name": "Guangzhou JOYO Pharma Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Guangzhou%20JOYO%20Pharma%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 46839926,
+    "iupac_name": "4-O-benzyl 1-O-tert-butyl 6-(hydroxymethyl)-1,4-diazepane-1,4-dicarboxylate",
+    "molecular_formula": "C19H28N2O5",
+    "molecular_weight": "364.4",
+    "canonical_smiles": null,
+    "inchikey": "UINDULZNDFPHNC-UHFFFAOYSA-N",
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL6009793",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=SC1011+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=SC1011+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=SC1011+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Idiopathic Pulmonary Fibrosis",
+    "slug": "idiopathic-pulmonary-fibrosis"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06125327",
+      "title": "SC1011 Twice Daily vs Placebo in Patients Diagnosed With Idiopathic Pulmonary Fibrosis (IPF)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06125327",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "BMS-986278",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Bristol-Myers Squibb"
+      },
+      {
+        "name": "BMS-986278 Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Bristol-Myers Squibb"
+      }
+    ]
+  }
+}

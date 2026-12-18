@@ -1,0 +1,116 @@
+{
+  "drug_name": "Tideglusib",
+  "slug": "tideglusib",
+  "enriched_at": "2026-12-18T14:21:46Z",
+  "source_trial_ids": [
+    "NCT05004129"
+  ],
+  "sponsors": [
+    {
+      "name": "AMO Pharma Limited",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=AMO%20Pharma%20Limited&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 11313622,
+    "iupac_name": "4-benzyl-2-naphthalen-1-yl-1,2,4-thiadiazolidine-3,5-dione",
+    "molecular_formula": "C19H14N2O2S",
+    "molecular_weight": "334.4",
+    "canonical_smiles": null,
+    "inchikey": "PMJIHLSCWIDGMD-UHFFFAOYSA-N",
+    "rxnorm": {
+      "rxcui": "1526580",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3545157",
+    "target_chembl_id": "CHEMBL262",
+    "target_name": "Glycogen synthase kinase-3 beta",
+    "mechanism_of_action_chembl": "Glycogen synthase kinase-3 beta inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Tideglusib+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Tideglusib+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Tideglusib+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Congenital Myotonic Dystrophy",
+    "slug": "congenital-myotonic-dystrophy"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05004129",
+      "title": "Safety and Efficacy of Tideglusib in Congenital or Childhood Onset Myotonic Dystrophy",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05004129",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "40974618",
+        "title": "Advancing Alzheimer's therapeutics via in silico strategies: Tideglusib based multi-target analogues.",
+        "pubdate": "2026 Feb",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40974618/"
+      },
+      {
+        "pmid": "40550407",
+        "title": "Naringenin and SMER28 target lysosomal reformation and rescue SPG11 and SPG15 hereditary spastic paraplegia phenotypes.",
+        "pubdate": "2025 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40550407/"
+      },
+      {
+        "pmid": "39392548",
+        "title": "Targeting Canonical Wnt-signaling Through GSK-3β in Arrhythmogenic Cardiomyopathy: Conservative or Progressive?",
+        "pubdate": "2025 Feb",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39392548/"
+      },
+      {
+        "pmid": "36634841",
+        "title": "The myotonic dystrophy type 1 drug development pipeline: 2022 edition.",
+        "pubdate": "2023 Mar",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36634841/"
+      },
+      {
+        "pmid": "34445680",
+        "title": "Tideglusib, a Non-ATP Competitive Inhibitor of GSK-3β as a Drug Candidate for the Treatment of Amyotrophic Lateral Sclerosis.",
+        "pubdate": "2021 Aug 20",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34445680/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "LY-2090314",
+        "chembl_id": "CHEMBL362558",
+        "reason": "same target: Glycogen synthase kinase-3 beta"
+      },
+      {
+        "name": "ELRAGLUSIB",
+        "chembl_id": "CHEMBL483465",
+        "reason": "same target: Glycogen synthase kinase-3 beta"
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "drug_name": "Reformulated Levulan Kerastick containing aminolevulinic acid hydrochloride (ALA HCl), 20%",
+  "slug": "reformulated-levulan-kerastick-containing-aminolevulinic-acid-hydrochloride-ala-hcl-20",
+  "enriched_at": "2026-12-18T14:19:54Z",
+  "source_trial_ids": [
+    "NCT07144345",
+    "NCT07144852"
+  ],
+  "sponsors": [
+    {
+      "name": "Sun Pharmaceutical Industries, Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sun%20Pharmaceutical%20Industries%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "762674",
+      "generic_name": "aminolevulinate 200 MG/ML Topical Solution [Levulan]",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1200582",
+    "target_chembl_id": "CHEMBL2311221",
+    "target_name": "DNA",
+    "mechanism_of_action_chembl": "DNA inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Reformulated%20Levulan%20Kerastick%20containing%20aminolevulinic%20acid%20hydrochloride%20%28ALA%20HCl%29%2C%2020%25+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Reformulated%20Levulan%20Kerastick%20containing%20aminolevulinic%20acid%20hydrochloride%20%28ALA%20HCl%29%2C%2020%25+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Reformulated%20Levulan%20Kerastick%20containing%20aminolevulinic%20acid%20hydrochloride%20%28ALA%20HCl%29%2C%2020%25+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Actinic Keratosis",
+    "slug": "actinic-keratosis"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07144345",
+      "title": "Study of Reformulated Levulan Kerastick Plus PDT for Actinic Keratosis on Face and Scalp",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07144345",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT07144852",
+      "title": "Study of Reformulated Levulan Kerastick Plus PDT for Actinic Keratosis on Upper Extremities",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07144852",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "DORNASE ALFA",
+        "chembl_id": "CHEMBL1201431",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "DESOXYRIBONUCLEASE",
+        "chembl_id": "CHEMBL1201459",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "GEMTUZUMAB OZOGAMICIN",
+        "chembl_id": "CHEMBL1201506",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "BENDAMUSTINE HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1201734",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "DACTINOMYCIN",
+        "chembl_id": "CHEMBL1554",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "CYCLOPHOSPHAMIDE",
+        "chembl_id": "CHEMBL1200796",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "MECHLORETHAMINE HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1201001",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "STREPTOZOCIN",
+        "chembl_id": "CHEMBL1977579",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "NELARABINE",
+        "chembl_id": "CHEMBL1201112",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "EPIRUBICIN HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1200981",
+        "reason": "same target: DNA"
+      }
+    ]
+  }
+}

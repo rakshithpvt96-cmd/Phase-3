@@ -1,0 +1,116 @@
+{
+  "drug_name": "dimethyl fumarate",
+  "slug": "dimethyl-fumarate",
+  "enriched_at": "2026-12-18T14:12:55Z",
+  "source_trial_ids": [
+    "NCT02428218"
+  ],
+  "sponsors": [
+    {
+      "name": "Biogen",
+      "ticker": "BIIB",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875045&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 637568,
+    "iupac_name": "dimethyl (E)-but-2-enedioate",
+    "molecular_formula": "C6H8O4",
+    "molecular_weight": "144.12",
+    "canonical_smiles": null,
+    "inchikey": "LDCRTTXIJACKKU-ONEGZZNKSA-N",
+    "rxnorm": {
+      "rxcui": "1373478",
+      "generic_name": "dimethyl fumarate",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2107333",
+    "target_chembl_id": "CHEMBL2069156",
+    "target_name": "Kelch-like ECH-associated protein 1",
+    "mechanism_of_action_chembl": "Kelch-like ECH-associated protein 1 inhibitor"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action The mechanism by which dimethyl fumarate (DMF) exerts its therapeutic effect in multiple sclerosis is unknown. DMF and the metabolite, monomethyl fumarate (MMF), have been shown to activate the Nuclear factor (erythroid-derived 2)-like 2 (Nrf2) pathway in vitro and in vivo in animals and humans. The Nrf2 pathway is involved in the cellular response to oxidative stress. MMF has been identified as a nicotinic acid receptor agonist in vitro .",
+    "pharmacokinetics": "12.3 Pharmacokinetics After oral administration of dimethyl fumarate, dimethyl fumarate undergoes rapid presystemic hydrolysis by esterases and is converted to its active metabolite, monomethyl fumarate (MMF). Dimethyl fumarate is not quantifiable in plasma following oral administration of dimethyl fumarate. Therefore all pharmacokinetic analyses related to dimethyl fumarate were performed with plasma MMF concentrations. Pharmacokinetic data were obtained in subjects with multiple sclerosis and healthy volunteers. Absorption The median T max of MMF is 2-2.5 hours. The peak plasma concentration (C max ) and overall exposure (AUC) increased approximately dose proportionally in the dose range studied (120 mg to 360 mg). Following administration of dimethyl fumarate 240 mg twice a day with food, the mean C max of MMF was 1.87 mg/L and AUC was 8.21 mg.hr/L in MS patients. A high-fat, high-calorie meal did not affect the AUC of MMF but decreased its C max by 40%. The T max was delayed from 2.0 hours to 5.5 hours. In this study, the incidence of flushing was reduced by approximately 25% in the fed state. Distribution The apparent volume of distribution of MMF varies between 53 and 73 L in healthy subjects. Human plasma protein binding of MMF is 27 to 45% and independent of concentration. Metabolism In humans, dimethyl fumarate is extensively metabolized by esterases, which are ubiquitous in the gastrointestinal tract, blood, and tissues, before it reaches the systemic circulation. Further metabolism of MMF occurs through the tricarboxylic acid (TCA) cycle, with no involvement of the cytochrome P450 (CYP) system. MMF, fumaric and citric acid, and glucose are the major metabolites in plasma. Elimination Exhalation of CO 2 is the primary route of elimination, accounting for approximately 60% of the dimethyl fumarate dose. Renal and fecal elimination are minor routes of elimination, accounting for 16% and 1% of the dose respectively.Trace amounts of unchanged MMF were present in urine. The terminal half-life of MMF is approximately 1 hour and no circulating MMF is present at 24 hours in the majority of individuals. Accumulation of MMF does not occur with multiple doses of dimethyl fumarate. Specific Populations Body weight, gender, and age do not require dosage adjustment. No studies have been conducted in subjects with hepatic or renal impairment. However, neither condition would be expected to affect exposure to MMF and therefore no dosage adjustment is necessary. Drug Interaction Studies No potential drug interactions with dimethyl fumarate or MMF were identified in in vitro CYP inhibition and induction studies, or in P-glycoprotein studies. Single doses of interferon beta-1a or glatiramer acetate did not alter the pharmacokinetics of MMF. Aspirin, when administered approximately 30 minutes before dimethyl fumarate, did not alter the pharmacokinetics of MMF. Oral Contraceptives The coadministration of dimethyl fumarate with a combined oral contraceptive (norelgestromin and ethinyl estradiol) did not elicit any relevant effects in oral contraceptives exposure. No interaction studies have been performed with oral contraceptives containing other progestogens.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE Dimethyl fumarate delayed-release capsules are indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults. Dimethyl fumarate is indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults ( 1 )",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "Dimethyl Fumarate"
+    ],
+    "openfda_generic_names": [
+      "DIMETHYL FUMARATE"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b856ac70-71cd-477b-95b1-0a6132c260e8",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Relapsing-Remitting Multiple Sclerosis",
+    "slug": "relapsing-remitting-multiple-sclerosis"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT02428218",
+      "title": "Placebo-Controlled Study of the Efficacy and Safety of BG00012 in Pediatric Subjects With Relapsing-Remitting Multiple Sclerosis (RRMS)",
+      "status": "WITHDRAWN",
+      "url": "https://clinicaltrials.gov/study/NCT02428218",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42870998",
+        "title": "Bioequivalence of tegomil fumarate gastro-resistant capsules versus dimethyl fumarate gastro-resistant capsules under different fed conditions: two randomized, crossover, phase I studies.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42870998/"
+      },
+      {
+        "pmid": "42751190",
+        "title": "A novel therapeutic regimen based on the constrained-disorder principles may improve the response to dimethyl fumarate in multiple sclerosis: Findings from an exploratory feasibility open-label clinical trial.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42751190/"
+      },
+      {
+        "pmid": "41607070",
+        "title": "Carboxylic Acids as Activators of NRF2: Antioxidant and Anti-inflammatory Effects.",
+        "pubdate": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41607070/"
+      },
+      {
+        "pmid": "40806624",
+        "title": "The Redox Revolution in Brain Medicine: Targeting Oxidative Stress with AI, Multi-Omics and Mitochondrial Therapies for the Precision Eradication of Neurodegeneration.",
+        "pubdate": "2025 Aug 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40806624/"
+      },
+      {
+        "pmid": "40783682",
+        "title": "Comparative effectiveness of disease-modifying therapies for highly active relapsing-remitting multiple sclerosis despite previous treatment - a systematic review and network meta-analysis.",
+        "pubdate": "2025 Aug 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40783682/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "DIROXIMEL FUMARATE",
+        "chembl_id": "CHEMBL3989944",
+        "reason": "same target: Kelch-like ECH-associated protein 1"
+      },
+      {
+        "name": "MONOMETHYL FUMARATE",
+        "chembl_id": "CHEMBL589586",
+        "reason": "same target: Kelch-like ECH-associated protein 1"
+      }
+    ]
+  }
+}

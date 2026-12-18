@@ -1,0 +1,99 @@
+{
+  "drug_name": "RSS0393 ointment placebo",
+  "slug": "rss0393-ointment-placebo",
+  "enriched_at": "2026-12-18T14:20:16Z",
+  "source_trial_ids": [
+    "NCT07543224"
+  ],
+  "sponsors": [
+    {
+      "name": "Reistone Biopharma Company Limited",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Reistone%20Biopharma%20Company%20Limited&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "8375",
+      "generic_name": "placebo",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2108523",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=RSS0393%20ointment%20placebo+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=RSS0393%20ointment%20placebo+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=RSS0393%20ointment%20placebo+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Plaque Psoriasis Subjects",
+    "slug": "plaque-psoriasis-subjects"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07543224",
+      "title": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Phase III Clinical Study to Evaluate the Efficacy and Safety of RSS0393 Ointment in Adult Patients With Plaque Psoriasis.",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07543224",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43044089",
+        "title": "A Randomized Trial of Fractionated CO 2 Laser With Topical Clobetasol Compared With Fractionated CO 2 Laser With Placebo for Treatment of Vulvar Lichen Sclerosus.",
+        "pubdate": "2027 Jan 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43044089/"
+      },
+      {
+        "pmid": "43017937",
+        "title": "Safety and Efficacy of Topical Nitroglycerin for Radial Artery Dilation (The RADial Trial): A Randomized, Placebo-Controlled, Double-Blind Clinical Trial.",
+        "pubdate": "2026 Nov 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43017937/"
+      },
+      {
+        "pmid": "42995031",
+        "title": "Efficacy and safety of herbal bath for mild-to-moderate atopic dermatitis: A randomized, double-blind, placebo-controlled trial.",
+        "pubdate": "2026 Oct 20",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42995031/"
+      },
+      {
+        "pmid": "42790417",
+        "title": "A randomized phase 2 placebo-controlled trial of clobetasol solution for oral chronic graft-versus-host disease therapy.",
+        "pubdate": "2026 Dec 22",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42790417/"
+      },
+      {
+        "pmid": "42706058",
+        "title": "[Efficacy and safety of hexaminolevulinate photodynamic therapy for CIN2].",
+        "pubdate": "2026 Aug 25",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42706058/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

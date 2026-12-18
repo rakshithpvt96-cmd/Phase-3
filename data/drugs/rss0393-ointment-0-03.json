@@ -1,0 +1,95 @@
+{
+  "drug_name": "RSS0393 ointment 0.03%",
+  "slug": "rss0393-ointment-0-03",
+  "enriched_at": "2026-12-18T14:20:09Z",
+  "source_trial_ids": [
+    "NCT07543224"
+  ],
+  "sponsors": [
+    {
+      "name": "Reistone Biopharma Company Limited",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Reistone%20Biopharma%20Company%20Limited&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2108523",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=RSS0393%20ointment%200.03%25+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=RSS0393%20ointment%200.03%25+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=RSS0393%20ointment%200.03%25+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Plaque Psoriasis Subjects",
+    "slug": "plaque-psoriasis-subjects"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07543224",
+      "title": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Phase III Clinical Study to Evaluate the Efficacy and Safety of RSS0393 Ointment in Adult Patients With Plaque Psoriasis.",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07543224",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43047289",
+        "title": "Calcium-Based Antimicrobial Peptide Compounds as a Novel Treatment for Chronic Cheilitis: A Controlled Clinical Trial.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43047289/"
+      },
+      {
+        "pmid": "43017937",
+        "title": "Safety and Efficacy of Topical Nitroglycerin for Radial Artery Dilation (The RADial Trial): A Randomized, Placebo-Controlled, Double-Blind Clinical Trial.",
+        "pubdate": "2026 Nov 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43017937/"
+      },
+      {
+        "pmid": "40185951",
+        "title": "Efficacy of topical tacrolimus 0.03% ointment in combination with microneedling versus topical phenytoin 2% cream in combination with microneedling for the treatment of non-segmental facial vitiligo.",
+        "pubdate": "2025 Apr 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40185951/"
+      },
+      {
+        "pmid": "38357487",
+        "title": "Short-term effect of dressing with Dermaheal ointment in the treatment of diabetic foot ulcer: A double-blinded randomized controlled clinical trial.",
+        "pubdate": "2024 Feb",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38357487/"
+      },
+      {
+        "pmid": "37799965",
+        "title": "A comparative randomized clinical trial evaluating the efficacy and safety of tacrolimus versus hydrocortisone as a topical treatment of atopic dermatitis in children.",
+        "pubdate": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37799965/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

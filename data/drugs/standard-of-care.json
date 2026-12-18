@@ -1,11 +1,18 @@
 {
   "drug_name": "Standard of Care",
   "slug": "standard-of-care",
-  "enriched_at": "2026-12-13T22:44:30Z",
+  "enriched_at": "2026-12-18T14:20:56Z",
   "source_trial_ids": [
+    "NCT04649411",
     "NCT06641466"
   ],
   "sponsors": [
+    {
+      "name": "Keryx Biopharmaceuticals",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Keryx%20Biopharmaceuticals&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Pfizer",
       "ticker": "PFE",
@@ -49,6 +56,13 @@
   },
   "source_trials": [
     {
+      "nct_id": "NCT04649411",
+      "title": "Study to Evaluate the Safety and Tolerability of KRX-0502 (Ferric Citrate) in Children With Iron Deficiency Anemia Associated With Non-Dialysis Dependent Chronic Kidney Disease",
+      "status": "WITHDRAWN",
+      "url": "https://clinicaltrials.gov/study/NCT04649411",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06641466",
       "title": "A Study to Learn About the Study Medicine Called Rimegepant in Women When Used for Intermittent Prevention of Menstrual Migraine",
       "status": "RECRUITING",
@@ -60,34 +74,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43179928",
-        "title": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
-        "pubdate": "2026 Dec 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43179928/"
-      },
-      {
-        "pmid": "43178732",
-        "title": "Synbiotic Prophylaxis to Prevent Ventilator-Associated Pneumonia in Mechanically Ventilated Children: A Quasi-Randomized Controlled Clinical Trial.",
+        "pmid": "43208089",
+        "title": "Trastuzumab Deruxtecan in Early-Stage HER2-Positive Breast Cancer: A New Era, Unresolved Questions.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43178732/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208089/"
       },
       {
-        "pmid": "43178597",
-        "title": "Prioritizing Impact: Cancers for Nanomedicine.",
-        "pubdate": "2026 Dec 9",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43178597/"
+        "pmid": "43206937",
+        "title": "Effect of a nurse-led hospital to home digital health transition program on health outcomes and caregiver burden after CABG: a parallel randomized controlled trial.",
+        "pubdate": "2026 Sep 29",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206937/"
       },
       {
-        "pmid": "43172678",
-        "title": "Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial.",
-        "pubdate": "2026 Dec 11",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43172678/"
+        "pmid": "43206702",
+        "title": "Cluster headache care gaps among primary healthcare physicians in the Middle East, North Africa, and Türkiye: a multinational study.",
+        "pubdate": "2026 Sep 26",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206702/"
       },
       {
-        "pmid": "43172660",
-        "title": "ROXI-APEX Protocol: A Phase 3, Randomized, Open-Label Study to Evaluate the Efficacy and Safety of REGN7508, a Monoclonal Antibody Targeting Factor XI, Compared With Apixaban and Enoxaparin in Patients After Total Knee Arthroplasty.",
-        "pubdate": "2026 Dec 1",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43172660/"
+        "pmid": "43204865",
+        "title": "A Large Language Model-Powered Exposure Therapy Homework Assistant for Youth With Anxiety: Formative Evaluation Based on Clinician Feedback.",
+        "pubdate": "2026 Dec 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43204865/"
+      },
+      {
+        "pmid": "43204602",
+        "title": "Identifying efficient person-centered care strategies for men after HIV treatment disengagement in Malawi: The IDEaL randomized clinical trial.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43204602/"
       }
     ]
   },

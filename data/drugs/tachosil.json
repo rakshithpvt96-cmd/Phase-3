@@ -1,0 +1,99 @@
+{
+  "drug_name": "TachoSil",
+  "slug": "tachosil",
+  "enriched_at": "2026-12-18T14:21:17Z",
+  "source_trial_ids": [
+    "NCT06664775"
+  ],
+  "sponsors": [
+    {
+      "name": "Corza Medical GmbH",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Corza%20Medical%20GmbH&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "1001585",
+      "generic_name": "TachoSil",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": null,
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action The mechanism of action of TachoSil is based on the interaction between the active biological substances (human fibrinogen and human thrombin) and the physiology of the fibrin clot formation (Fig. 3A) . Upon contact with a bleeding wound surface, the active substances coated onto the equine collagen patch become dissolved and partly diffuse into the wound surface. The subsequent fibrinogen-thrombin reaction initiates the last step in the cascade of biochemical reactions-conversion of fibrinogen into fibrin monomers that further polymerize to form the fibrin clot. Hemostasis is achieved when the formed fibrin clot adheres the collagen patch to the wound surface, thus providing a physical barrier to bleeding (Fig 3B) . TachoSil exhibits flexibility to accommodate for the physiological movements of tissues and organs and can withstand pressures up to 61.4 hPa (46.1 mmHg). Figure 3: Scanning Electron Microscopy Photos of TachoSil A . The side view of the TachoSil patch shows the coating of the human plasma components anchored to the indentations of the collagen carrier. B . The deposition of a fibrin clot formed from fibrinogen and thrombin of the coating results in hemostasis and conglutination of the TachoSil patch to the wound surface. 12a 12b",
+    "pharmacokinetics": null,
+    "indications_and_usage": "1 INDICATIONS AND USAGE TachoSil is a fibrin sealant patch indicated for use with manual compression in adult and pediatric patients as an adjunct to hemostasis in cardiovascular and hepatic surgery when control of bleeding by standard surgical techniques (such as suture, ligature or cautery) is ineffective or impractical. Limitations for Use TachoSil cannot safely or effectively be used in place of sutures or other form of mechanical ligation for the treatment of major arterial or venous bleeding. Not for use in children under one month of age. TachoSil is a fibrin sealant patch indicated for use with manual compression in adult and pediatric patients as an adjunct to hemostasis in cardiovascular and hepatic surgery, when control of bleeding by standard surgical techniques (such as suture, ligature or cautery) is ineffective or impractical. ( 1 ) Limitations for Use Not for use in place of sutures or other forms of mechanical ligation in treatment of major arterial or venous bleeding. ( 1 ) Not for use in children under one month of age. ( 8.4 )",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "TachoSil"
+    ],
+    "openfda_generic_names": [
+      "THROMBIN HUMAN AND FIBRINOGEN"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c324332-290f-413f-820c-8c9a971a2766",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Hemorrhage",
+    "slug": "hemorrhage"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06664775",
+      "title": "A Study to Compare the Efficacy and Safety of TachoSil and Surgicel Original as an Adjunct to Control Mild to Moderate Soft Tissue Bleeding During Surgery",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06664775",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43159156",
+        "title": "A pharmacological profile of marstacimab-hncq for the treatment of hemophilia A or B in pediatric patients.",
+        "pubdate": "2026 Dec 10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159156/"
+      },
+      {
+        "pmid": "43146952",
+        "title": "Combined Therapy With Atazanavir + Ritonavir + Doxycycline Versus Atazanavir + Ritonavir for the Treatment of COVID-19: A Pilot Randomized Clinical Trial.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43146952/"
+      },
+      {
+        "pmid": "43140158",
+        "title": "Study on the synergistic monitoring of thromboelastography and conventional coagulation tests during the perioperative period in fracture patients and optimization of VTE prediction.",
+        "pubdate": "2026 Sep 15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140158/"
+      },
+      {
+        "pmid": "43133484",
+        "title": "Argatroban plus dual antiplatelet therapy reduces early neurological deterioration and improves functional outcomes in ischemic stroke: evidence from a meta-analysis.",
+        "pubdate": "2026 Dec 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133484/"
+      },
+      {
+        "pmid": "43117467",
+        "title": "Factor XI/XIa as a therapeutic target in ischemic stroke: a stage-resolved framework for thrombus evolution and microvascular no-reflow.",
+        "pubdate": "2026 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43117467/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

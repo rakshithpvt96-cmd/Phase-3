@@ -1,0 +1,95 @@
+{
+  "drug_name": "H077 sustained-release tablet",
+  "slug": "h077-sustained-release-tablet",
+  "enriched_at": "2026-12-18T14:14:43Z",
+  "source_trial_ids": [
+    "NCT07146386"
+  ],
+  "sponsors": [
+    {
+      "name": "Shanghai Huilun Pharmaceutical Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Huilun%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL894",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=H077%20sustained-release%20tablet+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=H077%20sustained-release%20tablet+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=H077%20sustained-release%20tablet+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Benign Prostatic Hyperplasia",
+    "slug": "benign-prostatic-hyperplasia"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07146386",
+      "title": "A Phase III Clinical Study of H077 Sustained-Release Tablets Compared With Silodosin Capsules in the Treatment of Benign Prostatic Hyperplasia",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07146386",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42634513",
+        "title": "Comprehensive Review on the Development and Challenges of Osmotically Activated Drug Delivery Systems.",
+        "pubdate": "2026 Aug 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42634513/"
+      },
+      {
+        "pmid": "42473903",
+        "title": "Clinical outcomes with a fixed-dose combination of oral montelukast and acebrophylline in bronchial asthma: a prospective, single-arm clinical study.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42473903/"
+      },
+      {
+        "pmid": "42184094",
+        "title": "From prototype to veterinary patient: a pharmacokinetic clinical trial of 3D-printed pimobendan tablets in beagle dogs.",
+        "pubdate": "2027 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42184094/"
+      },
+      {
+        "pmid": "41944062",
+        "title": "Low-dose theophylline in mild to moderate Chronic Obstructive Pulmonary Disease: A randomized clinical trial in China.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41944062/"
+      },
+      {
+        "pmid": "41322333",
+        "title": "Comparative evaluation of the effect of various transdermal patches and oral nonsteroidal anti-inflammatory drugs on postoperative endodontic pain and quality of life - A placebo-controlled randomized clinical trial.",
+        "pubdate": "2025 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41322333/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

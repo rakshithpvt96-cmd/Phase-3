@@ -1,0 +1,101 @@
+{
+  "drug_name": "LYN-005 (risperidone)",
+  "slug": "lyn-005-risperidone",
+  "enriched_at": "2026-12-18T14:16:29Z",
+  "source_trial_ids": [
+    "NCT06878833"
+  ],
+  "sponsors": [
+    {
+      "name": "Lyndra Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Lyndra%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "35636",
+      "generic_name": "risperidone",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL6035019",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=LYN-005%20%28risperidone%29+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=LYN-005%20%28risperidone%29+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=LYN-005%20%28risperidone%29+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Schizophrenia",
+    "slug": "schizophrenia"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06878833",
+      "title": "A Study to Evaluate the Safety and Tolerability of Long-Acting Oral Risperidone (LYN-005) in Participants With Schizophrenia or Schizoaffective Disorder",
+      "status": "WITHDRAWN",
+      "url": "https://clinicaltrials.gov/study/NCT06878833",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "40506209",
+        "title": "Long-acting oral weekly risperidone (LYN-005) for schizophrenia in the USA (STARLYNG-1): a multicentre, open-label, non-randomised phase 3 trial.",
+        "pubdate": "2025 Jul",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40506209/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Ulotaront",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Otsuka Pharmaceutical Development & Commercialization, Inc."
+      },
+      {
+        "name": "3-6mg QLM1016",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Qilu Pharmaceutical Co., Ltd."
+      },
+      {
+        "name": "10-20 mg Aripiprazole oral solution film",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Qilu Pharmaceutical Co., Ltd."
+      },
+      {
+        "name": "Cariprazine",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gedeon Richter Plc."
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gedeon Richter Plc."
+      }
+    ]
+  }
+}

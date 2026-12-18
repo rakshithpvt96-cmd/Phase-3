@@ -1,0 +1,75 @@
+{
+  "drug_name": "CP-COV03",
+  "slug": "cp-cov03",
+  "enriched_at": "2026-12-18T14:12:23Z",
+  "source_trial_ids": [
+    "NCT07576868"
+  ],
+  "sponsors": [
+    {
+      "name": "Hyundai Bioscience Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Hyundai%20Bioscience%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "1998",
+      "generic_name": "captopril",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4303229",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=CP-COV03+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=CP-COV03+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=CP-COV03+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Dengue",
+    "slug": "dengue"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07576868",
+      "title": "A Study of CP-COV03 Compared With Placebo in Participants With Dengue (Part 1) and Dengue-like Illness (Part 2)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07576868",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "40750596",
+        "title": "A randomized, double-blind, placebo-controlled trial of niclosamide nanohybrid for the treatment of patients with mild to moderate COVID-19.",
+        "pubdate": "2025 Aug 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40750596/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

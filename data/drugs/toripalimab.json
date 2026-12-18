@@ -1,0 +1,150 @@
+{
+  "drug_name": "Toripalimab",
+  "slug": "toripalimab",
+  "enriched_at": "2026-12-18T14:21:54Z",
+  "source_trial_ids": [
+    "NCT05302284"
+  ],
+  "sponsors": [
+    {
+      "name": "RemeGen Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=RemeGen%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2669406",
+      "generic_name": "toripalimab",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4297843",
+    "target_chembl_id": "CHEMBL3307223",
+    "target_name": "Programmed cell death protein 1",
+    "mechanism_of_action_chembl": "Programmed cell death protein 1 antagonist"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Binding of the PD-1 ligands, PD-L1 and PD-L2, to the PD-1 receptor found on T cells, inhibits T cell proliferation and cytokine production. Upregulation of PD-1 ligands occurs in some tumors and signaling through this pathway can contribute to inhibition of active T-cell immune surveillance of tumors. Toripalimab-tpzi is a humanized IgG4 monoclonal antibody that binds to the PD-1 receptor and blocks its interaction with PD-L1 and PD-L2, releasing PD-1 pathway-mediated inhibition of the immune response, including the anti-tumor immune response. In syngeneic mouse tumor models, blocking PD-1 activity resulted in decreased tumor growth.",
+    "pharmacokinetics": "12.3 Pharmacokinetics Toripalimab-tpzi pharmacokinetic parameters are presented as geometric mean (coefficient of variation [CV]%) unless otherwise noted. Toripalimab-tpzi concentrations increased in non-linearly over the dose range of 0.3 to 10 mg/kg every two weeks (0.1 to 3.3 times the approved recommended 3 mg/kg dosage in a 64 kg patient). Steady state was reached by Week 7. The mean accumulation ratio was approximately 1.4 for maximum concentration (C max ) and 1.9 for area under the serum concentration curve (AUC) following multiple doses at the approved recommended dosages of 240 mg Q3W in combination with cisplatin and gemcitabine and 3 mg/kg Q2W as monotherapy. Distribution The mean volume of distribution at steady state (V ss ) of toripalimab-tpzi was 3.7 L (27%). Elimination The mean clearance (CL) was 14.9 mL/h (31%) after the first dose and 9.5 mL/h (36%) at steady state. The mean terminal half-life (t 1/2 ) (± standard deviation) was 10 ± 1.5 days after the first dose and 18 ± 9.4 days at steady state. Metabolism Toripalimab-tpzi is expected to be metabolized into small peptides by catabolic pathways. Specific Populations No clinically significant differences in the pharmacokinetics were observed based on age (21 to 85 years), body weight (32 to 164 kg), sex, race (White and Asian), concomitant chemotherapy, mild renal impairment (creatinine clearance [CLcr] 60 to 89 mL/min), mild hepatic impairment (total bilirubin > 1 to 1.5 times ULN with any AST or total bilirubin ≤ ULN with AST > ULN), tumor burden and primary cancer. The effect of moderate (total bilirubin >1.5 to 3 times ULN and any AST) or severe (total bilirubin > 3 times ULN and any AST) hepatic impairment or of moderate (CLcr 30 to 59 mL/min) or severe (CLcr 15 to 29 mL/min ) renal impairment on the pharmacokinetics of toripalimab-tpzi has not been studied.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE LOQTORZI is a programmed death receptor-1 (PD-1)- blocking antibody indicated: in combination with cisplatin and gemcitabine, for first-line treatment of adults with metastatic or with recurrent locally advanced nasopharyngeal carcinoma (NPC) ( 1.1 ) as a single agent for the treatment of adults with recurrent unresectable or metastatic NPC with disease progression on or after a platinum-containing chemotherapy ( 1.2 ) 1.1 First-line Treatment of Metastatic or Recurrent, Locally Advanced NPC with Cisplatin and Gemcitabine LOQTORZI is indicated, in combination with cisplatin and gemcitabine, for the first-line treatment of adults with metastatic or with recurrent, locally advanced nasopharyngeal carcinoma (NPC). 1.2 Previously Treated Unresectable or Metastatic NPC LOQTORZI is indicated, as a single agent, for the treatment of adults with recurrent unresectable or metastatic NPC with disease progression on or after a platinum-containing chemotherapy.",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "LOQTORZI"
+    ],
+    "openfda_generic_names": [
+      "TORIPALIMAB-TPZI"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82e7921a-1e84-4988-9799-0ad7d19b2a75",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Urothelial Carcinoma",
+    "slug": "urothelial-carcinoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05302284",
+      "title": "A Study of RC48-ADC Combined With Toripalimab For First-line Treatment of Urothelial Carcinoma",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05302284",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43053943",
+        "title": "Cost-effectiveness of disitamab vedotin plus toripalimab versus chemotherapy alone as first-line treatment for HER2-overexpressing advanced urothelial carcinoma: a cost-effectiveness analysis from the Chinese healthcare system perspective.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43053943/"
+      },
+      {
+        "pmid": "43032392",
+        "title": "Optimising cost and treatment simplicity of PD-1 blockade in nasopharyngeal carcinoma: an economic analysis of three clinical trials in China.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43032392/"
+      },
+      {
+        "pmid": "43001677",
+        "title": "Efficacy, Safety, and Biomarker Analysis of Toripalimab Monoclonal Antibody Combined With Gemcitabine and Cisplatin Chemotherapy as Neoadjuvant Treatment in Muscle-Invasive Bladder Cancer: A Phase II Clinical Trial: Erratum.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43001677/"
+      },
+      {
+        "pmid": "42982408",
+        "title": "Event-free survival in patients with early triple-negative breast cancer receiving platinum-free, de-escalated anti-PD-1 neoadjuvant therapy: an updated analysis of the NeoTENNIS trial.",
+        "pubdate": "2027 Jan 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42982408/"
+      },
+      {
+        "pmid": "42946880",
+        "title": "Author Correction: Toripalimab or placebo plus chemotherapy as first-line treatment in advanced nasopharyngeal carcinoma: a multicenter randomized phase 3 trial.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42946880/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "PEMBROLIZUMAB",
+        "chembl_id": "CHEMBL3137343",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "NIVOLUMAB",
+        "chembl_id": "CHEMBL2108738",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "PIDILIZUMAB",
+        "chembl_id": "CHEMBL2108680",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "CEMIPLIMAB",
+        "chembl_id": "CHEMBL4297723",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "DOSTARLIMAB",
+        "chembl_id": "CHEMBL4298124",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "CAMRELIZUMAB",
+        "chembl_id": "CHEMBL4297715",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "SERPLULIMAB",
+        "chembl_id": "CHEMBL4594550",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "RETIFANLIMAB",
+        "chembl_id": "CHEMBL4298037",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "SPARTALIZUMAB",
+        "chembl_id": "CHEMBL4297831",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "SASANLIMAB",
+        "chembl_id": "CHEMBL4298191",
+        "reason": "same target: Programmed cell death protein 1"
+      }
+    ]
+  }
+}

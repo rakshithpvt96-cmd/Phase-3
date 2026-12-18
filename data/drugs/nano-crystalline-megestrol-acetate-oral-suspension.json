@@ -1,0 +1,119 @@
+{
+  "drug_name": "Nano-crystalline Megestrol Acetate Oral Suspension",
+  "slug": "nano-crystalline-megestrol-acetate-oral-suspension",
+  "enriched_at": "2026-12-18T14:17:09Z",
+  "source_trial_ids": [
+    "NCT06961201"
+  ],
+  "sponsors": [
+    {
+      "name": "Changchun GeneScience Pharmaceutical Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Changchun%20GeneScience%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2645795",
+      "generic_name": "megestrol acetate Oral Suspension",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1201139",
+    "target_chembl_id": "CHEMBL208",
+    "target_name": "Progesterone receptor",
+    "mechanism_of_action_chembl": "Progesterone receptor agonist"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Nano-crystalline%20Megestrol%20Acetate%20Oral%20Suspension+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Nano-crystalline%20Megestrol%20Acetate%20Oral%20Suspension+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Nano-crystalline%20Megestrol%20Acetate%20Oral%20Suspension+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Extensive-stage Small Cell Lung Cancer (ES-SCLC)",
+    "slug": "extensive-stage-small-cell-lung-cancer-es-sclc"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06961201",
+      "title": "Nano-crystalline Megestrol Acetate Combined With Standard Treatment Versus Standard Treatment for First-line Extensive-stage Small Cell Lung Cancer in the Cachexia Phase",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06961201",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "NORETHYNODREL",
+        "chembl_id": "CHEMBL1387",
+        "reason": "same target: Progesterone receptor"
+      },
+      {
+        "name": "ETONOGESTREL",
+        "chembl_id": "CHEMBL1531",
+        "reason": "same target: Progesterone receptor"
+      },
+      {
+        "name": "NORETHINDRONE ACETATE",
+        "chembl_id": "CHEMBL1201146",
+        "reason": "same target: Progesterone receptor"
+      },
+      {
+        "name": "MEDROXYPROGESTERONE ACETATE",
+        "chembl_id": "CHEMBL717",
+        "reason": "same target: Progesterone receptor"
+      },
+      {
+        "name": "NORETHINDRONE",
+        "chembl_id": "CHEMBL1162",
+        "reason": "same target: Progesterone receptor"
+      },
+      {
+        "name": "HYDROXYPROGESTERONE CAPROATE",
+        "chembl_id": "CHEMBL1200848",
+        "reason": "same target: Progesterone receptor"
+      },
+      {
+        "name": "DYDROGESTERONE",
+        "chembl_id": "CHEMBL1200853",
+        "reason": "same target: Progesterone receptor"
+      },
+      {
+        "name": "PROGESTERONE",
+        "chembl_id": "CHEMBL103",
+        "reason": "same target: Progesterone receptor"
+      },
+      {
+        "name": "NORGESTREL",
+        "chembl_id": "CHEMBL2107797",
+        "reason": "same target: Progesterone receptor"
+      },
+      {
+        "name": "NORGESTIMATE",
+        "chembl_id": "CHEMBL1200934",
+        "reason": "same target: Progesterone receptor"
+      }
+    ]
+  }
+}

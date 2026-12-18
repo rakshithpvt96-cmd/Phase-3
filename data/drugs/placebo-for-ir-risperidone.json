@@ -1,0 +1,125 @@
+{
+  "drug_name": "Placebo for IR Risperidone",
+  "slug": "placebo-for-ir-risperidone",
+  "enriched_at": "2026-12-18T14:18:00Z",
+  "source_trial_ids": [
+    "NCT06878833"
+  ],
+  "sponsors": [
+    {
+      "name": "Lyndra Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Lyndra%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "8375",
+      "generic_name": "placebo",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL5836125",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Placebo%20for%20IR%20Risperidone+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Placebo%20for%20IR%20Risperidone+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Placebo%20for%20IR%20Risperidone+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Schizophrenia",
+    "slug": "schizophrenia"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06878833",
+      "title": "A Study to Evaluate the Safety and Tolerability of Long-Acting Oral Risperidone (LYN-005) in Participants With Schizophrenia or Schizoaffective Disorder",
+      "status": "WITHDRAWN",
+      "url": "https://clinicaltrials.gov/study/NCT06878833",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "41452405",
+        "title": "Rosiglitazone Adjunct to Risperidone for Irritability in Autistic Children: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+        "pubdate": "2025 Dec 26",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41452405/"
+      },
+      {
+        "pmid": "37697164",
+        "title": "L-Theanine adjunct to risperidone in the treatment of chronic schizophrenia inpatients: a randomized, double-blind, placebo-controlled clinical trial.",
+        "pubdate": "2023 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37697164/"
+      },
+      {
+        "pmid": "33029705",
+        "title": "Folinic Acid as Adjunctive Therapy in Treatment of Inappropriate Speech in Children with Autism: A Double-Blind and Placebo-Controlled Randomized Trial.",
+        "pubdate": "2021 Oct",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33029705/"
+      },
+      {
+        "pmid": "28719227",
+        "title": "Simvastatin as an Adjunctive Therapy to Risperidone in Treatment of Autism: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial.",
+        "pubdate": "2018 Feb",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28719227/"
+      },
+      {
+        "pmid": "27940324",
+        "title": "Effects of memantine added to risperidone on the symptoms of schizophrenia: A randomized double-blind, placebo-controlled clinical trial.",
+        "pubdate": "2017 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27940324/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Ulotaront",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Otsuka Pharmaceutical Development & Commercialization, Inc."
+      },
+      {
+        "name": "3-6mg QLM1016",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Qilu Pharmaceutical Co., Ltd."
+      },
+      {
+        "name": "10-20 mg Aripiprazole oral solution film",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Qilu Pharmaceutical Co., Ltd."
+      },
+      {
+        "name": "Cariprazine",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gedeon Richter Plc."
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gedeon Richter Plc."
+      }
+    ]
+  }
+}

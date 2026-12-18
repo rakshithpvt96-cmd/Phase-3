@@ -1,0 +1,99 @@
+{
+  "drug_name": "Tetanus-Diphtheria booster",
+  "slug": "tetanus-diphtheria-booster",
+  "enriched_at": "2026-12-18T14:21:33Z",
+  "source_trial_ids": [
+    "NCT07824310"
+  ],
+  "sponsors": [
+    {
+      "name": "PT Bio Farma",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=PT%20Bio%20Farma&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "1149996",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2109121",
+    "target_chembl_id": "CHEMBL5500294",
+    "target_name": "Diphtheria toxoid",
+    "mechanism_of_action_chembl": "Diphtheria toxoid vaccine antigen"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Tetanus-Diphtheria%20booster+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Tetanus-Diphtheria%20booster+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Tetanus-Diphtheria%20booster+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Human Papillomavirus (HPV) Infection",
+    "slug": "human-papillomavirus-hpv-infection"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07824310",
+      "title": "Immunogenicity and Safety of HPV-4 Vaccine With or Without Td Vaccine in Children",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07824310",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43205792",
+        "title": "Serologic Responses to Pneumococcal, Diphtheria-Tetanus, and Hepatitis B Vaccination After Allogeneic HCT: A Secondary Analysis of BMT CTN 0201.",
+        "pubdate": "2026 Dec 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43205792/"
+      },
+      {
+        "pmid": "42802877",
+        "title": "Safety, tolerability, and immunogenicity of SPVX02, a room temperature-stabilised tetanus-diphtheria vaccine, compared to two established tetanus-diphtheria booster vaccines: a multicentre, single-blind, randomised, first-in-human phase 1 trial in the UK.",
+        "pubdate": "2026 Sep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42802877/"
+      },
+      {
+        "pmid": "42775397",
+        "title": "The Effect of Pertussis Vaccination During Pregnancy on Pertussis and Diphtheria Immunity in Children at 3 and 4 Years of Age.",
+        "pubdate": "2026 Sep 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42775397/"
+      },
+      {
+        "pmid": "41444942",
+        "title": "The use of recommended vaccinations among patients with chronic diseases in relation to attitudes toward vaccination and anxiety levels.",
+        "pubdate": "2025 Dec 24",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41444942/"
+      },
+      {
+        "pmid": "37773052",
+        "title": "Immunogenicity of tetanus, diphtheria and acellular pertussis vaccination among pregnant women living with and without HIV.",
+        "pubdate": "2023 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37773052/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

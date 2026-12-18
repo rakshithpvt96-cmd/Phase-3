@@ -1,0 +1,99 @@
+{
+  "drug_name": "Prolia®",
+  "slug": "prolia",
+  "enriched_at": "2026-12-18T14:19:11Z",
+  "source_trial_ids": [
+    "NCT07062978"
+  ],
+  "sponsors": [
+    {
+      "name": "Qilu Pharmaceutical Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Qilu%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "993453",
+      "generic_name": "Prolia",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1237023",
+    "target_chembl_id": "CHEMBL2364162",
+    "target_name": "Tumor necrosis factor ligand superfamily member 11",
+    "mechanism_of_action_chembl": "Tumor necrosis factor ligand superfamily member 11 inhibitor"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "DailyMed",
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49e5afe9-a0c7-40c4-af9f-f287a80c5c88",
+    "note": "A label exists in DailyMed but structured sections could not be parsed automatically -- see dailymed_url for the full label.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Prolia%C2%AE+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Prolia%C2%AE+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Prolia%C2%AE+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Postmenopausal Women With Osteoporosis at High Risk of Fracture",
+    "slug": "postmenopausal-women-with-osteoporosis-at-high-risk-of-fracture"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07062978",
+      "title": "A Comparative Study to Valuating the Efficacy and Safety of QL1206 and Prolia®",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07062978",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43106968",
+        "title": "Efficacy and safety of denosumab administered at 6-monthly versus 9-monthly intervals in postmenopausal osteoporosis: Protocol for a randomized, open-label, blinded endpoint clinical trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106968/"
+      },
+      {
+        "pmid": "43100232",
+        "title": "Cognitive and Functional Effects of Denosumab in Older Adults in Long-Term Care: Exploratory Outcomes of the PROUD Trial.",
+        "pubdate": "2026 Nov 27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43100232/"
+      },
+      {
+        "pmid": "42982694",
+        "title": "Reply to \"Comment on The third-year results of denosumab sequential therapy trial: An extension of a randomized clinical trial\".",
+        "pubdate": "2026 Nov 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42982694/"
+      },
+      {
+        "pmid": "42980777",
+        "title": "Denosumab biosimilar HLX14 versus EU-denosumab in postmenopausal women at high fracture risk: a randomized, double-blind, multicenter phase 3 trial.",
+        "pubdate": "2026 Nov 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42980777/"
+      },
+      {
+        "pmid": "42971842",
+        "title": "Comment on \"The third-year results of denosumab sequential therapy trial: An extension of a randomized clinical trial\".",
+        "pubdate": "2026 Nov 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42971842/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

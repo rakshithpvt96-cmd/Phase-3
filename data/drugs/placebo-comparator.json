@@ -1,11 +1,18 @@
 {
   "drug_name": "Placebo Comparator",
   "slug": "placebo-comparator",
-  "enriched_at": "2026-12-13T22:44:03Z",
+  "enriched_at": "2026-12-18T14:17:52Z",
   "source_trial_ids": [
+    "NCT06125327",
     "NCT06641466"
   ],
   "sponsors": [
+    {
+      "name": "Guangzhou JOYO Pharma Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Guangzhou%20JOYO%20Pharma%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Pfizer",
       "ticker": "PFE",
@@ -49,6 +56,13 @@
   },
   "source_trials": [
     {
+      "nct_id": "NCT06125327",
+      "title": "SC1011 Twice Daily vs Placebo in Patients Diagnosed With Idiopathic Pulmonary Fibrosis (IPF)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06125327",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06641466",
       "title": "A Study to Learn About the Study Medicine Called Rimegepant in Women When Used for Intermittent Prevention of Menstrual Migraine",
       "status": "RECRUITING",
@@ -60,34 +74,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43181021",
-        "title": "Plain language summary of the ARANOTE study: treating metastatic hormone-sensitive prostate cancer with darolutamide and androgen deprivation therapy.",
-        "pubdate": "2026 Dec 13",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43181021/"
+        "pmid": "43208690",
+        "title": "Randomized Placebo-Controlled Trial of Flibanserin for Men Receiving Androgen-Deprivation Therapy for Prostate Cancer.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208690/"
       },
       {
-        "pmid": "43179165",
-        "title": "The Placebo Dimension in Orthobiologics: What We Are Missing, What We Are Attributing Incorrectly, and How to Harness Contextual Healing Ethically.",
-        "pubdate": "2026 Dec 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43179165/"
-      },
-      {
-        "pmid": "43178169",
-        "title": "The impact of on-demand vonoprazan treatment on heartburn frequency and severity in NERD - A post-hoc analysis.",
+        "pmid": "43208462",
+        "title": "Effects of Endoscopically Guided Glottic Dexmedetomidine Instillation on Postoperative Sore Throat Following Rigid Bronchoscopy: A Two-Center, Randomized Controlled Trial.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43178169/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208462/"
       },
       {
-        "pmid": "43178037",
-        "title": "Exploratory evaluation of tau PET and Braak staging in the TANGO phase 2 trial of gosuranemab.",
+        "pmid": "43207832",
+        "title": "Multimodal analgesia with esketamine and erector spinae plane block for chronic post-surgical pain after thoracoscopic lobectomy: a randomized clinical trial.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43178037/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207832/"
       },
       {
-        "pmid": "43175078",
-        "title": "Evaluation of the Efficacy and Safety of Nypa fruticans Extract and Fucoidan on Skin Properties: A Randomized, Placebo-Controlled, Parallel-Design Clinical Study.",
-        "pubdate": "2026 Dec 7",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43175078/"
+        "pmid": "43206718",
+        "title": "The precision medicine potential of LDL-C-lowering therapies for cardiovascular prevention: a meta-analysis.",
+        "pubdate": "2026 Dec 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206718/"
+      },
+      {
+        "pmid": "43204133",
+        "title": "Abstract Supplement: Clinical Manifestations.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43204133/"
       }
     ]
   },

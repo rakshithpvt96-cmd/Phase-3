@@ -1,0 +1,105 @@
+{
+  "drug_name": "RC48-ADC",
+  "slug": "rc48-adc",
+  "enriched_at": "2026-12-18T14:19:37Z",
+  "source_trial_ids": [
+    "NCT05302284"
+  ],
+  "sponsors": [
+    {
+      "name": "RemeGen Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=RemeGen%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2622205",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL192473",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=RC48-ADC+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=RC48-ADC+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=RC48-ADC+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Urothelial Carcinoma",
+    "slug": "urothelial-carcinoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05302284",
+      "title": "A Study of RC48-ADC Combined With Toripalimab For First-line Treatment of Urothelial Carcinoma",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05302284",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42829986",
+        "title": "Disitamab vedotin in urothelial carcinoma patients: a clinical trial perspective from ARON working group.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42829986/"
+      },
+      {
+        "pmid": "41823246",
+        "title": "Evaluation of RC48-ADC in Combination with PRaG Regimen: An Open-Label, Prospective, Multicentre Study Assessing Efficacy and Safety for Advanced Refractory HER2-Expressing Solid Tumors (PRaG3.0 Study Protocol).",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41823246/"
+      },
+      {
+        "pmid": "38269021",
+        "title": "RC48-ADC combined with tislelizumab as neoadjuvant treatment in patients with HER2-positive locally advanced muscle-invasive urothelial bladder cancer: a multi-center phase Ib/II study (HOPE-03).",
+        "pubdate": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38269021/"
+      },
+      {
+        "pmid": "38155921",
+        "title": "Advances in HER2-Targeted Treatment for Advanced/Metastatic Urothelial Carcinoma.",
+        "pubdate": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38155921/"
+      },
+      {
+        "pmid": "35973928",
+        "title": "Efficacy and toxicity of antibody-drug conjugates in the treatment of metastatic urothelial cancer: A scoping review.",
+        "pubdate": "2022 Oct",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35973928/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Cretostimogene Grenadenorepvec",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: CG Oncology, Inc."
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "drug_name": "Cyclosporin Capsules",
+  "slug": "cyclosporin-capsules",
+  "enriched_at": "2026-12-18T14:12:32Z",
+  "source_trial_ids": [
+    "NCT06470191"
+  ],
+  "sponsors": [
+    {
+      "name": "Shanghai Jiaolian Drug Research and Development Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Jiaolian%20Drug%20Research%20and%20Development%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "371666",
+      "generic_name": "cyclosporine Oral Capsule",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL5183632",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Cyclosporin%20Capsules+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Cyclosporin%20Capsules+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Cyclosporin%20Capsules+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Primary Membranous Nephropathy",
+    "slug": "primary-membranous-nephropathy"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06470191",
+      "title": "A Clinical Study of B007 in the Treatment of Primary Membranous Nephropathy.",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06470191",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "33837482",
+        "title": "Treatment of Chronic Aplastic Anemia with Chinese Patent Medicine Pai-Neng-Da Capsule () for Replacing Androgen Partially: A Clinical Multi-Center Study.",
+        "pubdate": "2022 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33837482/"
+      },
+      {
+        "pmid": "31389731",
+        "title": "Impact of cyclosporin treatment on health-related quality of life of patients with alopecia areata.",
+        "pubdate": "2021 Mar",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31389731/"
+      },
+      {
+        "pmid": "20877267",
+        "title": "The efficacy and safety of ciclosporin (Equoral®) capsules after renal transplantation: A multicentre, open-label, phase IV clinical trial.",
+        "pubdate": "2010 Jul-Sep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20877267/"
+      },
+      {
+        "pmid": "20150905",
+        "title": "Interchangeability of ciclosporin formulations in stable adult renal transplant recipients: comparison of Equoral and Neoral capsules in an international, multicenter, randomized, open-label trial.",
+        "pubdate": "2010 Mar",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20150905/"
+      },
+      {
+        "pmid": "15305852",
+        "title": "Cyclosporin A pharmacokinetics and efficacy in the treatment of atopic dermatitis in dogs.",
+        "pubdate": "2004 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15305852/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

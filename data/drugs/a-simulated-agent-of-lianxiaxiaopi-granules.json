@@ -1,0 +1,105 @@
+{
+  "drug_name": "a simulated agent of Lianxiaxiaopi Granules",
+  "slug": "a-simulated-agent-of-lianxiaxiaopi-granules",
+  "enriched_at": "2026-12-18T14:10:36Z",
+  "source_trial_ids": [
+    "NCT06696261"
+  ],
+  "sponsors": [
+    {
+      "name": "Tasly Pharmaceutical Group Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Tasly%20Pharmaceutical%20Group%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "1430770",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4802227",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=a%20simulated%20agent%20of%20Lianxiaxiaopi%20Granules+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=a%20simulated%20agent%20of%20Lianxiaxiaopi%20Granules+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=a%20simulated%20agent%20of%20Lianxiaxiaopi%20Granules+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Postprandial Distress Syndrome",
+    "slug": "postprandial-distress-syndrome"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06696261",
+      "title": "A Study of Lianxiaxiaopi Granules in the Treatment of Postprandial Distress Syndrome",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06696261",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "40709090",
+        "title": "Efficacy and safety of Kunxinning granules in patients with menopausal syndrome: a multicenter, randomized, double-blinded, and placebo-controlled trial.",
+        "pubdate": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40709090/"
+      },
+      {
+        "pmid": "36588157",
+        "title": "Effects of Qingda granule on patients with grade 1 hypertension at low-medium risk: study protocol for a randomized, controlled, double-blind clinical trial.",
+        "pubdate": "2023 Jan 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36588157/"
+      },
+      {
+        "pmid": "33370867",
+        "title": "[Efficacy and safety of Kangbingdu granules in the treatment of influenza: a randomized, double-blind, double-dummy, positive-drug parallel control multicenter clinical trial].",
+        "pubdate": "2021 Jan 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33370867/"
+      },
+      {
+        "pmid": "31907056",
+        "title": "Effects of sang-qi granules on blood pressure and endothelial dysfunction in stage I or II hypertension: study protocol for a randomized double-blind double-simulation controlled trial.",
+        "pubdate": "2020 Jan 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31907056/"
+      },
+      {
+        "pmid": "30944133",
+        "title": "Efficacy and safety of Chou-Ling-Dan granules in the treatment of seasonal influenza via combining Western and traditional Chinese medicine: protocol for a multicentre, randomised controlled clinical trial.",
+        "pubdate": "2019 Apr 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30944133/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Acotiamide",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Getz Pharma"
+      }
+    ]
+  }
+}

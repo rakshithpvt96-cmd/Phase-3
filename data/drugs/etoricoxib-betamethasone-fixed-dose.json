@@ -1,0 +1,119 @@
+{
+  "drug_name": "Etoricoxib + Betamethasone fixed dose",
+  "slug": "etoricoxib-betamethasone-fixed-dose",
+  "enriched_at": "2026-12-18T14:13:28Z",
+  "source_trial_ids": [
+    "NCT06863701"
+  ],
+  "sponsors": [
+    {
+      "name": "Laboratorios Silanes S.A. de C.V.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Laboratorios%20Silanes%20S.A.%20de%20C.V.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "307296",
+      "generic_name": "etoricoxib",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL416146",
+    "target_chembl_id": "CHEMBL230",
+    "target_name": "Prostaglandin G/H synthase 2",
+    "mechanism_of_action_chembl": "Cyclooxygenase-2 inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Etoricoxib%20%2B%20Betamethasone%20fixed%20dose+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Etoricoxib%20%2B%20Betamethasone%20fixed%20dose+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Etoricoxib%20%2B%20Betamethasone%20fixed%20dose+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Gout Arthritis",
+    "slug": "gout-arthritis"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06863701",
+      "title": "Efficacy Anda Safety of Etoricoxib With Betamethasone for the Treatment of Acute Gout Arthritis",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06863701",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "ROFECOXIB",
+        "chembl_id": "CHEMBL122",
+        "reason": "same target: Prostaglandin G/H synthase 2"
+      },
+      {
+        "name": "CARPROFEN",
+        "chembl_id": "CHEMBL1316",
+        "reason": "same target: Prostaglandin G/H synthase 2"
+      },
+      {
+        "name": "MELOXICAM",
+        "chembl_id": "CHEMBL599",
+        "reason": "same target: Prostaglandin G/H synthase 2"
+      },
+      {
+        "name": "NABUMETONE",
+        "chembl_id": "CHEMBL1070",
+        "reason": "same target: Prostaglandin G/H synthase 2"
+      },
+      {
+        "name": "VALDECOXIB",
+        "chembl_id": "CHEMBL865",
+        "reason": "same target: Prostaglandin G/H synthase 2"
+      },
+      {
+        "name": "CELECOXIB",
+        "chembl_id": "CHEMBL118",
+        "reason": "same target: Prostaglandin G/H synthase 2"
+      },
+      {
+        "name": "ETODOLAC",
+        "chembl_id": "CHEMBL622",
+        "reason": "same target: Prostaglandin G/H synthase 2"
+      },
+      {
+        "name": "APRICOXIB",
+        "chembl_id": "CHEMBL1835207",
+        "reason": "same target: Prostaglandin G/H synthase 2"
+      },
+      {
+        "name": "POLMACOXIB",
+        "chembl_id": "CHEMBL166863",
+        "reason": "same target: Prostaglandin G/H synthase 2"
+      },
+      {
+        "name": "PARECOXIB SODIUM",
+        "chembl_id": "CHEMBL296913",
+        "reason": "same target: Prostaglandin G/H synthase 2"
+      }
+    ]
+  }
+}

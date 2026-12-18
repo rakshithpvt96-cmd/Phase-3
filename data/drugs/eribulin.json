@@ -1,16 +1,16 @@
 {
   "drug_name": "Eribulin",
   "slug": "eribulin",
-  "enriched_at": "2026-11-14T14:03:16Z",
+  "enriched_at": "2026-12-18T14:13:18Z",
   "source_trial_ids": [
-    "NCT06519370"
+    "NCT06081959"
   ],
   "sponsors": [
     {
-      "name": "Shanghai Fudan-Zhangjiang Bio-Pharmaceutical Co., Ltd.",
+      "name": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",
       "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Fudan-Zhangjiang%20Bio-Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sichuan%20Kelun-Biotech%20Biopharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -45,20 +45,20 @@
     "openfda_generic_names": [
       "ERIBULIN MESYLATE"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9bfd8ac7-57e2-4c9d-add8-26502cfb54a8",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a81f3e9-ac52-4f98-bf62-da7974d012b3",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Triple Negative Breast Cancer",
-    "slug": "triple-negative-breast-cancer"
+    "raw": "Metastatic Breast Cancer",
+    "slug": "metastatic-breast-cancer"
   },
   "source_trials": [
     {
-      "nct_id": "NCT06519370",
-      "title": "FDA018-ADC vs Investigator's Choice Chemotherapy to Treat Locally Advanced, Recurrent or Metastatic Triple-negative Breast Cancer",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06519370",
+      "nct_id": "NCT06081959",
+      "title": "Study of SKB264 for Locally Advanced, Recurrent or Metastatic HR+/HER2- Breast Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06081959",
       "has_results": false
     }
   ],
@@ -74,7 +74,7 @@
       {
         "pmid": "42933459",
         "title": "Izalontamab brengitecan for HR+/HER2- breast cancer in China (PANKU-Breast01): a randomised, phase 3 trial.",
-        "pubdate": "2026 Oct 26",
+        "pubdate": "2026 Nov 28",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42933459/"
       },
       {
@@ -100,6 +100,47 @@
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Palazestrant",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+      },
+      {
+        "name": "Fulvestrant",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+      },
+      {
+        "name": "Anastrozole",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+      },
+      {
+        "name": "Letrozole",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+      },
+      {
+        "name": "Exemestane",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+      },
+      {
+        "name": "Sacituzumab Govitecan-hziy",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gilead Sciences"
+      },
+      {
+        "name": "Eribulin Mesylate Injection",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gilead Sciences"
+      },
+      {
+        "name": "Capecitabine Oral Product",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gilead Sciences"
+      }
+    ]
   }
 }

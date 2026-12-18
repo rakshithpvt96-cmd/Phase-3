@@ -1,0 +1,101 @@
+{
+  "drug_name": "Lianxiaxiaopi Granules",
+  "slug": "lianxiaxiaopi-granules",
+  "enriched_at": "2026-12-18T14:16:15Z",
+  "source_trial_ids": [
+    "NCT06696261"
+  ],
+  "sponsors": [
+    {
+      "name": "Tasly Pharmaceutical Group Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Tasly%20Pharmaceutical%20Group%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL564",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Lianxiaxiaopi%20Granules+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Lianxiaxiaopi%20Granules+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Lianxiaxiaopi%20Granules+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Postprandial Distress Syndrome",
+    "slug": "postprandial-distress-syndrome"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06696261",
+      "title": "A Study of Lianxiaxiaopi Granules in the Treatment of Postprandial Distress Syndrome",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06696261",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43151233",
+        "title": "Efficacy and safety of Huazhuo Tiaozhi Granule in treating carotid atherosclerotic plaque: a protocol of multi-center, double-blind, randomized, and placebo-controlled trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151233/"
+      },
+      {
+        "pmid": "43132334",
+        "title": "Altered GABAergic neurotransmission and GABA homeostasis, and 4-phenylbutyrate rescue in SLC6A1-related encephalopathy.",
+        "pubdate": "2026 Dec 3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132334/"
+      },
+      {
+        "pmid": "43116832",
+        "title": "Sirolimus for Acquired Chronic Pure Red Cell Aplasia Relapsed/Refractory or Intolerant to Cyclosporine A (SOARER-A) Study: Protocol for a Multicenter, Randomized, Double-Blind, Placebo-Controlled Phase 3 Trial With an Open-Label Extension.",
+        "pubdate": "2026 Nov 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43116832/"
+      },
+      {
+        "pmid": "43080139",
+        "title": "Topical Wound Repair Formulation After Haemorrhoidectomy: A Randomized Controlled Trial.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43080139/"
+      },
+      {
+        "pmid": "43025907",
+        "title": "Clinical and Venographic Distinctions Between Extrinsic and Intrinsic Dural Venous Sinus Stenosis: Implications for Venous Stenting.",
+        "pubdate": "2026 Nov 13",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43025907/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Acotiamide",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Getz Pharma"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "drug_name": "Silodosin capsules Control Group",
+  "slug": "silodosin-capsules-control-group",
+  "enriched_at": "2026-12-18T14:20:42Z",
+  "source_trial_ids": [
+    "NCT07146386"
+  ],
+  "sponsors": [
+    {
+      "name": "Shanghai Huilun Pharmaceutical Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Huilun%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "809476",
+      "generic_name": "silodosin Oral Capsule",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL24778",
+    "target_chembl_id": "CHEMBL229",
+    "target_name": "Alpha-1A adrenergic receptor",
+    "mechanism_of_action_chembl": "Alpha-1a adrenergic receptor antagonist"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Silodosin%20capsules%20Control%20Group+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Silodosin%20capsules%20Control%20Group+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Silodosin%20capsules%20Control%20Group+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Benign Prostatic Hyperplasia",
+    "slug": "benign-prostatic-hyperplasia"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07146386",
+      "title": "A Phase III Clinical Study of H077 Sustained-Release Tablets Compared With Silodosin Capsules in the Treatment of Benign Prostatic Hyperplasia",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07146386",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "PHENYLPROPANOLAMINE POLISTIREX",
+        "chembl_id": "CHEMBL1201535",
+        "reason": "same target: Alpha-1A adrenergic receptor"
+      },
+      {
+        "name": "DAPIPRAZOLE HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1201044",
+        "reason": "same target: Alpha-1A adrenergic receptor"
+      },
+      {
+        "name": "PHENYLPROPANOLAMINE HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1200695",
+        "reason": "same target: Alpha-1A adrenergic receptor"
+      },
+      {
+        "name": "TEDATIOXETINE",
+        "chembl_id": "CHEMBL2104986",
+        "reason": "same target: Alpha-1A adrenergic receptor"
+      },
+      {
+        "name": "DABUZALGRON",
+        "chembl_id": "CHEMBL257978",
+        "reason": "same target: Alpha-1A adrenergic receptor"
+      }
+    ]
+  }
+}

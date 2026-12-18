@@ -1,0 +1,68 @@
+{
+  "drug_name": "67% Bicarbonate with NaF (1400 F)",
+  "slug": "67-bicarbonate-with-naf-1400-f",
+  "enriched_at": "2026-12-18T14:10:26Z",
+  "source_trial_ids": [
+    "NCT07842991"
+  ],
+  "sponsors": [
+    {
+      "name": "Colgate Palmolive",
+      "ticker": "CL",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021665&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "8156",
+      "generic_name": "phenylalanine",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2106975",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=67%25%20Bicarbonate%20with%20NaF%20%281400%20F%29+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=67%25%20Bicarbonate%20with%20NaF%20%281400%20F%29+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=67%25%20Bicarbonate%20with%20NaF%20%281400%20F%29+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Plaque",
+    "slug": "plaque"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07842991",
+      "title": "Clinical Evaluation of a Toothpaste for Dental Plaque Reduction and Prevention of Gum Problems",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07842991",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

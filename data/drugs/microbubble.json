@@ -1,0 +1,95 @@
+{
+  "drug_name": "Microbubble",
+  "slug": "microbubble",
+  "enriched_at": "2026-12-18T14:16:51Z",
+  "source_trial_ids": [
+    "NCT06496971"
+  ],
+  "sponsors": [
+    {
+      "name": "NaviFUS Corporation",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=NaviFUS%20Corporation&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": null,
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Microbubble+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Microbubble+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Microbubble+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Glioblastoma Multiforme",
+    "slug": "glioblastoma-multiforme"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06496971",
+      "title": "A Prospective Pivotal Study to Evaluate the Efficacy and Safety of Avastin® Bevacizumab (BEV) With or Without Microbubble-mediated Focused Ultrasound (FUS-MB) Using NaviFUS System in Recurrent Glioblastoma Multiforme Patients",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06496971",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43013345",
+        "title": "SPROUT Guidelines for Molecular Profiling for Children with Solid Tumors: A Consensus Recommendation from the American Association for Cancer Research.",
+        "pubdate": "2026 Nov 11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43013345/"
+      },
+      {
+        "pmid": "42927128",
+        "title": "Visualising uterine microcirculation using contrast-enhanced ultrasound for differentiating between healthy controls and participants with adenomyosis: rationale and design of the UteroVue Adenomyosis study.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42927128/"
+      },
+      {
+        "pmid": "42788108",
+        "title": "Pulsed Field Ablation for Atrial Fibrillation: Mechanism, Clinical Evidence, and Emerging Applications.",
+        "pubdate": "2026 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42788108/"
+      },
+      {
+        "pmid": "42614029",
+        "title": "Cancer control after pausing treatment with larotrectinib in responding children with sarcoma and a TRK fusion: a plain language summary.",
+        "pubdate": "2026 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42614029/"
+      },
+      {
+        "pmid": "42324351",
+        "title": "Voice-controlled super-resolution ultrasound imaging and reporting powered by multimodal large language models.",
+        "pubdate": "2026 Jun 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42324351/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "drug_name": "Placebo group",
+  "slug": "placebo-group",
+  "enriched_at": "2026-12-18T14:18:15Z",
+  "source_trial_ids": [
+    "NCT07485595"
+  ],
+  "sponsors": [
+    {
+      "name": "Tasly Pharmaceutical Group Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Tasly%20Pharmaceutical%20Group%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "8375",
+      "generic_name": "placebo",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2108795",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": "Biological vaccine - induces immune response"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Placebo%20group+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Placebo%20group+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Placebo%20group+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Depression",
+    "slug": "depression"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07485595",
+      "title": "A Study of the Effectiveness and Safety of JS1-1-01 Tablet in Patients With Moderate to Severe Depression",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07485595",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43208462",
+        "title": "Effects of Endoscopically Guided Glottic Dexmedetomidine Instillation on Postoperative Sore Throat Following Rigid Bronchoscopy: A Two-Center, Randomized Controlled Trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208462/"
+      },
+      {
+        "pmid": "43207832",
+        "title": "Multimodal analgesia with esketamine and erector spinae plane block for chronic post-surgical pain after thoracoscopic lobectomy: a randomized clinical trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207832/"
+      },
+      {
+        "pmid": "43207504",
+        "title": "Efficacy and safety of cannabidiol in rheumatoid arthritis patients: A randomized placebo-controlled clinical trial.",
+        "pubdate": "2026 Dec 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207504/"
+      },
+      {
+        "pmid": "43206655",
+        "title": "Benchmarking Progression in Multiple System Atrophy: Meta-Analytic Insights for Trials and Prognosis.",
+        "pubdate": "2026 Dec 15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206655/"
+      },
+      {
+        "pmid": "43204593",
+        "title": "The effect of DL-3-n-butylphthalide on cerebral microbleed development after acute ischemic stroke: A prospective randomized controlled trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43204593/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

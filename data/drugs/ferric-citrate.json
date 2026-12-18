@@ -1,0 +1,141 @@
+{
+  "drug_name": "ferric citrate",
+  "slug": "ferric-citrate",
+  "enriched_at": "2026-12-18T14:13:50Z",
+  "source_trial_ids": [
+    "NCT04649411"
+  ],
+  "sponsors": [
+    {
+      "name": "Keryx Biopharmaceuticals",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Keryx%20Biopharmaceuticals&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 61300,
+    "iupac_name": "2-hydroxypropane-1,2,3-tricarboxylate;iron(3+)",
+    "molecular_formula": "C6H5FeO7",
+    "molecular_weight": "244.94",
+    "canonical_smiles": null,
+    "inchikey": "NPFOYSMITVOQOS-UHFFFAOYSA-K",
+    "rxnorm": {
+      "rxcui": "1594675",
+      "generic_name": "ferric citrate",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3301597",
+    "target_chembl_id": "CHEMBL2364184",
+    "target_name": "Phosphate",
+    "mechanism_of_action_chembl": "Phosphate sequestering agent"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Hyperphosphatemia in Chronic Kidney Disease on Dialysis Ferric iron binds dietary phosphate in the GI tract and precipitates as ferric phosphate. This compound is insoluble and is excreted in the stool. By binding phosphate in the GI tract and decreasing absorption, ferric citrate lowers the phosphate concentration in the serum. Iron Deficiency Anemia in Chronic Kidney Disease Not on Dialysis Ferric iron is reduced from the ferric to the ferrous form by ferric reductase in the GI tract. After transport through the enterocytes into the blood, oxidized ferric iron circulates bound to the plasma protein transferrin, and can be incorporated into hemoglobin.",
+    "pharmacokinetics": "12.3 Pharmacokinetics Absorption and Distribution Formal pharmacokinetic studies have not been performed with ferric citrate. Examination of serum iron parameters has shown that there is systemic absorption of iron from ferric citrate [see Contraindications (4), Warnings and Precautions (5.1) and Clinical Pharmacology (12.1)] . Drug Interaction Studies In vitro Of the drugs screened for an interaction with ferric citrate in vitro, only doxycycline showed the potential for interaction with at least 70% decrease in its concentration. This interaction can be avoided by spacing the administration of doxycycline and ferric citrate [see Drug Interactions (7)] . In vivo Six drug interaction studies (N=26 to 60/study) were conducted to establish the effects of ferric citrate (administered as 3 x 2 g/day with meals) on the disposition of concomitantly orally administered clopidogrel, ciprofloxacin, digoxin, diltiazem, glimepiride and losartan in healthy subjects. With the exception of ciprofloxacin, ferric citrate did not alter the systemic exposure of the tested drugs, as measured by the area under the curve (AUC) and C max of the tested drugs when either co-administered with ferric citrate or given 2 hours later. Ferric citrate decreased the relative bioavailability of concomitantly administered ciprofloxacin by approximately 45%. However, there was no interaction when ferric citrate and ciprofloxacin were taken 2 hours apart. Consequently, ciprofloxacin should be taken at least 2 hours before or after ferric citrate is dosed [see Drug Interactions (7)] .",
+    "indications_and_usage": "1 INDICATIONS AND USAGE Ferric citrate tablets are a phosphate binder indicated for the control of serum phosphorus levels in adult patients with chronic kidney disease on dialysis. ( 1 ) Ferric citrate tablets are an iron replacement product indicated for the treatment of iron deficiency anemia in adult patients with chronic kidney disease not on dialysis. ( 1 ) 1.1 Hyperphosphatemia in Chronic Kidney Disease on Dialysis Ferric citrate tablets are indicated for the control of serum phosphorus levels in adult patients with chronic kidney disease on dialysis. 1.2 Iron Deficiency Anemia in Chronic Kidney Disease Not on Dialysis Ferric citrate tablets are indicated for the treatment of iron deficiency anemia in adult patients with chronic kidney disease not on dialysis.",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "Ferric Citrate"
+    ],
+    "openfda_generic_names": [
+      "FERRIC CITRATE"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aadd18e0-3752-11e4-8510-0800200c9a66",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Iron Deficiency Anemia Associated With Non-Dialysis Dependent Chronic Kidney Disease",
+    "slug": "iron-deficiency-anemia-associated-with-non-dialysis-dependent-chronic-kidney-disease"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT04649411",
+      "title": "Study to Evaluate the Safety and Tolerability of KRX-0502 (Ferric Citrate) in Children With Iron Deficiency Anemia Associated With Non-Dialysis Dependent Chronic Kidney Disease",
+      "status": "WITHDRAWN",
+      "url": "https://clinicaltrials.gov/study/NCT04649411",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "38446381",
+        "title": "Correction: Efficacy and safety of ferric citrate hydrate compared with sodium ferrous citrate in Japanese patients with iron deficiency anemia: a randomized, double-blind, phase 3 non-inferiority study.",
+        "pubdate": "2024 Apr",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38446381/"
+      },
+      {
+        "pmid": "38402503",
+        "title": "Effect of ferric citrate hydrate on fibroblast growth factor 23 and platelets in non-dialysis-dependent chronic kidney disease and non-chronic kidney disease patients with iron deficiency anemia.",
+        "pubdate": "2024 Jul",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38402503/"
+      },
+      {
+        "pmid": "38363463",
+        "title": "Risk Factors for Thromboembolic Events in Patients With Dialysis-Dependent CKD: Pooled Analysis of Phase 3 Roxadustat Trials in Japan.",
+        "pubdate": "2024 Apr",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38363463/"
+      },
+      {
+        "pmid": "35821366",
+        "title": "Iron absorption and phosphate-lowering effects of ferric citrate hydrate are not influenced by gastric acid secretion inhibitors in patients with chronic kidney disease: a retrospective post hoc analysis.",
+        "pubdate": "2023 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35821366/"
+      },
+      {
+        "pmid": "35239732",
+        "title": "Long-term safety and efficacy of ferric citrate in phosphate-lowering and iron-repletion effects among patients with on hemodialysis: A multicenter, open-label, Phase IV trial.",
+        "pubdate": "2022",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35239732/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "SEVELAMER HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1201492",
+        "reason": "same target: Phosphate"
+      },
+      {
+        "name": "FERRIC OXYHYDROXIDE",
+        "chembl_id": "CHEMBL4802224",
+        "reason": "same target: Phosphate"
+      },
+      {
+        "name": "CALCIUM ACETATE",
+        "chembl_id": "CHEMBL1200800",
+        "reason": "same target: Phosphate"
+      },
+      {
+        "name": "LANTHANUM CARBONATE",
+        "chembl_id": "CHEMBL2096647",
+        "reason": "same target: Phosphate"
+      },
+      {
+        "name": "COLESTILAN CHLORIDE",
+        "chembl_id": "CHEMBL2103800",
+        "reason": "same target: Phosphate"
+      },
+      {
+        "name": "FERMAGATE",
+        "chembl_id": "CHEMBL4297751",
+        "reason": "same target: Phosphate"
+      },
+      {
+        "name": "BIXALOMER",
+        "chembl_id": "CHEMBL4297202",
+        "reason": "same target: Phosphate"
+      }
+    ]
+  }
+}

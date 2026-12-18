@@ -1,0 +1,70 @@
+{
+  "drug_name": "AVTX-803",
+  "slug": "avtx-803",
+  "enriched_at": "2026-12-18T14:11:19Z",
+  "source_trial_ids": [
+    "NCT05754450"
+  ],
+  "sponsors": [
+    {
+      "name": "AUG Therapeutics",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=AUG%20Therapeutics&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 17106,
+    "iupac_name": "(3S,4R,5S,6S)-6-methyloxane-2,3,4,5-tetrol",
+    "molecular_formula": "C6H12O5",
+    "molecular_weight": "164.16",
+    "canonical_smiles": null,
+    "inchikey": "SHZGCJCMOBCMKK-DHVFOXMCSA-N",
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL5781199",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=AVTX-803+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=AVTX-803+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=AVTX-803+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Leukocyte Adhesion Deficiency",
+    "slug": "leukocyte-adhesion-deficiency"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05754450",
+      "title": "An Extension Study Assessing the Safety and Efficacy of AVTX-803 in Subjects With Leukocyte Adhesion Deficiency Type II",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05754450",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}
