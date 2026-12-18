@@ -1,23 +1,16 @@
 {
   "drug_name": "Vinorelbine",
   "slug": "vinorelbine",
-  "enriched_at": "2026-10-23T12:42:58Z",
+  "enriched_at": "2026-12-18T14:40:15Z",
   "source_trial_ids": [
-    "NCT06343948",
-    "NCT06519370"
+    "NCT06081959"
   ],
   "sponsors": [
     {
-      "name": "Shanghai Fudan-Zhangjiang Bio-Pharmaceutical Co., Ltd.",
+      "name": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",
       "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Fudan-Zhangjiang%20Bio-Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Sichuan Baili Pharmaceutical Co., Ltd.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sichuan%20Baili%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sichuan%20Kelun-Biotech%20Biopharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -57,28 +50,33 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "HR+HER2- Breast Cancer",
-    "slug": "hr-her2-breast-cancer"
+    "raw": "Metastatic Breast Cancer",
+    "slug": "metastatic-breast-cancer"
   },
   "source_trials": [
     {
-      "nct_id": "NCT06343948",
-      "title": "A Study Comparing BL-B01D1 With Chemotherapy of Physician's Choice in Patients With Unresectable Locally Advanced, Recurrent, or Metastatic HR+HER2- Breast Cancer(PANKU-Breast01)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06343948",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT06519370",
-      "title": "FDA018-ADC vs Investigator's Choice Chemotherapy to Treat Locally Advanced, Recurrent or Metastatic Triple-negative Breast Cancer",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06519370",
+      "nct_id": "NCT06081959",
+      "title": "Study of SKB264 for Locally Advanced, Recurrent or Metastatic HR+/HER2- Breast Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06081959",
       "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43044083",
+        "title": "Circulating TOX+ TIGIT+ CD57+ TEMRA CD8+ T cells are associated with efficacy of combined aPD-L1, aCTLA-4 and metronomic chemotherapy in advanced cervical cancer.",
+        "pubdate": "2026 Nov 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43044083/"
+      },
+      {
+        "pmid": "42933459",
+        "title": "Izalontamab brengitecan for HR+/HER2- breast cancer in China (PANKU-Breast01): a randomised, phase 3 trial.",
+        "pubdate": "2026 Nov 28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42933459/"
+      },
       {
         "pmid": "42561548",
         "title": "Vinorelbine and low-dose cyclophosphamide as maintenance therapy in the treatment of Ewing sarcoma rationale for the international INTER-EWING-1 trial for Ewing sarcoma patients.",
@@ -96,24 +94,53 @@
         "title": "Metronomic chemotherapy combined with immunotherapy in solid tumor: a systematic review.",
         "pubdate": "2026 Apr 30",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42180940/"
-      },
-      {
-        "pmid": "41946829",
-        "title": "Safety and efficacy of lapatinib, binimetinib, and vinorelbine for RAS mutant metastatic colorectal cancer: results of the RASTRIC Phase I/II trial.",
-        "pubdate": "2026 Jun",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41946829/"
-      },
-      {
-        "pmid": "41497257",
-        "title": "Efficacy and safety of oral vinorelbine with concurrent radiotherapy in unresectable stage III non-small cell lung cancer following neoadjuvant chemoimmunotherapy: a single-arm, phase 2 trial.",
-        "pubdate": "2025 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41497257/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Palazestrant",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+      },
+      {
+        "name": "Fulvestrant",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+      },
+      {
+        "name": "Anastrozole",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+      },
+      {
+        "name": "Letrozole",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+      },
+      {
+        "name": "Exemestane",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Olema Oncology, Inc."
+      },
+      {
+        "name": "Sacituzumab Govitecan-hziy",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gilead Sciences"
+      },
+      {
+        "name": "Eribulin Mesylate Injection",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gilead Sciences"
+      },
+      {
+        "name": "Capecitabine Oral Product",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gilead Sciences"
+      }
+    ]
   }
 }
