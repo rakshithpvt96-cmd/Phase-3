@@ -1,0 +1,150 @@
+{
+  "drug_name": "Lecanemab SC",
+  "slug": "lecanemab-sc",
+  "enriched_at": "2026-12-18T13:47:41Z",
+  "source_trial_ids": [
+    "NCT03887455"
+  ],
+  "sponsors": [
+    {
+      "name": "Eisai Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Eisai%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2626143",
+      "generic_name": "lecanemab",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3833321",
+    "target_chembl_id": "CHEMBL2487",
+    "target_name": "Amyloid-beta precursor protein",
+    "mechanism_of_action_chembl": "Amyloid-beta A4 protein inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Lecanemab%20SC+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Lecanemab%20SC+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Lecanemab%20SC+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Early Alzheimer's Disease",
+    "slug": "early-alzheimer-s-disease"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT03887455",
+      "title": "A Study to Confirm Safety and Efficacy of Lecanemab in Participants With Early Alzheimer's Disease",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT03887455",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42885677",
+        "title": "Immunoglobulin GM (γ marker) allotypes as potential genetic markers of efficacy of lecanemab therapy in Alzheimer's disease.",
+        "pubdate": "2026 Oct 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42885677/"
+      },
+      {
+        "pmid": "41960405",
+        "title": "Subcutaneous application of Helleborus niger 12x in older patients with dementia-a retrospective cohort study.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41960405/"
+      },
+      {
+        "pmid": "41915579",
+        "title": "Leqembi (Lecanemab) in Early Alzheimer's Disease: A Review of Clinical Trial Evidence and Therapeutic Implications.",
+        "pubdate": "2026 Mar 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41915579/"
+      },
+      {
+        "pmid": "41735210",
+        "title": "Antibody Therapies Targeting Amyloid-β and Tau in Alzheimer's Disease with Insights on Mechanisms, Clinical Trials, and Challenges.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41735210/"
+      },
+      {
+        "pmid": "41158654",
+        "title": "Taxifolin for prevention of COGnitive impairment (T-COG trial): a study protocol for a randomized, double-blind, placebo-controlled trial.",
+        "pubdate": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41158654/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "GANTENERUMAB",
+        "chembl_id": "CHEMBL1743025",
+        "reason": "same target: Amyloid-beta precursor protein"
+      },
+      {
+        "name": "SOLANEZUMAB",
+        "chembl_id": "CHEMBL1743072",
+        "reason": "same target: Amyloid-beta precursor protein"
+      },
+      {
+        "name": "BAPINEUZUMAB",
+        "chembl_id": "CHEMBL2108576",
+        "reason": "same target: Amyloid-beta precursor protein"
+      },
+      {
+        "name": "ADUCANUMAB",
+        "chembl_id": "CHEMBL3039540",
+        "reason": "same target: Amyloid-beta precursor protein"
+      },
+      {
+        "name": "CRENEZUMAB",
+        "chembl_id": "CHEMBL1743004",
+        "reason": "same target: Amyloid-beta precursor protein"
+      },
+      {
+        "name": "PONEZUMAB",
+        "chembl_id": "CHEMBL1743058",
+        "reason": "same target: Amyloid-beta precursor protein"
+      },
+      {
+        "name": "GSK933776",
+        "chembl_id": "CHEMBL2109300",
+        "reason": "same target: Amyloid-beta precursor protein"
+      },
+      {
+        "name": "TRAMIPROSATE",
+        "chembl_id": "CHEMBL149082",
+        "reason": "same target: Amyloid-beta precursor protein"
+      },
+      {
+        "name": "DONANEMAB",
+        "chembl_id": "CHEMBL4297245",
+        "reason": "same target: Amyloid-beta precursor protein"
+      },
+      {
+        "name": "VANUTIDE CRIDIFICAR",
+        "chembl_id": "CHEMBL2108058",
+        "reason": "same target: Amyloid-beta precursor protein"
+      }
+    ]
+  }
+}

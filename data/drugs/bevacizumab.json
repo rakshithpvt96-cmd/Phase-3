@@ -1,24 +1,31 @@
 {
   "drug_name": "Bevacizumab",
   "slug": "bevacizumab",
-  "enriched_at": "2026-11-20T16:07:23Z",
+  "enriched_at": "2026-12-18T13:43:57Z",
   "source_trial_ids": [
-    "NCT03148418",
     "NCT05654454",
+    "NCT06109272",
+    "NCT06496971",
     "NCT06618664"
   ],
   "sponsors": [
     {
-      "name": "Hoffmann-La Roche",
-      "ticker": null,
+      "name": "AbbVie",
+      "ticker": "ABBV",
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Hoffmann-La%20Roche&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Mabscale, LLC",
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Mabscale%2C%20LLC&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "NaviFUS Corporation",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=NaviFUS%20Corporation&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Suzhou Suncadia Biopharmaceuticals Co., Ltd.",
@@ -63,17 +70,24 @@
   },
   "source_trials": [
     {
-      "nct_id": "NCT03148418",
-      "title": "A Study in Participants Previously Enrolled in a Genentech- and/or F. Hoffmann-La Roche Ltd-Sponsored Atezolizumab Study (IMbrella A)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT03148418",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT05654454",
       "title": "A Safety and Efficacy Study of Bevacizumab, Paclitaxel, Carboplatin Compared to Avastin® in Non-Small Cell Lung Cancer",
       "status": "RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05654454",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06109272",
+      "title": "A Study to Assess the Dose, Adverse Events, and Change in Disease Activity of Livmoniplimab as an Intravenous (IV) Solution in Combination With Budigalimab as an IV Solution in Adult Participants With Hepatocellular Carcinoma (HCC)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06109272",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06496971",
+      "title": "A Prospective Pivotal Study to Evaluate the Efficacy and Safety of Avastin® Bevacizumab (BEV) With or Without Microbubble-mediated Focused Ultrasound (FUS-MB) Using NaviFUS System in Recurrent Glioblastoma Multiforme Patients",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06496971",
       "has_results": false
     },
     {
@@ -88,34 +102,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43056416",
-        "title": "Efficacy and safety of hepatic arterial infusion chemotherapy combined with palliative transarterial chemoembolization followed by targeted therapy and immunotherapy in patients with BCLC stage C hepatocellular carcinoma: Clinical trial protocol.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43056416/"
+        "pmid": "43161754",
+        "title": "Possible triggering of psychotic symptoms after repeated intravitreal bevacizumab exposure in a polymedicated geriatric patient: a case report.",
+        "pubdate": "2026 Sep 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161754/"
       },
       {
-        "pmid": "43048891",
-        "title": "Network proximity-based drug repurposing identifies anti-inflammatory therapies for Alzheimer's disease.",
-        "pubdate": "2026 Nov 18",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43048891/"
+        "pmid": "43146807",
+        "title": "Tislelizumab, Bevacizumab, and Chemotherapy in PD-L1-Positive, RAS-Mutant Metastatic Colorectal Cancer: A Phase II Clinical Trial.",
+        "pubdate": "2026 Dec 7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43146807/"
       },
       {
-        "pmid": "43040603",
-        "title": "Quality of Life Outcomes From the Phase 3 Study of Atezolizumab + Bevacizumab and Chemotherapy (ATTLAS, KCSG-LU19-04) in EGFR/ALK-Mutated Non-Small-Cell Lung Cancer.",
-        "pubdate": "2026 Nov",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43040603/"
+        "pmid": "43141778",
+        "title": "CAPRI-3: a randomized phase III clinical trial evaluating continuation of cetuximab beyond first-line progression in patients with molecularly selected metastatic colorectal cancer.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43141778/"
       },
       {
-        "pmid": "43013925",
-        "title": "BEHOLD phase 3 clinical development program of mocertatug rezetecan in ovarian and endometrial cancer.",
-        "pubdate": "2026 Nov 11",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43013925/"
+        "pmid": "43140348",
+        "title": "Radiation-Induced Brain Injury: A Narrative Review of Clinical Manifestations, Diagnosis, and Management.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140348/"
       },
       {
-        "pmid": "42968188",
-        "title": "Short-term effects of oral curcumin as adjunct to intravitreal bevacizumab in diabetic macular edema: a randomized clinical trial.",
-        "pubdate": "2026 Aug 3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42968188/"
+        "pmid": "43134011",
+        "title": "Plain language summary of BREAKWATER Cohort 3: Potential benefit of encorafenib plus cetuximab with FOLFIRI for BRAF-mutant metastatic colorectal cancer.",
+        "pubdate": "2026 Dec 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43134011/"
       }
     ]
   },

@@ -1,0 +1,119 @@
+{
+  "drug_name": "Chemotherapy drug (Capecitabine/Paclitaxel/Albumin Paclitaxel)",
+  "slug": "chemotherapy-drug-capecitabine-paclitaxel-albumin-paclitaxel",
+  "enriched_at": "2026-12-18T13:45:09Z",
+  "source_trial_ids": [
+    "NCT06561607"
+  ],
+  "sponsors": [
+    {
+      "name": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Chia%20Tai%20Tianqing%20Pharmaceutical%20Group%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "486610",
+      "generic_name": "paclitaxel protein-bound",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL428647",
+    "target_chembl_id": "CHEMBL2095182",
+    "target_name": "Tubulin",
+    "mechanism_of_action_chembl": "Tubulin inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Chemotherapy%20drug%20%28Capecitabine/Paclitaxel/Albumin%20Paclitaxel%29+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Chemotherapy%20drug%20%28Capecitabine/Paclitaxel/Albumin%20Paclitaxel%29+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Chemotherapy%20drug%20%28Capecitabine/Paclitaxel/Albumin%20Paclitaxel%29+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Breast Cancer",
+    "slug": "breast-cancer"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06561607",
+      "title": "A Clinical Trial of TQB2102 for Injection in the Treatment of HER2 Low-Expressing Recurrent/Metastatic Breast Cancer",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06561607",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "TRASTUZUMAB EMTANSINE",
+        "chembl_id": "CHEMBL1743082",
+        "reason": "same target: Tubulin"
+      },
+      {
+        "name": "BRENTUXIMAB VEDOTIN",
+        "chembl_id": "CHEMBL1742994",
+        "reason": "same target: Tubulin"
+      },
+      {
+        "name": "DOCETAXEL",
+        "chembl_id": "CHEMBL3545252",
+        "reason": "same target: Tubulin"
+      },
+      {
+        "name": "ERIBULIN MESYLATE",
+        "chembl_id": "CHEMBL1683544",
+        "reason": "same target: Tubulin"
+      },
+      {
+        "name": "CABAZITAXEL",
+        "chembl_id": "CHEMBL1201748",
+        "reason": "same target: Tubulin"
+      },
+      {
+        "name": "COLCHICINE",
+        "chembl_id": "CHEMBL107",
+        "reason": "same target: Tubulin"
+      },
+      {
+        "name": "IXABEPILONE",
+        "chembl_id": "CHEMBL1201752",
+        "reason": "same target: Tubulin"
+      },
+      {
+        "name": "VINCRISTINE SULFATE",
+        "chembl_id": "CHEMBL501867",
+        "reason": "same target: Tubulin"
+      },
+      {
+        "name": "VINORELBINE TARTRATE",
+        "chembl_id": "CHEMBL538943",
+        "reason": "same target: Tubulin"
+      },
+      {
+        "name": "VINBLASTINE SULFATE",
+        "chembl_id": "CHEMBL378544",
+        "reason": "same target: Tubulin"
+      }
+    ]
+  }
+}

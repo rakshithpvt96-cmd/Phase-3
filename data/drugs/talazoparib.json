@@ -1,0 +1,141 @@
+{
+  "drug_name": "Talazoparib",
+  "slug": "talazoparib",
+  "enriched_at": "2026-12-18T13:50:20Z",
+  "source_trial_ids": [
+    "NCT05059522"
+  ],
+  "sponsors": [
+    {
+      "name": "Pfizer",
+      "ticker": "PFE",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 135565082,
+    "iupac_name": "(11S,12R)-7-fluoro-11-(4-fluorophenyl)-12-(2-methyl-1,2,4-triazol-3-yl)-2,3,10-triazatricyclo[7.3.1.05,13]trideca-1,5(13),6,8-tetraen-4-one",
+    "molecular_formula": "C19H14F2N6O",
+    "molecular_weight": "380.4",
+    "canonical_smiles": null,
+    "inchikey": "HWGQMRYQVZSGDQ-HZPDHXFCSA-N",
+    "rxnorm": {
+      "rxcui": "2099704",
+      "generic_name": "talazoparib",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3137320",
+    "target_chembl_id": "CHEMBL3105",
+    "target_name": "Poly [ADP-ribose] polymerase 1",
+    "mechanism_of_action_chembl": "Poly [ADP-ribose] polymerase-1 inhibitor"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Talazoparib is an inhibitor of PARP enzymes, including PARP1 and PARP2, which play a role in DNA repair. In vitro studies with cancer cell lines that harbored defects in DNA repair genes, including BRCA1 and BRCA2 , have shown that talazoparib-induced cytotoxicity may involve inhibition of PARP enzymatic activity and increased formation of PARP-DNA complexes resulting in DNA damage, decreased cell proliferation, and apoptosis. Talazoparib anti-tumor activity was observed in patient-derived xenograft breast cancer models bearing mutated BRCA1 or mutated BRCA2 or wild type BRCA1 and BRCA2 .",
+    "pharmacokinetics": "12.3 Pharmacokinetics After administration of TALZENNA 1 mg orally once daily as a single agent (the recommended dosage for breast cancer), the mean [% coefficient of variation (CV%)] AUC and maximum observed plasma concentration (C max ) of talazoparib at steady-state was 208 (37%) ng.hr/mL and 16.4 (32%) ng/mL, respectively. The mean (CV%) steady-state C trough was 3.53 (61%) ng/mL. After administration of TALZENNA 0.5 mg orally once daily (the recommended dosage for prostate cancer) with enzalutamide, the mean (CV%) steady-state C trough ranged from 3.29 to 3.99 ng/mL (43% to 49%). The pharmacokinetics (PK) of talazoparib is linear from 0.025 mg to 2 mg (2 times the recommended dose for breast cancer). The median accumulation ratio of talazoparib following 1 mg orally once daily is 2.3 to 5.2. Talazoparib plasma concentrations reached steady-state within 2 to 3 weeks when administered as a single agent and within 9 weeks when coadministered with enzalutamide. Absorption The median time to C max (T max ) was generally between 1 to 2 hours after dosing. Food Effect Following a single TALZENNA 0.5 mg dose with high-fat, high-calorie food (approximately 800 to 1,000 calories with 150, 250, and 500 to 600 calories from protein, carbohydrate, and fat, respectively), the mean C max was decreased by 46%, the median T max was delayed from 1 to 4 hours, and AUC was not affected. Distribution The mean apparent volume of distribution of talazoparib is 420 L. In vitro , protein binding of talazoparib is 74% and is independent of talazoparib concentration. Elimination The mean terminal plasma half-life (±standard deviation) is 90 (±58) hours and the mean apparent oral clearance (inter-subject variability) is 6.45 L/h (31%). Metabolism Talazoparib undergoes minimal hepatic metabolism. The identified metabolic pathways include mono-oxidation, dehydrogenation, cysteine conjugation of mono-desfluoro-talazoparib, and glucuronide conjugation. Excretion Excretion of talazoparib in urine was the major route of elimination. Approximately 68.7% (54.6% unchanged) of the total administered radiolabeled dose of talazoparib was recovered in urine, and 19.7% (13.6% unchanged) was recovered in feces. Specific Populations Age (18 to 88 years), sex, race (361 White, 41 Asian, 16 Black, 9 Others, and 63 Not Reported), body weight (36 to 162 kg), and mild to severe hepatic impairment had no clinically significant effect on the PK of talazoparib. Patients with Renal Impairment Mild (eGFR 60 – 89 mL/min/1.73 m 2 ) renal impairment had no clinically significant effect on talazoparib pharmacokinetics. Talazoparib steady-state total exposure (AUC) increased by 43% in subjects with moderate (eGFR 30 – 59 mL/min/1.73 m 2 ) renal impairment and 163% in patients with severe (eGFR 15 – 29 mL/min/1.73 m 2 ) renal impairment relative to subjects with normal renal function (eGFR ≥90 mL/min/1.73 m 2 ). Talazoparib steady-state peak concentration (C max ) increased by 32% in subjects with moderate renal impairment and 89% in subjects with severe renal impairment, relative to subjects with normal renal function. Similar increases in AUC were observed with talazoparib when given with enzalutamide for patients with moderate and severe renal impairment. The PK of talazoparib has not been studied in patients requiring hemodialysis. There was no evidence of a relationship between the protein binding of talazoparib and renal function. Drug Interaction Studies Clinical Studies Effect of P-gp Inhibitors: Coadministration of a P-gp inhibitor (itraconazole) with a single 0.5 mg dose of TALZENNA increased talazoparib AUC and C max by approximately 56% and 40%, respectively. Coadministration with the following other P-gp inhibitors: amiodarone, carvedilol, clarithromycin, itraconazole, and verapamil increased talazoparib exposure by 45%. Coadministration with other P-gp inhibitors (including azithromycin, atorvastatin, diltiazem, felodipine, fluvoxamine, and quercetin) had no clinically significant effect on talazoparib pharmacokinetics. Effect of P-gp Inducers: Coadministration of a P-gp inducer (rifampin) with a single 1 mg dose of TALZENNA increased talazoparib C max by 37% with no effect on talazoparib AUC. Effect of Acid-Reducing Agents: Coadministration of acid-reducing agents including proton pump inhibitors (PPI), histamine receptor 2 antagonists (H 2 RA), or other acid-reducing agents has no effect on the absorption of talazoparib. Enzalutamide: Coadministration of enzalutamide with TALZENNA increased talazoparib exposure approximately 2-fold. In Vitro Studies Transporters: Talazoparib is a substrate of P-gp and BCRP transporters, but not a substrate of OATP1B1, OATP1B3, OCT1, OCT2, OAT1, OAT3, BSEP, MATE1, or MATE2-K. Talazoparib is not an inhibitor of P-gp, BCRP, OATP1B1, OATP1B3, OCT1, OCT2, OAT1, OAT3, BSEP, MATE1, or MATE2-K. CYP Enzymes: Talazoparib is not an inhibitor of CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, or CYP3A4/5. Talazoparib is not an inducer of CYP1A2, CYP2B6, or CYP3A4. UGT: Talazoparib is not an inhibitor of UGT isoforms (1A1, 1A4, 1A6, 1A9, 2B7, and 2B15).",
+    "indications_and_usage": "1 INDICATIONS AND USAGE TALZENNA is a poly (ADP-ribose) polymerase (PARP) inhibitor indicated for: Breast Cancer • As a single agent, for the treatment of adult patients with deleterious or suspected deleterious germline BRCA -mutated (g BRCA m) HER2-negative locally advanced or metastatic breast cancer. Select patients for therapy based on an FDA-authorized companion diagnostic for TALZENNA. ( 1.1 , 2.1 ) Prostate Cancer In combination with enzalutamide for the treatment of adult patients with: • metastatic androgen pathway modulation-resistant (mAPMR) prostate cancer with homologous recombination repair (HRR) gene mutations, as detected by an FDA-authorized test. ( 1.2 , 2.1 ) • metastatic androgen pathway modulation-naïve or -sensitive (mAPMN/S) prostate cancer with HRR gene mutations, as detected by an FDA-authorized test. ( 1.2 , 2.1 ) 1.1 BRCA -mutated (g BRCA m) HER2-negative Locally Advanced or Metastatic Breast Cancer TALZENNA is indicated as a single agent for the treatment of adult patients with deleterious or suspected deleterious germline breast cancer susceptibility gene ( BRCA )-mutated (g BRCA m) human epidermal growth factor receptor 2 (HER2)-negative locally advanced or metastatic breast cancer. Select patients for therapy based on an FDA-authorized companion diagnostic for TALZENNA [see Dosage and Administration (2.1) ] . 1.2 HRR Gene-Mutated Metastatic Prostate Cancer TALZENNA is indicated in combination with enzalutamide for the treatment of adult patients with: • metastatic androgen pathway modulation-resistant (mAPMR) prostate cancer with homologous recombination repair (HRR) gene mutations, as detected by an FDA-authorized test [see Dosage and Administration (2.1) ] . • metastatic androgen pathway modulation-naïve or -sensitive (mAPMN/S) prostate cancer with HRR gene mutations, as detected by an FDA-authorized test [see Dosage and Administration (2.1) ] .",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "Talzenna"
+    ],
+    "openfda_generic_names": [
+      "TALAZOPARIB"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13839d4f-6acf-4ffb-a128-79df59319273",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Advanced Malignancies",
+    "slug": "advanced-malignancies"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05059522",
+      "title": "Continued Access Study for Participants Deriving Benefit in Pfizer-Sponsored Avelumab Parent Studies That Are Closing",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05059522",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43139050",
+        "title": "Talazoparib plus enzalutamide versus placebo plus enzalutamide in patients with metastatic castration-sensitive prostate cancer and homologous recombination repair gene alterations: patient-reported outcomes from the randomised, double-blind, placebo-controlled, phase 3 TALAPRO-3 trial.",
+        "pubdate": "2026 Dec 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139050/"
+      },
+      {
+        "pmid": "43002478",
+        "title": "PARP inhibitors in metastatic prostate cancer: current evidence and future directions.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43002478/"
+      },
+      {
+        "pmid": "42950862",
+        "title": "Talazoparib plus enzalutamide versus placebo plus enzalutamide in metastatic androgen pathway modulator-resistant (castration-resistant) prostate cancer (TALAPRO-2): a biomarker analysis of circulating tumour DNA and cells for prognosis and molecular profiling.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42950862/"
+      },
+      {
+        "pmid": "42261883",
+        "title": "A plain language summary of the final overall survival results from the TALAPRO-2 study comparing talazoparib plus enzalutamide with placebo plus enzalutamide for patients with advanced prostate cancer.",
+        "pubdate": "2026 Jun",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42261883/"
+      },
+      {
+        "pmid": "42237765",
+        "title": "A plain language summary of the final overall survival results from the TALAPRO-2 study comparing talazoparib plus enzalutamide versus placebo plus enzalutamide for patients with advanced prostate cancer and changes in specific DNA repair genes.",
+        "pubdate": "2026 Jun",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42237765/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "TALAZOPARIB TOSYLATE",
+        "chembl_id": "CHEMBL3137318",
+        "reason": "same target: Poly [ADP-ribose] polymerase 1"
+      },
+      {
+        "name": "NIRAPARIB",
+        "chembl_id": "CHEMBL1094636",
+        "reason": "same target: Poly [ADP-ribose] polymerase 1"
+      },
+      {
+        "name": "NIRAPARIB TOSYLATE MONOHYDRATE",
+        "chembl_id": "CHEMBL3989922",
+        "reason": "same target: Poly [ADP-ribose] polymerase 1"
+      },
+      {
+        "name": "2X-121",
+        "chembl_id": "CHEMBL3644587",
+        "reason": "same target: Poly [ADP-ribose] polymerase 1"
+      },
+      {
+        "name": "PAMIPARIB",
+        "chembl_id": "CHEMBL4112930",
+        "reason": "same target: Poly [ADP-ribose] polymerase 1"
+      },
+      {
+        "name": "AMELPARIB DIHYDROCHLORIDE DIHYDRATE",
+        "chembl_id": "CHEMBL5314421",
+        "reason": "same target: Poly [ADP-ribose] polymerase 1"
+      },
+      {
+        "name": "SENAPARIB",
+        "chembl_id": "CHEMBL4802152",
+        "reason": "same target: Poly [ADP-ribose] polymerase 1"
+      }
+    ]
+  }
+}

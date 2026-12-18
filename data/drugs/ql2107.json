@@ -1,9 +1,10 @@
 {
   "drug_name": "QL2107",
   "slug": "ql2107",
-  "enriched_at": "2026-12-13T00:24:50Z",
+  "enriched_at": "2026-12-18T13:49:19Z",
   "source_trial_ids": [
-    "NCT06754644"
+    "NCT06754644",
+    "NCT07162883"
   ],
   "sponsors": [
     {
@@ -50,6 +51,13 @@
       "status": "RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06754644",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT07162883",
+      "title": "Pharmacokinetic Study of QL2107 Versus Keytruda® for Adjuvant Therapy of Non-Small Cell Lung Cancer (NSCLC)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07162883",
+      "has_results": false
     }
   ],
   "prior_results": {
@@ -74,6 +82,31 @@
         "name": "platinum-pemetrexed",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: CSPC Megalith Biopharmaceutical Co.,Ltd."
+      },
+      {
+        "name": "Avelumab",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Pfizer"
+      },
+      {
+        "name": "Lorlatanib",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Pfizer"
+      },
+      {
+        "name": "Talazoparib",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Pfizer"
+      },
+      {
+        "name": "Pemetrexed",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Pfizer"
+      },
+      {
+        "name": "Axitinib",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Pfizer"
       }
     ]
   }

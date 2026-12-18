@@ -1,12 +1,12 @@
 {
   "drug_name": "Pemetrexed",
   "slug": "pemetrexed",
-  "enriched_at": "2026-11-26T17:36:35Z",
+  "enriched_at": "2026-12-18T13:48:26Z",
   "source_trial_ids": [
     "NCT04129502",
+    "NCT05059522",
     "NCT05116462",
     "NCT06151574",
-    "NCT06687369",
     "NCT06711900",
     "NCT06754644"
   ],
@@ -22,6 +22,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Innovent%20Biologics%20%28Suzhou%29%20Co.%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Pfizer",
+      "ticker": "PFE",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Qilu Pharmaceutical Co., Ltd.",
@@ -40,12 +46,6 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Takeda&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "mAbxience Research S.L.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=mAbxience%20Research%20S.L.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -85,8 +85,8 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Non Squamous Non Small Cell Lung Cancer",
-    "slug": "non-squamous-non-small-cell-lung-cancer"
+    "raw": "Advanced/Metastatic Non-Small Cell Lung Cancer (NSCLC)",
+    "slug": "advanced-metastatic-non-small-cell-lung-cancer-nsclc"
   },
   "source_trials": [
     {
@@ -94,6 +94,13 @@
       "title": "TAK-788 as First-Line Treatment Versus Platinum-Based Chemotherapy for Non-Small Cell Lung Cancer (NSCLC) With EGFR Exon 20 Insertion Mutations",
       "status": "COMPLETED",
       "url": "https://clinicaltrials.gov/study/NCT04129502",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT05059522",
+      "title": "Continued Access Study for Participants Deriving Benefit in Pfizer-Sponsored Avelumab Parent Studies That Are Closing",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05059522",
       "has_results": false
     },
     {
@@ -108,13 +115,6 @@
       "title": "Beamion LUNG-2: A Study to Test Whether Zongertinib (BI 1810631) Helps People With Advanced Non-small Cell Lung Cancer With HER2 Mutations Compared With Standard Treatment",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06151574",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT06687369",
-      "title": "A Study to Compare Pharmacokinetics, Efficacy, Safety, and Immunogenicity of MB12 (Proposed Pembrolizumab Biosimilar) to Keytruda® in Non-small Cell Lung Cancer (BENITO Study)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06687369",
       "has_results": false
     },
     {
@@ -136,6 +136,18 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43139048",
+        "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
+        "pubdate": "2026 Dec 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139048/"
+      },
+      {
+        "pmid": "43133922",
+        "title": "Correction to \"Aumolertinib with carboplatin-pemetrexed versus aumolertinib for nonsmall cell lung cancer with EGFR and concomitant tumor suppressor genes (ACROSS2): An open-label, multicenter, randomized phase 3 study\".",
+        "pubdate": "2026 Nov-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133922/"
+      },
+      {
         "pmid": "43040603",
         "title": "Quality of Life Outcomes From the Phase 3 Study of Atezolizumab + Bevacizumab and Chemotherapy (ATTLAS, KCSG-LU19-04) in EGFR/ALK-Mutated Non-Small-Cell Lung Cancer.",
         "pubdate": "2026 Nov",
@@ -152,18 +164,6 @@
         "title": "HB0025 With Chemotherapy for Advanced Non-Small Cell Lung Cancer: A Phase 2 Nonrandomized Clinical Trial.",
         "pubdate": "2026 Nov 5",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42986615/"
-      },
-      {
-        "pmid": "42933461",
-        "title": "Izalontamab brengitecan versus platinum-based chemotherapy in EGFR-mutated advanced non-squamous non-small-cell lung cancer after progression on third-generation EGFR tyrosine kinase inhibitors (PANKU-Lung01): a multicentre, randomised, open-label, phase 3 trial in China.",
-        "pubdate": "2026 Nov 21",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42933461/"
-      },
-      {
-        "pmid": "42933457",
-        "title": "Ruzaltatug rezetecan versus chemotherapy for EGFR-mutated advanced non-small-cell lung cancer progressing after EGFR tyrosine kinase inhibitor therapy (HERON-Lung01): interim analysis of a randomised, open-label, phase 3 trial in China.",
-        "pubdate": "2026 Nov 7",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42933457/"
       }
     ]
   },

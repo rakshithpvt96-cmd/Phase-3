@@ -1,0 +1,92 @@
+{
+  "drug_name": "PF04518600",
+  "slug": "pf04518600",
+  "enriched_at": "2026-12-18T13:48:34Z",
+  "source_trial_ids": [
+    "NCT05059522"
+  ],
+  "sponsors": [
+    {
+      "name": "Pfizer",
+      "ticker": "PFE",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4297883",
+    "target_chembl_id": "CHEMBL3989383",
+    "target_name": "Tumor necrosis factor receptor superfamily member 4",
+    "mechanism_of_action_chembl": "Tumor necrosis factor receptor superfamily member 4 agonist"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=PF04518600+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=PF04518600+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=PF04518600+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Advanced Malignancies",
+    "slug": "advanced-malignancies"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05059522",
+      "title": "Continued Access Study for Participants Deriving Benefit in Pfizer-Sponsored Avelumab Parent Studies That Are Closing",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05059522",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "41646361",
+        "title": "Tumor microenvironment changes after treatment with avelumab and immune-stimulating agent combinations in patients with advanced solid tumors.",
+        "pubdate": "2026 Jan 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41646361/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "MEDI-6469",
+        "chembl_id": "CHEMBL2109531",
+        "reason": "same target: Tumor necrosis factor receptor superfamily member 4"
+      },
+      {
+        "name": "TELAZORLIMAB",
+        "chembl_id": "CHEMBL4594546",
+        "reason": "same target: Tumor necrosis factor receptor superfamily member 4"
+      },
+      {
+        "name": "ROCATINLIMAB",
+        "chembl_id": "CHEMBL4594567",
+        "reason": "same target: Tumor necrosis factor receptor superfamily member 4"
+      },
+      {
+        "name": "GSK-3174998",
+        "chembl_id": "CHEMBL4297968",
+        "reason": "same target: Tumor necrosis factor receptor superfamily member 4"
+      }
+    ]
+  }
+}

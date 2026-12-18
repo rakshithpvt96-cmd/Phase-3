@@ -1,0 +1,141 @@
+{
+  "drug_name": "Cenerimod",
+  "slug": "cenerimod",
+  "enriched_at": "2026-12-18T13:44:44Z",
+  "source_trial_ids": [
+    "NCT05672576"
+  ],
+  "sponsors": [
+    {
+      "name": "Viatris Innovation GmbH",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Viatris%20Innovation%20GmbH&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 49871973,
+    "iupac_name": "(2S)-3-[4-[5-(2-cyclopentyl-6-methoxy-4-pyridinyl)-1,2,4-oxadiazol-3-yl]-2-ethyl-6-methylphenoxy]propane-1,2-diol",
+    "molecular_formula": "C25H31N3O5",
+    "molecular_weight": "453.5",
+    "canonical_smiles": null,
+    "inchikey": "KJKKMMMRWISKRF-FQEVSTJZSA-N",
+    "rxnorm": {
+      "rxcui": "1939725",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4297505",
+    "target_chembl_id": "CHEMBL4333",
+    "target_name": "Sphingosine 1-phosphate receptor 1",
+    "mechanism_of_action_chembl": "Sphingosine 1-phosphate receptor Edg-1 modulator"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Cenerimod+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Cenerimod+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Cenerimod+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Lupus Erythematosus, Systemic",
+    "slug": "lupus-erythematosus-systemic"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05672576",
+      "title": "A Research Study to Evaluate the Efficacy and Safety of Cenerimod in Subjects Suffering From Systemic Lupus Erythematosus",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05672576",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43072469",
+        "title": "From pathway to patient: Mapping the new wave of targeted therapies in systemic lupus erythematosus.",
+        "pubdate": "2026 Nov 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43072469/"
+      },
+      {
+        "pmid": "39919901",
+        "title": "Pharmacodynamics of the S1P(1) receptor modulator cenerimod in a phase 2b randomised clinical trial in patients with moderate to severe SLE.",
+        "pubdate": "2025 Feb",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39919901/"
+      },
+      {
+        "pmid": "39586304",
+        "title": "Cenerimod, a sphingosine-1-phosphate receptor modulator, versus placebo in patients with moderate-to-severe systemic lupus erythematosus (CARE): an international, double-blind, randomised, placebo-controlled, phase 2 trial.",
+        "pubdate": "2025 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39586304/"
+      },
+      {
+        "pmid": "39141427",
+        "title": "Multiple-dose pharmacokinetics of cenerimod and the effect of charcoal on its elimination.",
+        "pubdate": "2024 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39141427/"
+      },
+      {
+        "pmid": "33983615",
+        "title": "Targeting Sphingosine-1-Phosphate Signaling in Immune-Mediated Diseases: Beyond Multiple Sclerosis.",
+        "pubdate": "2021 Jun",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33983615/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "ETRASIMOD",
+        "chembl_id": "CHEMBL3358920",
+        "reason": "same target: Sphingosine 1-phosphate receptor 1"
+      },
+      {
+        "name": "MOCRAVIMOD",
+        "chembl_id": "CHEMBL2137148",
+        "reason": "same target: Sphingosine 1-phosphate receptor 1"
+      },
+      {
+        "name": "PONESIMOD",
+        "chembl_id": "CHEMBL1096146",
+        "reason": "same target: Sphingosine 1-phosphate receptor 1"
+      },
+      {
+        "name": "SIPONIMOD",
+        "chembl_id": "CHEMBL2336071",
+        "reason": "same target: Sphingosine 1-phosphate receptor 1"
+      },
+      {
+        "name": "SIPONIMOD FUMARIC ACID",
+        "chembl_id": "CHEMBL4298150",
+        "reason": "same target: Sphingosine 1-phosphate receptor 1"
+      },
+      {
+        "name": "OZANIMOD HYDROCHLORIDE",
+        "chembl_id": "CHEMBL3707246",
+        "reason": "same target: Sphingosine 1-phosphate receptor 1"
+      },
+      {
+        "name": "ETRASIMOD ARGININE",
+        "chembl_id": "CHEMBL3989933",
+        "reason": "same target: Sphingosine 1-phosphate receptor 1"
+      }
+    ]
+  }
+}

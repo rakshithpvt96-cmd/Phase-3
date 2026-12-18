@@ -1,8 +1,9 @@
 {
   "drug_name": "SKB264",
   "slug": "skb264",
-  "enriched_at": "2026-12-12T23:17:43Z",
+  "enriched_at": "2026-12-18T13:49:52Z",
   "source_trial_ids": [
+    "NCT06081959",
     "NCT06448312",
     "NCT06711900"
   ],
@@ -45,6 +46,13 @@
     "slug": "non-small-cell-lung-cancer"
   },
   "source_trials": [
+    {
+      "nct_id": "NCT06081959",
+      "title": "Study of SKB264 for Locally Advanced, Recurrent or Metastatic HR+/HER2- Breast Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06081959",
+      "has_results": false
+    },
     {
       "nct_id": "NCT06448312",
       "title": "A Study of SKB264 in Combination With Pembrolizumab Versus Pembrolizumab in Patients With Locally Advanced or Metastatic Non-Small Cell Lung Cancer",

@@ -1,0 +1,99 @@
+{
+  "drug_name": "BAT",
+  "slug": "bat",
+  "enriched_at": "2026-12-18T13:43:42Z",
+  "source_trial_ids": [
+    "NCT04629833"
+  ],
+  "sponsors": [
+    {
+      "name": "medac GmbH",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=medac%20GmbH&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "1722719",
+      "generic_name": "botulinum neurotoxin A immune FAB2, equine 4500 UNT / botulinum neurotoxin B immune FAB2, equine 3300 UNT / botulinum neurotoxin C immune FAB2, equine 3000 UNT / botulinum neurotoxin D immune FAB2, equine 600 UNT / botulinum neurotoxin E immune FAB2, equine 5100 UNT / botulinum neurotoxin F immune FAB2, equine 3000 UNT / botulinum neurotoxin G immune FAB2, equine 600 UNT Injection",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL302424",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action The mechanism of action of BAT is through passive immunization with equine polyclonal antibody fragments (primarily F(ab′) 2 and Fab) against botulinum neurotoxin (BoNT) A, B, C, D, E, F, and G. In the circulation the polyclonal antibody fragments bind to free BoNT. This prevents the BoNT from interacting with ganglioside anchorage sites and protein receptors on the cholinergic nerve endings. In turn this prevents BoNT internalization into the target cells. The antibody/antigen complexes are then cleared from the circulation by the organs involved in processing immune complexes. Experimental evidence concerning the amount of circulating antitoxin needed to counteract BoNT intoxication is not fully documented. The outcome of treatment depends, as it does with other comparable conditions, largely on the time interval elapsing after the onset of symptoms and antitoxin administration.",
+    "pharmacokinetics": "12.3 Pharmacokinetics The pharmacokinetics (PK) of the seven botulism antitoxin serotypes was determined in healthy human subjects following IV administration of either one (n=20) or two vials (n=20) of BAT. The various PK parameters are summarized in Table 5 . The PK parameters varied based upon the antitoxin serotype measured. Antitoxin serotypes D and E had the shortest half-lives. While antitoxin serotype B and C had the longest half-lives. The AUC 0-∞ and C max values increased in a dose proportional fashion as the BAT dose increased from one to two vials. In addition, mean clearance values appeared to be similar between both treatment groups for the seven antitoxin serotypes, suggesting dose linearity of BAT over the dose range studied. Table 5 Pharmacokinetic Parameters (Mean) for Antitoxin Serotypes A Through G in Humans Following Intravenous Administration of either One or Two Vials of BAT Antitoxin Serotype Treatment Group AUC 0-∞ (U*hr/mL) C max (U/mL) t 1/2 (hr) Cl (mL/hr) V d (mL) AUC = Area Under the Concentration Curve; Cl = Clearance; C max = Maximum Serum Concentration; BAT = Botulism Antitoxin Heptavalent (A, B, C, D, E, F, G) – (Equine); t 1/2 = Half-life; T max = Time to Maximum Serum Concentration; U = Unit; V d = Volume of Distribution. A 1 Vial 26.00 2.69 8.64 293 3637 2 Vials 56.09 6.23 10.20 285 3993 B 1 Vial 29.30 1.90 34.20 196 9607 2 Vials 62.55 4.28 57.10 181 14865 C 1 Vial 37.34 2.26 29.60 144 6066 2 Vials 86.25 4.89 45.60 127 8486 D 1 Vial 7.62 0.81 7.51 137 1465 2 Vials 14.83 1.60 7.77 151 1653 E 1 Vial 7.16 0.94 7.75 1250 14172 2 Vials 15.66 1.75 7.32 1110 11596 F 1 Vial 31.40 2.37 14.10 169 3413 2 Vials 63.19 4.29 18.20 168 4334 G 1 Vial 7.05 0.59 11.70 149 2372 2 Vials 14.66 1.19 14.70 144 3063",
+    "indications_and_usage": "1 INDICATIONS AND USAGE BAT [Botulism Antitoxin Heptavalent (A, B, C, D, E, F, G) – (Equine)] is a mixture of immune globulin fragments indicated for the treatment of symptomatic botulism following documented or suspected exposure to botulinum neurotoxin serotypes A, B, C, D, E, F, or G in adults and pediatric patients. The effectiveness of BAT is based on efficacy studies conducted in animal models of botulism. BAT [Botulism Antitoxin Heptavalent (A, B, C, D, E, F, G) – (Equine)] is a mixture of immune globulin fragments indicated for the treatment of symptomatic botulism following documented or suspected exposure to botulinum neurotoxin serotypes A, B, C, D, E, F, or G in adults and pediatric patients. The effectiveness of BAT is based solely on efficacy studies conducted in animal models of botulism. ( 1 )",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "BAT"
+    ],
+    "openfda_generic_names": [
+      "BOTULISM ANTITOXIN HEPTAVALENT"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79ebe899-98e4-f44f-e053-2a91aa0ad6d6",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Steroid-refractory Acute Graft-versus-host Disease",
+    "slug": "steroid-refractory-acute-graft-versus-host-disease"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT04629833",
+      "title": "Treatment Of Steroid-Refractory Acute Graft-versus-host Disease With Mesenchymal Stromal Cells Versus Best Available Therapy",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT04629833",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42999885",
+        "title": "Comment on \"Health related quality of life and cardiac symptoms following admission for suspected MINOCA: A post-hoc analysis of the MINOCA-BAT randomized clinical trial\".",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42999885/"
+      },
+      {
+        "pmid": "42948654",
+        "title": "Exercise and white matter hyperintensities: a randomized clinical trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42948654/"
+      },
+      {
+        "pmid": "42918761",
+        "title": "Firstline treatment with ruxolitinib versus best available therapy in patients with polycythemia vera: results from the randomized RuxoBEAT trial.",
+        "pubdate": "2026 Oct 22",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42918761/"
+      },
+      {
+        "pmid": "42842696",
+        "title": "Navitoclax monotherapy or in combination with ruxolitinib in patients with JAK2 inhibitor-treated myelofibrosis: results from the phase 2 REFINE and phase 3 TRANSFORM-2 studies.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42842696/"
+      },
+      {
+        "pmid": "42829121",
+        "title": "Ceftazidime-avibactam for the treatment of infections caused by carbapenem-resistant Gram-negative pathogens in Chinese patients: A phase IV, multi-centre, open-label study.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42829121/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

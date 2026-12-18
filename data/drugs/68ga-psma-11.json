@@ -1,0 +1,105 @@
+{
+  "drug_name": "68Ga-PSMA-11",
+  "slug": "68ga-psma-11",
+  "enriched_at": "2026-12-18T13:42:28Z",
+  "source_trial_ids": [
+    "NCT07052214"
+  ],
+  "sponsors": [
+    {
+      "name": "Telix Pharmaceuticals (Innovations) Pty Limited",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Telix%20Pharmaceuticals%20%28Innovations%29%20Pty%20Limited&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 154572876,
+    "iupac_name": "2-[[5-[3-[[6-[[(5S)-5-carboxy-5-[[(1S)-1,3-dicarboxypropyl]carbamoylamino]pentyl]amino]-6-oxohexyl]amino]-3-oxopropyl]-2-oxidophenyl]methyl-[2-[[5-(2-carboxyethyl)-2-oxidophenyl]methyl-(carboxylatomethyl)amino]ethyl]amino]acetate;gallium-68(3+);hydron",
+    "molecular_formula": "C44H59GaN6O17",
+    "molecular_weight": "1011.9",
+    "canonical_smiles": null,
+    "inchikey": "AEBYHKKMCWUMKX-LNTZDJBBSA-K",
+    "rxnorm": {
+      "rxcui": "2586016",
+      "generic_name": "gallium GA-68 gozetotide",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL5095039",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": "Diagnostic agent"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=68Ga-PSMA-11+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=68Ga-PSMA-11+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=68Ga-PSMA-11+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "PCA",
+    "slug": "pca"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07052214",
+      "title": "PSMA PET Combined With MRI for the Detection of PCa",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07052214",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43079584",
+        "title": "Dynamic (68)Ga‑PSMA‑11 PET reveals blood-brain barrier permeability as the primary driver of tracer uptake in glioma: a pharmacokinetic modeling study.",
+        "pubdate": "2026 Aug 31",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43079584/"
+      },
+      {
+        "pmid": "42496850",
+        "title": "Phase I/IIa clinical trial of (68)Ga-PSMA-11 synthesized by a newly developed automated module using cyclotron-generated (68)Ga.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42496850/"
+      },
+      {
+        "pmid": "42377125",
+        "title": "(18)F-Fluciclovine or (68)Ga-PSMA-11 PET/CT-guided Salvage Radiotherapy Changes in Postprostatectomy Biochemical Recurrence: Secondary Analysis of the EMPIRE-2 Trial.",
+        "pubdate": "2026 Jun",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42377125/"
+      },
+      {
+        "pmid": "42315309",
+        "title": "PCa Detection in PI-RADS 4 and 5 Lesions: Comparison of [(68)Ga]Ga-PSMA-11 PET/CT-Guided Robot-Assisted Biopsy Versus mpMRI Cognitive-Fusion TRUS-Guided Prostate Biopsy.",
+        "pubdate": "2026 Sep 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42315309/"
+      },
+      {
+        "pmid": "42269655",
+        "title": "Effect of [(68)Ga]Ga-PSMA-11 PET-CT in the diagnosis of prostate cancer in men with equivocal or clinically high-risk non-suspicious findings on multiparametric MRI (PRIMARY2): a multicentre, non-inferiority, phase 3, randomised controlled trial.",
+        "pubdate": "2026 Jul",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42269655/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "drug_name": "Pyrotinib in combination with Capecitabine.",
+  "slug": "pyrotinib-in-combination-with-capecitabine",
+  "enriched_at": "2026-12-18T13:49:13Z",
+  "source_trial_ids": [
+    "NCT05424835"
+  ],
+  "sponsors": [
+    {
+      "name": "Jiangsu HengRui Medicine Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Jiangsu%20HengRui%20Medicine%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "194000",
+      "generic_name": "capecitabine",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1773",
+    "target_chembl_id": "CHEMBL1952",
+    "target_name": "Thymidylate synthase",
+    "mechanism_of_action_chembl": "Thymidylate synthase inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Pyrotinib%20in%20combination%20with%20Capecitabine.+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Pyrotinib%20in%20combination%20with%20Capecitabine.+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Pyrotinib%20in%20combination%20with%20Capecitabine.+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "HER2-Positive, Unresectable and/or Metastatic Breast Cancer Subjects Previously Treated With Trastuzumab and Taxane",
+    "slug": "her2-positive-unresectable-and-or-metastatic-breast-cancer-subjects-previously-treated-with-trastuzumab-and-taxane"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05424835",
+      "title": "A Trial of SHR-A1811versus Pyrotinib in Combination With Capecitabine in HER2-Positive, Unresectable and/or Metastatic Breast Cancer Subjects Previously Treated With Trastuzumab and Taxane",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05424835",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42385760",
+        "title": "Trastuzumab rezetecan versus pyrotinib plus capecitabine for patients with HER2-positive metastatic breast cancer (HORIZON-Breast01): interim analysis of a multicentre, open-label, randomised, controlled, phase 3 trial.",
+        "pubdate": "2026 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42385760/"
+      },
+      {
+        "pmid": "39224773",
+        "title": "Case report: outcome of anlotinib treatment in breast cancer patient with brain metastases.",
+        "pubdate": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39224773/"
+      },
+      {
+        "pmid": "38175627",
+        "title": "Brain Radiotherapy With Pyrotinib and Capecitabine in Patients With ERBB2-Positive Advanced Breast Cancer and Brain Metastases: A Nonrandomized Phase 2 Trial.",
+        "pubdate": "2024 Mar 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38175627/"
+      },
+      {
+        "pmid": "36915823",
+        "title": "The efficacy and safety of using pyrotinib combined with capecitabine as neoadjuvant therapy in elderly patients with HER2-positive breast cancer: a single-arm prospective clinical trial.",
+        "pubdate": "2023 Feb 28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36915823/"
+      },
+      {
+        "pmid": "36575513",
+        "title": "Neoadjuvant pyrotinib, trastuzumab, and docetaxel for HER2-positive breast cancer (PHEDRA): a double-blind, randomized phase 3 trial.",
+        "pubdate": "2022 Dec 27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36575513/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "FLOXURIDINE",
+        "chembl_id": "CHEMBL917",
+        "reason": "same target: Thymidylate synthase"
+      },
+      {
+        "name": "PEMETREXED DISODIUM",
+        "chembl_id": "CHEMBL2360464",
+        "reason": "same target: Thymidylate synthase"
+      },
+      {
+        "name": "FLUOROURACIL",
+        "chembl_id": "CHEMBL185",
+        "reason": "same target: Thymidylate synthase"
+      },
+      {
+        "name": "RALTITREXED",
+        "chembl_id": "CHEMBL225071",
+        "reason": "same target: Thymidylate synthase"
+      },
+      {
+        "name": "OSI-7904",
+        "chembl_id": "CHEMBL169896",
+        "reason": "same target: Thymidylate synthase"
+      },
+      {
+        "name": "NOLATREXED",
+        "chembl_id": "CHEMBL320775",
+        "reason": "same target: Thymidylate synthase"
+      },
+      {
+        "name": "DOXIFLURIDINE",
+        "chembl_id": "CHEMBL1130",
+        "reason": "same target: Thymidylate synthase"
+      },
+      {
+        "name": "TEGAFUR",
+        "chembl_id": "CHEMBL20883",
+        "reason": "same target: Thymidylate synthase"
+      },
+      {
+        "name": "PEMETREXED",
+        "chembl_id": "CHEMBL225072",
+        "reason": "same target: Thymidylate synthase"
+      },
+      {
+        "name": "PEMETREXED MONOHYDRATE",
+        "chembl_id": "CHEMBL5315053",
+        "reason": "same target: Thymidylate synthase"
+      }
+    ]
+  }
+}

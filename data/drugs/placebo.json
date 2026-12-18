@@ -1,11 +1,14 @@
 {
   "drug_name": "Placebo",
   "slug": "placebo",
-  "enriched_at": "2026-12-16T02:55:19Z",
+  "enriched_at": "2026-12-18T13:48:41Z",
   "source_trial_ids": [
+    "NCT02428218",
     "NCT03767244",
     "NCT03817502",
+    "NCT03887455",
     "NCT04498117",
+    "NCT04637282",
     "NCT04842617",
     "NCT04849728",
     "NCT04895241",
@@ -20,18 +23,21 @@
     "NCT05431179",
     "NCT05500222",
     "NCT05531565",
+    "NCT05649748",
     "NCT05653349",
+    "NCT05672576",
     "NCT05677451",
     "NCT05692180",
     "NCT05702034",
     "NCT05757869",
     "NCT05778188",
+    "NCT05824065",
     "NCT06125951",
     "NCT06132893",
     "NCT06200207",
-    "NCT06206733",
     "NCT06239311",
     "NCT06245408",
+    "NCT06284265",
     "NCT06297603",
     "NCT06309966",
     "NCT06339008",
@@ -39,18 +45,20 @@
     "NCT06413433",
     "NCT06447597",
     "NCT06468228",
+    "NCT06481891",
     "NCT06516952",
     "NCT06516965",
-    "NCT06559306",
     "NCT06568367",
     "NCT06582485",
     "NCT06588855",
+    "NCT06660394",
     "NCT06660992",
     "NCT06664619",
+    "NCT06679140",
     "NCT06685757",
+    "NCT06701331",
     "NCT06719141",
     "NCT06735079",
-    "NCT06767527",
     "NCT06775379",
     "NCT06783114",
     "NCT06813911",
@@ -67,10 +75,13 @@
     "NCT07010471",
     "NCT07016750",
     "NCT07029711",
+    "NCT07113262",
     "NCT07139535",
+    "NCT07192263",
     "NCT07193459",
     "NCT07237568",
     "NCT07246889",
+    "NCT07249632",
     "NCT07251309",
     "NCT07265284",
     "NCT07279194",
@@ -81,7 +92,9 @@
     "NCT07392125",
     "NCT07435428",
     "NCT07500506",
+    "NCT07505004",
     "NCT07555392",
+    "NCT07576868",
     "NCT07669454",
     "NCT07669467",
     "NCT07678931",
@@ -123,12 +136,6 @@
       "ticker": "AMGN",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000318154&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "AskGene Pharma, Inc.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=AskGene%20Pharma%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "AstraZeneca",
@@ -209,6 +216,18 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Dexa%20Medica%20Group&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "EMS",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=EMS&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Eisai Inc.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Eisai%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Eli Lilly and Company",
       "ticker": null,
       "market_cap_display": null,
@@ -239,6 +258,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Guangdong%20Raynovent%20Biotech%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "HK inno.N Corporation",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=HK%20inno.N%20Corporation&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Haisco Pharmaceutical Group Co., Ltd.",
       "ticker": null,
       "market_cap_display": null,
@@ -257,6 +282,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Hoffmann-La%20Roche&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "Hyundai Bioscience Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Hyundai%20Bioscience%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Incyte Corporation",
       "ticker": "INCY",
       "market_cap_display": null,
@@ -273,6 +304,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Innovent%20Biopharmaceutical%20Technology%20%28Hangzhou%29%20Co.%2C%20LTD.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Insmed Incorporated",
+      "ticker": "INSM",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001104506&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Inventiva Pharma",
@@ -305,6 +342,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001711279&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "Lexicon Pharmaceuticals",
+      "ticker": "LXRX",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001062822&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Longboard Pharmaceuticals",
       "ticker": null,
       "market_cap_display": null,
@@ -327,6 +370,12 @@
       "ticker": "MDGL",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001157601&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Materia Medica Holding",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Materia%20Medica%20Holding&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Natureceuticals Sdn Bhd",
@@ -365,6 +414,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "Polaryx Therapeutics, Inc.",
+      "ticker": "PLYX",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002075320&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Praxis Precision Medicines",
       "ticker": "PRAX",
       "market_cap_display": null,
@@ -375,6 +430,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=ReAlta%20Life%20Sciences%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "RemeGen Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=RemeGen%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Sanofi",
@@ -423,6 +484,12 @@
       "ticker": "MANE",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001827635&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Viatris Innovation GmbH",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Viatris%20Innovation%20GmbH&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Waterstone Pharmaceutical (Wuhan) Co., LTD.",
@@ -485,6 +552,13 @@
   },
   "source_trials": [
     {
+      "nct_id": "NCT02428218",
+      "title": "Placebo-Controlled Study of the Efficacy and Safety of BG00012 in Pediatric Subjects With Relapsing-Remitting Multiple Sclerosis (RRMS)",
+      "status": "WITHDRAWN",
+      "url": "https://clinicaltrials.gov/study/NCT02428218",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT03767244",
       "title": "A Study of Apalutamide in Participants With High-Risk, Localized or Locally Advanced Prostate Cancer Who Are Candidates for Radical Prostatectomy",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -499,10 +573,24 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT03887455",
+      "title": "A Study to Confirm Safety and Efficacy of Lecanemab in Participants With Early Alzheimer's Disease",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT03887455",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT04498117",
       "title": "Oregovomab Plus Chemo in Newly Diagnosed Patients With Advanced Epithelial Ovarian Cancer Following Optimal Debulking Surgery",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT04498117",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT04637282",
+      "title": "Safety, Tolerability, and Efficacy of PLX-200 in Patients With CLN3",
+      "status": "WITHDRAWN",
+      "url": "https://clinicaltrials.gov/study/NCT04637282",
       "has_results": false
     },
     {
@@ -604,10 +692,24 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT05649748",
+      "title": "An Extension Study of Treprostinil Palmitil Inhalation Powder (TPIP) for Pulmonary Arterial Hypertension (PAH)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05649748",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT05653349",
       "title": "Study of Ianalumab Versus Placebo in Addition to First-line Corticosteroids in Primary Immune Thrombocytopenia (ITP)",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05653349",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT05672576",
+      "title": "A Research Study to Evaluate the Efficacy and Safety of Cenerimod in Subjects Suffering From Systemic Lupus Erythematosus",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05672576",
       "has_results": false
     },
     {
@@ -646,6 +748,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT05824065",
+      "title": "Efficacy and Safety of OMA102 in the Treatment of Female Pattern Hair Loss",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05824065",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06125951",
       "title": "Effect of 10 mg Xanamem on Dementia Due to Alzheimer's Disease",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -667,13 +776,6 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT06206733",
-      "title": "ASKB589 in Combination With CAPOX and PD-1 Inhibitor in Patients With Advanced or Metastatic GC/GEJ Adenocarcinoma",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06206733",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT06239311",
       "title": "Efficacy and Safety of Methotrexate Versus Placebo in Adults With Atopic Dermatitis.",
       "status": "RECRUITING",
@@ -688,9 +790,16 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT06284265",
+      "title": "Clinical Trial of the Efficacy and Safety of Raphamin in Prevention of Recurrences of Chronic Bacterial Cystitis",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06284265",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06297603",
       "title": "Effect of Retatrutide Compared With Placebo in Participants With Type 2 Diabetes and Moderate or Severe Renal Impairment, With Inadequate Glycemic Control on Basal Insulin, With or Without Metformin and/or SGLT2 Inhibitor (TRANSCEND-T2D-3)",
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "url": "https://clinicaltrials.gov/study/NCT06297603",
       "has_results": false
     },
@@ -737,6 +846,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT06481891",
+      "title": "A Study to Evaluate the Efficacy and Safety of Sotagliflozin in Symptomatic Obstructive and Non-obstructive Hypertrophic Cardiomyopathy",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06481891",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06516952",
       "title": "A Study to Evaluate the Efficacy and Safety Study of Povorcitinib in Participants With Prurigo Nodularis (STOP-PN1)",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -748,13 +864,6 @@
       "title": "A Study to Evaluate the Efficacy and Safety Study of Povorcitinib in Participants With Prurigo Nodularis (STOP-PN2)",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06516965",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT06559306",
-      "title": "Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06559306",
       "has_results": false
     },
     {
@@ -779,6 +888,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT06660394",
+      "title": "A Phase 3, Placebo-Controlled Study to Investigate LP352 in Children and Adults With Dravet Syndrome (DS)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06660394",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06660992",
       "title": "A Study to Assess the Efficacy and Safety of HSK31858 in Participants With Non-Cystic Fibrosis Bronchiectasis",
       "status": "RECRUITING",
@@ -793,10 +909,24 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT06679140",
+      "title": "A Study to Learn About a Study Medicine Called Ibuzatrelvir in Adult and Adolescent Patients With COVID-19 Who Are Not Hospitalized But Are at Risk For Severe Disease",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06679140",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06685757",
       "title": "A Study to Learn More About the Effects and Safety of Felzartamab Infusions in Adults With Kidney Transplants Who Have Antibody-Mediated Rejection (AMR)",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06685757",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06701331",
+      "title": "Safety and Efficacy of Upadacitinib in Combination With Topical Corticosteroids in Children From 2 to Less Than 12 Years of Age in Japan With Moderate to Severe Atopic Dermatitis",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06701331",
       "has_results": false
     },
     {
@@ -811,13 +941,6 @@
       "title": "A Study to Evaluate the Efficacy and Safety of REL-1017 As Adjunctive Treatment of Major Depressive Disorder (MDD)",
       "status": "WITHDRAWN",
       "url": "https://clinicaltrials.gov/study/NCT06735079",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT06767527",
-      "title": "AK112 or Placebo Plus Nab-Paclitaxel as First-line Treatment in Inoperable Locally Advanced/ Metastatic Triple-negative Breast Cancer",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06767527",
       "has_results": false
     },
     {
@@ -933,10 +1056,24 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT07113262",
+      "title": "A Clinical Study to Evaluate the Efficacy and Safety of IBI311 in Subjects With Inactive Thyroid Eye Disease",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07113262",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT07139535",
       "title": "A Study of RAY1225 in Participants With Type 2 Diabetes Not Controlled With Diet and Exercise Alone",
       "status": "NOT_YET_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT07139535",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT07192263",
+      "title": "Study to Evaluate the Efficacy and Safety of IN-B00009 Injection in Adults With Obesity or Overweight Without Diabetes Mellitus",
+      "status": "NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07192263",
       "has_results": false
     },
     {
@@ -958,6 +1095,13 @@
       "title": "Study of AHB-137 in Participants With Chronic Hepatitis B (CHB) Treated With Nucleos(t)Ide Analogues (NAs)(AUSHINE)",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT07246889",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT07249632",
+      "title": "A Study of Telitacicept in Patients With Ocular Myasthenia Gravis (OMG)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07249632",
       "has_results": false
     },
     {
@@ -1031,10 +1175,24 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT07505004",
+      "title": "Randomized Clinical Trial Evaluating the Efficacy and Safety of Vormatrigine in Adults With Focal Seizures",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07505004",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT07555392",
       "title": "A Seamless Phase II/III, Observer-blind, to Evaluate Immunogenicity and Safety of Chikungunya Virus Vaccine in Healthy Subjects 12-65Years of Age.",
       "status": "RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT07555392",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT07576868",
+      "title": "A Study of CP-COV03 Compared With Placebo in Participants With Dengue (Part 1) and Dengue-like Illness (Part 2)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07576868",
       "has_results": false
     },
     {
@@ -1070,34 +1228,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43191520",
-        "title": "Milrinone and Oxygenation in Congenital Diaphragmatic Hernia: A Randomized Clinical Trial.",
-        "pubdate": "2026 Dec 1",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43191520/"
+        "pmid": "43208690",
+        "title": "Randomized Placebo-Controlled Trial of Flibanserin for Men Receiving Androgen-Deprivation Therapy for Prostate Cancer.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208690/"
       },
       {
-        "pmid": "43190795",
-        "title": "Comparative efficacy of pharmacological add-on agents in resistant hypertension including aldosterone synthase inhibitors: a Bayesian network meta-analysis.",
-        "pubdate": "2026 Dec 15",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43190795/"
-      },
-      {
-        "pmid": "43190641",
-        "title": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.",
-        "pubdate": "2026 Dec 15",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43190641/"
-      },
-      {
-        "pmid": "43189810",
-        "title": "Dupilumab efficacy on exacerbations and lung function by cough and sputum score: pooled results from the phase 3 BOREAS and NOTUS trials.",
-        "pubdate": "2026 Nov",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43189810/"
-      },
-      {
-        "pmid": "43189788",
-        "title": "Sibeprenlimab and the four-hit cascade: a narrative review of the first approved APRIL inhibitor in IgA nephropathy.",
+        "pmid": "43208462",
+        "title": "Effects of Endoscopically Guided Glottic Dexmedetomidine Instillation on Postoperative Sore Throat Following Rigid Bronchoscopy: A Two-Center, Randomized Controlled Trial.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43189788/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208462/"
+      },
+      {
+        "pmid": "43207938",
+        "title": "Dietary supplementation with French maritime pine bark extract Pycnogenol is associated with reduced sodium sensitivity of the erythrocyte glycocalyx: a pre-post study.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207938/"
+      },
+      {
+        "pmid": "43207832",
+        "title": "Multimodal analgesia with esketamine and erector spinae plane block for chronic post-surgical pain after thoracoscopic lobectomy: a randomized clinical trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207832/"
+      },
+      {
+        "pmid": "43207504",
+        "title": "Efficacy and safety of cannabidiol in rheumatoid arthritis patients: A randomized placebo-controlled clinical trial.",
+        "pubdate": "2026 Dec 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207504/"
       }
     ]
   },

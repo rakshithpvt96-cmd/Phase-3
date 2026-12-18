@@ -1,23 +1,23 @@
 {
   "drug_name": "capecitabine",
   "slug": "capecitabine",
-  "enriched_at": "2026-12-16T02:51:56Z",
+  "enriched_at": "2026-12-18T13:44:21Z",
   "source_trial_ids": [
-    "NCT06118333",
-    "NCT06206733"
+    "NCT06081959",
+    "NCT06118333"
   ],
   "sponsors": [
-    {
-      "name": "AskGene Pharma, Inc.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=AskGene%20Pharma%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
-    },
     {
       "name": "Sichuan Baili Pharmaceutical Co., Ltd.",
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sichuan%20Baili%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sichuan%20Kelun-Biotech%20Biopharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -62,23 +62,29 @@
   },
   "source_trials": [
     {
+      "nct_id": "NCT06081959",
+      "title": "Study of SKB264 for Locally Advanced, Recurrent or Metastatic HR+/HER2- Breast Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06081959",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06118333",
       "title": "A Study Comparing BL-B01D1 With Physician's Choice of Chemotherapy in Patients With Recurrent or Metastatic Nasopharyngeal Carcinoma(PANKU-NPC01)",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06118333",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT06206733",
-      "title": "ASKB589 in Combination With CAPOX and PD-1 Inhibitor in Patients With Advanced or Metastatic GC/GEJ Adenocarcinoma",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06206733",
       "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43203215",
+        "title": "Updated recommendations for management of cancer therapy-related dermatologic adverse events in Asian patients: A JASCC multidisciplinary consensus.",
+        "pubdate": "2026 Dec 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43203215/"
+      },
       {
         "pmid": "43189882",
         "title": "Comprehensive genomic profiling identifies an actionable ERBB2 p.Ser310Phe mutation leading to tucatinib, trastuzumab and capecitabine treatment in metastatic cervical cancer: a case report.",
@@ -102,12 +108,6 @@
         "title": "Neoadjuvant chemotherapy followed by surgery versus upfront surgery for mid-to-high rectal cancer with cT3a-bN0-1 (NESAR): study protocol for a multicentre, randomised, phase 3 trial.",
         "pubdate": "2026 Nov 13",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43025953/"
-      },
-      {
-        "pmid": "43019770",
-        "title": "Interpretable Prediction of Lymphopenia Following Neoadjuvant Chemoradiotherapy for rectal Cancer: An Analysis of the ARISTOTLE randomized phase 3 Trial.",
-        "pubdate": "2026 Oct 14",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43019770/"
       }
     ]
   },

@@ -1,8 +1,9 @@
 {
   "drug_name": "experimental vaccine",
   "slug": "experimental-vaccine",
-  "enriched_at": "2026-12-13T22:41:42Z",
+  "enriched_at": "2026-12-18T13:45:49Z",
   "source_trial_ids": [
+    "NCT07505836",
     "NCT07505888"
   ],
   "sponsors": [
@@ -49,6 +50,13 @@
   },
   "source_trials": [
     {
+      "nct_id": "NCT07505836",
+      "title": "Phase Ⅲ Trial of Group ACYW135 Meningococcal Conjugate Vaccine in Children Aged 12-23 Months",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07505836",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT07505888",
       "title": "Phase Ⅲ Trial of Group ACYW135 Meningococcal Conjugate Vaccine in Children Aged 2-6 Years",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -59,6 +67,12 @@
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43206427",
+        "title": "Nucleotide deletions in dengue virus 3' untranslated region compromises protein translation of live attenuated dengue vaccine strains.",
+        "pubdate": "2026 Sep 10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206427/"
+      },
       {
         "pmid": "43091896",
         "title": "Chronovaccinology: Molecular Clock Regulation of Vaccine Timing, Immunogenicity, and Durable Immune Memory.",
@@ -82,12 +96,6 @@
         "title": "ASSURed awareness campaign to address parental hesitancy and encourage childhood vaccine uptakE in Nigeria: a pilot randomised controlled trial.",
         "pubdate": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43054057/"
-      },
-      {
-        "pmid": "42968898",
-        "title": "A Secure IoT-Blockchain Framework for Vaccine Cold-Chain Monitoring With Predictive Analytics.",
-        "pubdate": "2026 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42968898/"
       }
     ]
   },

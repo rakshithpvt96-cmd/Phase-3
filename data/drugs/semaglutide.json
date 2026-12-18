@@ -1,30 +1,23 @@
 {
   "drug_name": "Semaglutide",
   "slug": "semaglutide",
-  "enriched_at": "2026-11-20T16:48:52Z",
+  "enriched_at": "2026-12-18T13:49:32Z",
   "source_trial_ids": [
-    "NCT06260722",
-    "NCT06778967",
+    "NCT06884293",
     "NCT07139548"
   ],
   "sponsors": [
-    {
-      "name": "Eli Lilly and Company",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Eli%20Lilly%20and%20Company&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Gan & Lee Pharmaceuticals.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Gan%20%26%20Lee%20Pharmaceuticals.&type=10-K&dateb=&owner=include&count=40"
-    },
     {
       "name": "Guangdong Raynovent Biotech Co., Ltd",
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Guangdong%20Raynovent%20Biotech%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Innovent Biologics (Suzhou) Co. Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Innovent%20Biologics%20%28Suzhou%29%20Co.%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -49,38 +42,30 @@
   "fda_label": {
     "has_label": true,
     "source": "openFDA",
-    "mechanism_of_action": "12.1 Mechanism of Action Semaglutide is a GLP-1 analogue with 94% sequence homology to human GLP-1. Semaglutide acts as a GLP-1 receptor agonist that selectively binds to and activates the GLP-1 receptor, the target for native GLP-1. GLP-1 is a physiological hormone that has multiple actions on glucose, mediated by the GLP-1 receptors. The principal mechanism of protraction resulting in the long half-life of semaglutide is albumin binding, which results in decreased renal clearance and protection from metabolic degradation. Furthermore, semaglutide is stabilized against degradation by the DPP-4 enzyme. Semaglutide reduces blood glucose through a mechanism where it stimulates insulin secretion and lowers glucagon secretion, both in a glucose-dependent manner. Thus, when blood glucose is high, insulin secretion is stimulated and glucagon secretion is inhibited. The mechanism of blood glucose lowering also involves a minor delay in gastric emptying in the early postprandial phase.",
-    "pharmacokinetics": "12.3 Pharmacokinetics Semaglutide estimated mean steady-state concentration was 6.7 nmol/L and 14.6 nmol/L following once daily oral administration of 7 mg and 14 mg of RYBELSUS, respectively, in patients with type 2 diabetes mellitus. Semaglutide exposures increased in a dose-proportional manner. Steady-state exposure was achieved following 4 to 5 weeks of semaglutide tablets oral administration. Absorption RYBELSUS and OZEMPIC tablets are co-formulated with SNAC which facilitates the absorption of semaglutide after oral administration. The absorption of semaglutide predominantly occurs in the stomach. Semaglutide estimated absolute bioavailability was approximately: • 0.4% to 1% after oral administration of 3 mg, 7 mg and 14 mg of RYBELSUS. • 1% to 2% after oral administration of 1.5 mg, 4 mg and 9 mg of OZEMPIC tablets. Semaglutide maximum concentration was reached approximately 1-hour after oral administration of semaglutide tablets. Effect of Semaglutide Tablet Formulations : There were no clinically significant differences observed in the mean steady state AUC 0-24h,SS and C max,SS between the 3 mg, 7 mg and 14 mg doses of RYBELSUS and the 1.5 mg, 4 mg and 9 mg doses of OZEMPIC tablets, respectively, in a clinical study conducted in healthy subjects. Effect of Volume and Timing of Water Consumption : Single oral doses of semaglutide tablets were administered with 50 mL or 240 mL of water after an 8-hour overnight fast and a continued fast of 4 hours post-dose in healthy subjects. Semaglutide absorption (i.e., area under the curve (AUC) and peak concentrations (C max ) were higher following dosing with 50 mL water compared to that of 240 mL water. For 10 days, healthy subjects received semaglutide tablets once daily doses orally with 50 mL or 120 mL of water under fasting conditions with post-dose fasting period of 15, 30, 60 or 120 minutes. In this study, semaglutide absorption (i.e., AUC and C max ) was higher after a longer post-dose fasting period. There were no clinically significant differences in semaglutide absorption with administration of 50 mL or 120 mL of water. Distribution Semaglutide absolute volume of distribution is approximately 8 L in patients with type 2 diabetes. Semaglutide is >99% bound to plasma albumin. Elimination Semaglutide elimination half-life is approximately one week with an absolute clearance of approximately 0.04 L/hour in patients with type 2 diabetes. Semaglutide is present in the circulation for about five weeks after the last semaglutide tablet dose. Metabolism : The primary route of elimination for semaglutide is metabolism following proteolytic cleavage of the peptide backbone and sequential beta-oxidation of the fatty acid side chain. Excretion : The primary excretion routes of semaglutide-related material are via the urine and feces. Approximately 3% of the absorbed dose is excreted in the urine as intact semaglutide. Specific Populations No clinically significant differences in semaglutide pharmacokinetics were observed based on age (≥18 years old), sex, race (White, Asian or Black or African American), ethnicity, body weight (40 to 188 kg), upper GI disease (i.e., chronic gastritis and/or gastroesophageal reflux disease), hepatic impairment (i.e., mild, moderate, severe based on the Child-Pugh system) and renal impairment (i.e., mild, moderate, severe, end staged renal disease). Drug Interaction Studies Clinical Studies and Model-Informed Approaches : The delay of gastric emptying with semaglutide may influence the absorption of concomitantly administered oral drugs. Trials were conducted to study the potential effect of semaglutide on the absorption of oral drugs taken with semaglutide administered orally at steady-state exposure. Levothyroxine : Total thyroxine (i.e., adjusted for endogenous levels) AUC was increased by 33% following administration of a single dose of levothyroxine 600 mcg concomitantly administered with semaglutide tablets. Maximum exposure (C max ) was unchanged. Other Drugs : No clinically significant differences in semaglutide pharmacokinetics were observed when used concomitantly with omeprazole. No clinically significant differences in the pharmacokinetics of the following drugs were observed when used concomitantly with semaglutide: lisinopril, S-warfarin, R-warfarin, metformin, digoxin, ethinyl estradiol, levonorgestrel, furosemide or rosuvastatin. In Vitro Studies : Semaglutide has very low potential to inhibit or induce CYP enzymes, and to inhibit drug transporters.",
-    "indications_and_usage": "1 INDICATIONS AND USAGE RYBELSUS and OZEMPIC tablets are indicated: • as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. • to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction or non-fatal stroke) in adults with type 2 diabetes mellitus who are at high risk for these events. RYBELSUS and OZEMPIC tablets are glucagon-like peptide-1 (GLP-1) receptor agonists indicated: • as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) • to reduce the risk of major adverse cardiovascular events (cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke) in adults with type 2 diabetes mellitus who are at high risk for these events. ( 1 )",
-    "boxed_warning": "WARNING: RISK OF THYROID C-CELL TUMORS • In rodents, semaglutide causes dose-dependent and treatment-duration-dependent thyroid C-cell tumors at clinically relevant exposures. It is unknown whether RYBELSUS and OZEMPIC tablets cause thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans as human relevance of semaglutide-induced rodent thyroid C-cell tumors has not been determined [see Warnings and Precautions ( 5.1 ), Nonclinical Toxicology ( 13.1 )] . • RYBELSUS and OZEMPIC tablets are contraindicated in patients with a personal or family history of MTC or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2) [see Contraindications ( 4 )] . Counsel patients regarding the potential risk for MTC with the use of RYBELSUS or OZEMPIC tablets and inform them of symptoms of thyroid tumors (e.g., a mass in the neck, dysphagia, dyspnea, persistent hoarseness). Routine monitoring of serum calcitonin or using thyroid ultrasound is of uncertain value for early detection of MTC in patients treated with RYBELSUS or OZEMPIC tablets [see Contraindications ( 4 ), Warnings and Precautions ( 5.1 )]. WARNING: RISK OF THYROID C-CELL TUMORS See full prescribing information for complete boxed warning. • In rodents, semaglutide causes thyroid C-cell tumors. It is unknown whether RYBELSUS and OZEMPIC tablets cause thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans as the human relevance of semaglutide-induced rodent thyroid C-cell tumors has not been determined ( 5.1 , 13.1 ). • RYBELSUS and OZEMPIC tablets are contraindicated in patients with a personal or family history of MTC or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2). Counsel patients regarding the potential risk of MTC and symptoms of thyroid tumors ( 4 , 5.1 ).",
+    "mechanism_of_action": "12.1 Mechanism of Action Semaglutide is a GLP-1 analogue with 94% sequence homology to human GLP-1. Semaglutide acts as a GLP-1 receptor agonist that selectively binds to and activates the GLP-1 receptor, the target for native GLP-1. GLP-1 is a physiological hormone that has multiple actions on glucose, mediated by the GLP-1 receptors. The principal mechanism of protraction resulting in the long half-life of semaglutide is albumin binding, which results in decreased renal clearance and protection from metabolic degradation. Furthermore, semaglutide is stabilized against degradation by the DPP-4 enzyme. Semaglutide reduces blood glucose through a mechanism where it stimulates insulin secretion and lowers glucagon secretion, both in a glucose-dependent manner. Thus, when blood glucose is high, insulin secretion is stimulated, and glucagon secretion is inhibited. The mechanism of blood glucose lowering also involves a minor delay in gastric emptying in the early postprandial phase. The mechanism of kidney-related risk reduction has not been established.",
+    "pharmacokinetics": "12.3 Pharmacokinetics Absorption Absolute bioavailability of semaglutide is 89%. Maximum concentration of semaglutide is reached 1 to 3 days post dose. Similar exposure is achieved with subcutaneous administration of semaglutide in the abdomen, thigh, or upper arm. In patients with type 2 diabetes, semaglutide exposure increases in a dose-proportional manner for once-weekly doses of 0.5 mg, 1 mg and 2 mg. Steady-state exposure is achieved following 4 to 5 weeks of once-weekly administration. In patients with type 2 diabetes, the mean population-PK estimated steady-state concentrations following once-weekly subcutaneous administration of 0.5 mg and 1 mg semaglutide were approximately 65 ng/mL and 123 ng/mL, respectively. In the trial comparing semaglutide 1 mg and 2 mg, the mean steady state concentrations were 111.1 ng/mL and 222.1 ng/mL, respectively. Distribution The mean apparent volume of distribution of semaglutide following subcutaneous administration in patients with type 2 diabetes is approximately 12.5 L. Semaglutide is extensively bound to plasma albumin (>99%). Elimination The apparent clearance of semaglutide in patients with type 2 diabetes is approximately 0.05 L/h. With an elimination half-life of approximately 1 week, semaglutide will be present in the circulation for about 5 weeks after the last dose. Metabolism The primary route of elimination for semaglutide is metabolism following proteolytic cleavage of the peptide backbone and sequential beta-oxidation of the fatty acid sidechain. Excretion The primary excretion routes of semaglutide-related material are via the urine and feces. Approximately 3% of the dose is excreted in the urine as intact semaglutide. Specific Populations Based on a population pharmacokinetic analysis, age, sex, race, and ethnicity, and renal impairment do not have a clinically meaningful effect on the pharmacokinetics of semaglutide. The exposure of semaglutide decreases with an increase in body weight. However, semaglutide doses of 0.5 mg and 1 mg provide adequate systemic exposure over the body weight range of 40 to 198 kg evaluated in the clinical trials. The effects of intrinsic factors on the pharmacokinetics of semaglutide are shown in Figure 3 . Figure 3. Impact of Intrinsic Factors on Semaglutide Exposure Semaglutide exposure (C avg ) relative to reference subject profile: non-Hispanic/non-Latino, White, female below 65 years, body weight 85 kg, with normal renal function. Population PK model also included maintenance dose and injection site as covariates. Body weight test categories (55 and 127 kg) represent the 5% and 95% percentiles in the dataset. Abbreviations: C avg : average semaglutide concentration. CI: Confidence interval. Patients with Renal impairment - Renal impairment does not impact the pharmacokinetics of semaglutide in a clinically relevant manner. This was shown in a study with a single dose of 0.5 mg semaglutide in patients with different degrees of renal impairment (mild, moderate, severe, or kidney failure) compared with subjects with normal renal function. This was also shown for subjects with both type 2 diabetes and renal impairment based on data from clinical studies ( Figure 3 ). Patients with Hepatic impairment - Hepatic impairment does not have any impact on the exposure of semaglutide. The pharmacokinetics of semaglutide were evaluated in patients with different degrees of hepatic impairment (mild, moderate, severe) compared with subjects with normal hepatic function in a study with a single-dose of 0.5 mg semaglutide. Pediatric Patients - Semaglutide has not been studied in pediatric patients. Drug Interaction Studies In vitro studies have shown very low potential for semaglutide to inhibit or induce CYP enzymes, and to inhibit drug transporters. The delay of gastric emptying with semaglutide may influence the absorption of concomitantly administered oral medicinal products [see Drug Interactions ( 7.2 )] . The potential effect of semaglutide on the absorption of co-administered oral medications was studied in trials at semaglutide 1 mg steady-state exposure. No clinically relevant drug-drug interaction with semaglutide ( Figure 4 ) was observed based on the evaluated medications; therefore, no dose adjustment is required when co-administered with semaglutide. In a separate study, no apparent effect on the rate of gastric emptying was observed with semaglutide 2.4 mg. Figure 4. Impact of Semaglutide on the Exposure of Coadministered Oral Medications Relative exposure in terms of AUC and C max for each medication when given with semaglutide compared to without semaglutide. Metformin and oral contraceptive drug (ethinylestradiol/levonorgestrel) were assessed at steady state. Warfarin (S-warfarin/R-warfarin), digoxin and atorvastatin were assessed after a single dose. Abbreviations: AUC: area under the curve. C max : maximum concentration. CI: confidence interval. figure_3 Figure 4. Impact of Semaglutid",
+    "indications_and_usage": "1 INDICATIONS AND USAGE OZEMPIC is indicated: • as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. • to reduce the risk of major adverse cardiovascular events (cardiovascular death, non-fatal myocardial infarction or non-fatal stroke) in adults with type 2 diabetes mellitus and established cardiovascular disease. • to reduce the risk of sustained eGFR decline, end-stage kidney disease, and cardiovascular death in adults with type 2 diabetes mellitus and chronic kidney disease. OZEMPIC is a glucagon-like peptide 1 (GLP-1) receptor agonist indicated: • as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) • to reduce the risk of major adverse cardiovascular events in adults with type 2 diabetes mellitus and established cardiovascular disease. ( 1 ) • to reduce the risk of sustained eGFR decline, end-stage kidney disease and cardiovascular death in adults with type 2 diabetes mellitus and chronic kidney disease. ( 1 )",
+    "boxed_warning": "WARNING: RISK OF THYROID C-CELL TUMORS • In rodents, semaglutide causes dose-dependent and treatment-duration-dependent thyroid C-cell tumors at clinically relevant exposures. It is unknown whether OZEMPIC causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans as human relevance of semaglutide-induced rodent thyroid C-cell tumors has not been determined [see Warnings and Precautions ( 5.1 ), Nonclinical Toxicology ( 13.1 )] . • OZEMPIC is contraindicated in patients with a personal or family history of MTC or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2) [see Contraindications ( 4 )] . Counsel patients regarding the potential risk for MTC with the use of OZEMPIC and inform them of symptoms of thyroid tumors (e.g., a mass in the neck, dysphagia, dyspnea, persistent hoarseness). Routine monitoring of serum calcitonin or using thyroid ultrasound is of uncertain value for early detection of MTC in patients treated with OZEMPIC [see Contraindications ( 4 ), Warnings and Precautions ( 5.1 )] . WARNING: RISK OF THYROID C-CELL TUMORS See full prescribing information for complete boxed warning. • In rodents, semaglutide causes thyroid C-cell tumors. It is unknown whether OZEMPIC causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans as the human relevance of semaglutide-induced rodent thyroid C-cell tumors has not been determined ( 5.1 , 13.1 ). • OZEMPIC is contraindicated in patients with a personal or family history of MTC or in patients with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2). Counsel patients regarding the potential risk of MTC and symptoms of thyroid tumors ( 4 , 5.1 ).",
     "openfda_brand_names": [
-      "OZEMPIC",
-      "RYBELSUS"
+      "Ozempic"
     ],
     "openfda_generic_names": [
-      "ORAL SEMAGLUTIDE"
+      "SEMAGLUTIDE"
     ],
     "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Diabetes Mellitus, Type 2",
-    "slug": "diabetes-mellitus-type-2"
+    "raw": "T2DM",
+    "slug": "t2dm"
   },
   "source_trials": [
     {
-      "nct_id": "NCT06260722",
-      "title": "Effect of Retatrutide Compared With Semaglutide in Adult Participants With Type 2 Diabetes and Inadequate Glycemic Control With Metformin With or Without SGLT2 Inhibitor (TRANSCEND-T2D-2)",
+      "nct_id": "NCT06884293",
+      "title": "A Study Comparing IBI362 vs Semaglutide in Chinese Overweight or Obese Adults With Metabolic Dysfunction-associated Fatty Liver Disease （MAFLD）",
       "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06260722",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT06778967",
-      "title": "A Phase III Clinical Study to Evaluate the Efficacy and Safety of GZR18 Injection in Adult Type 2 Diabetes Mellitus",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT06778967",
+      "url": "https://clinicaltrials.gov/study/NCT06884293",
       "has_results": false
     },
     {
@@ -95,40 +80,56 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43058048",
-        "title": "Effects of a Prebiotic Functional Soda on Gastrointestinal Symptoms in Adults Receiving GLP-1-Based Therapy for Weight Management: A Randomized Controlled Pilot Trial.",
-        "pubdate": "2026 Nov 19",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43058048/"
+        "pmid": "43201893",
+        "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43201893/"
       },
       {
-        "pmid": "43057751",
-        "title": "The metabolic paradigm shift in gastroenterology and hepatology: Clinical applications of incretin-based co-agonists.",
-        "pubdate": "2026 Sep",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43057751/"
+        "pmid": "43197738",
+        "title": "Semaglutide improves cardiovascular outcome compared to placebo: a systematic review, meta-analysis, and meta-regression.",
+        "pubdate": "2026 Dec 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43197738/"
       },
       {
-        "pmid": "43057742",
-        "title": "Metabolic dysfunction associated fatty liver disease (MAFLD), metabolic dysfunction associated steatotic liver disease (MASLD), metabolic associated steatohepatitis (MASH) and obesity.",
-        "pubdate": "2026 Sep",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43057742/"
+        "pmid": "43179998",
+        "title": "Biased agonism and receptor trafficking in incretin-based therapeutics: From molecular mechanisms to clinical translation.",
+        "pubdate": "2026 Dec 12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179998/"
       },
       {
-        "pmid": "43054852",
-        "title": "The Growing Role of Glucagon-Like Peptide-1 Receptor Agonists in Neuropsychiatry.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43054852/"
+        "pmid": "43167782",
+        "title": "Repurposed therapeutics in alzheimer's disease: a comparative analysis of generic and patent-protected agents (2016-2025).",
+        "pubdate": "2026 Sep 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167782/"
       },
       {
-        "pmid": "43050287",
-        "title": "Semaglutide Effect on Kidney, Cardiovascular, and Mortality Outcomes in Racial and Ethnic Groups: FLOW Trial Post Hoc Analyses.",
-        "pubdate": "2026 Nov 18",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43050287/"
+        "pmid": "43156193",
+        "title": "The Use of Orforglipron Versus Oral Semaglutide 25 mg for Glycaemic Control and Weight Loss in Adults With Type 2 Diabetes and Overweight or Obesity: An Indirect Treatment Comparison.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43156193/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Metformin",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Celltrion"
+      },
+      {
+        "name": "Alogliptin",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Celltrion"
+      },
+      {
+        "name": "empagliflozin",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Celltrion"
+      }
+    ]
   }
 }

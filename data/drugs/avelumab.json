@@ -1,16 +1,16 @@
 {
   "drug_name": "Avelumab",
   "slug": "avelumab",
-  "enriched_at": "2026-11-11T14:58:41Z",
+  "enriched_at": "2026-12-18T13:43:22Z",
   "source_trial_ids": [
-    "NCT03815643"
+    "NCT05059522"
   ],
   "sponsors": [
     {
-      "name": "EMD Serono Research & Development Institute, Inc.",
-      "ticker": null,
+      "name": "Pfizer",
+      "ticker": "PFE",
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=EMD%20Serono%20Research%20%26%20Development%20Institute%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -44,15 +44,15 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Solid Tumors",
-    "slug": "solid-tumors"
+    "raw": "Advanced Malignancies",
+    "slug": "advanced-malignancies"
   },
   "source_trials": [
     {
-      "nct_id": "NCT03815643",
-      "title": "Avelumab Program Rollover Study",
+      "nct_id": "NCT05059522",
+      "title": "Continued Access Study for Participants Deriving Benefit in Pfizer-Sponsored Avelumab Parent Studies That Are Closing",
       "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT03815643",
+      "url": "https://clinicaltrials.gov/study/NCT05059522",
       "has_results": false
     }
   ],
@@ -60,9 +60,27 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43186206",
+        "title": "In Silico Machine Learning Phase III Clinical Trial of Avelumab Plus Axitinib Versus Sunitinib in RCC.",
+        "pubdate": "2026 Oct-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43186206/"
+      },
+      {
+        "pmid": "43009859",
+        "title": "Geometry based gene-expression signatures detect cancer treatment responders in clinical trials.",
+        "pubdate": "2026 Nov 10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43009859/"
+      },
+      {
+        "pmid": "43009462",
+        "title": "Spatial transcriptomics tumor microenvironment determinants of tyrosine kinase inhibitor response in renal cell carcinoma: results from a phase 2 clinical trial.",
+        "pubdate": "2026 Nov 10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43009462/"
+      },
+      {
         "pmid": "42842181",
         "title": "Retifanlimab Versus Avelumab for the Treatment of Metastatic Merkel Cell Carcinoma: A Matching-Adjusted Indirect Comparison Analysis.",
-        "pubdate": "2026 Oct 7",
+        "pubdate": "2026 Dec",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42842181/"
       },
       {
@@ -70,24 +88,6 @@
         "title": "Avoidance of cardiac toxicity during the application of immune checkpoint inhibitors: a safety systematic review combining network meta-analysis and pharmacovigilance study.",
         "pubdate": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42740907/"
-      },
-      {
-        "pmid": "42429125",
-        "title": "Real-World Use of Avelumab First-Line Maintenance for Locally Advanced or Metastatic Urothelial Carcinoma in Japan: Treatment Patterns, Effectiveness, and Safety.",
-        "pubdate": "2026 Jul",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42429125/"
-      },
-      {
-        "pmid": "42330318",
-        "title": "Phase I Study of Oncolytic Virus VV1 as Monotherapy or in Combination with Avelumab in Patients with Relapsed Refractory Solid Tumors.",
-        "pubdate": "2026 Aug 1",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42330318/"
-      },
-      {
-        "pmid": "42288434",
-        "title": "First-line Therapy for Metastatic Renal Cell Carcinoma: An Updated Network Meta-analysis using Final Follow-up Data.",
-        "pubdate": "2026 Jun 13",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42288434/"
       }
     ]
   },

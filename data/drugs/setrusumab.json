@@ -1,0 +1,108 @@
+{
+  "drug_name": "setrusumab",
+  "slug": "setrusumab",
+  "enriched_at": "2026-12-18T13:49:41Z",
+  "source_trial_ids": [
+    "NCT06636071"
+  ],
+  "sponsors": [
+    {
+      "name": "Ultragenyx Pharmaceutical Inc",
+      "ticker": "RARE",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001515673&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2217655",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4297918",
+    "target_chembl_id": "CHEMBL3580487",
+    "target_name": "Sclerostin",
+    "mechanism_of_action_chembl": "Sclerostin inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=setrusumab+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=setrusumab+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=setrusumab+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Osteogenesis Imperfecta",
+    "slug": "osteogenesis-imperfecta"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06636071",
+      "title": "Setrusumab in Pediatric Japanese Subjects With Osteogenesis Imperfecta",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06636071",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "39012717",
+        "title": "Setrusumab for the treatment of osteogenesis imperfecta: 12-month results from the phase 2b asteroid study.",
+        "pubdate": "2024 Sep 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39012717/"
+      },
+      {
+        "pmid": "38472351",
+        "title": "Current and Developing Pharmacologic Agents for Improving Skeletal Health in Adults with Osteogenesis Imperfecta.",
+        "pubdate": "2024 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38472351/"
+      },
+      {
+        "pmid": "28370407",
+        "title": "BPS804 Anti-Sclerostin Antibody in Adults With Moderate Osteogenesis Imperfecta: Results of a Randomized Phase 2a Trial.",
+        "pubdate": "2017 Jul",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28370407/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "ROMOSOZUMAB",
+        "chembl_id": "CHEMBL2107874",
+        "reason": "same target: Sclerostin"
+      },
+      {
+        "name": "BLOSOZUMAB",
+        "chembl_id": "CHEMBL1742993",
+        "reason": "same target: Sclerostin"
+      },
+      {
+        "name": "AMG-167",
+        "chembl_id": "CHEMBL2109571",
+        "reason": "same target: Sclerostin"
+      },
+      {
+        "name": "ANTI-SCLEROSTIN",
+        "chembl_id": "CHEMBL2109572",
+        "reason": "same target: Sclerostin"
+      }
+    ]
+  }
+}

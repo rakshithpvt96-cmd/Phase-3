@@ -1,0 +1,93 @@
+{
+  "drug_name": "ibuzatrelvir",
+  "slug": "ibuzatrelvir",
+  "enriched_at": "2026-12-18T13:46:50Z",
+  "source_trial_ids": [
+    "NCT06679140"
+  ],
+  "sponsors": [
+    {
+      "name": "Pfizer",
+      "ticker": "PFE",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 163362000,
+    "iupac_name": "methyl N-[(2S)-1-[(2S,4R)-2-[[(1S)-1-cyano-2-[(3S)-2-oxopyrrolidin-3-yl]ethyl]carbamoyl]-4-(trifluoromethyl)pyrrolidin-1-yl]-3,3-dimethyl-1-oxobutan-2-yl]carbamate",
+    "molecular_formula": "C21H30F3N5O5",
+    "molecular_weight": "489.5",
+    "canonical_smiles": null,
+    "inchikey": "WGNWEPPRWQKSKI-AIEDFZFUSA-N",
+    "rxnorm": {
+      "rxcui": "2698791",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL5591580",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=ibuzatrelvir+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=ibuzatrelvir+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=ibuzatrelvir+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "COVID-19 SARS-CoV-2 Infection",
+    "slug": "covid-19-sars-cov-2-infection"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06679140",
+      "title": "A Study to Learn About a Study Medicine Called Ibuzatrelvir in Adult and Adolescent Patients With COVID-19 Who Are Not Hospitalized But Are at Risk For Severe Disease",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06679140",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "41710745",
+        "title": "Characterization of the Cross-Resistance of SARS-CoV‑2 Main Protease Inhibitors, Ibuzatrelvir, Ensitrelvir, and Nirmatrelvir.",
+        "pubdate": "2026 Feb 13",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41710745/"
+      },
+      {
+        "pmid": "41621598",
+        "title": "Analysis of ibuzatrelvir's activity against SARS-CoV-2 circulating variants and in vitro resistance mutations.",
+        "pubdate": "2026 Apr",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41621598/"
+      },
+      {
+        "pmid": "39486089",
+        "title": "Virologic Response and Safety of Ibuzatrelvir, A Novel SARS-CoV-2 Antiviral, in Adults With COVID-19.",
+        "pubdate": "2025 Mar 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39486089/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

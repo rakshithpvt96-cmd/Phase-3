@@ -1,0 +1,99 @@
+{
+  "drug_name": "Gardasil as three dose regimen",
+  "slug": "gardasil-as-three-dose-regimen",
+  "enriched_at": "2026-12-18T13:46:18Z",
+  "source_trial_ids": [
+    "NCT06281119"
+  ],
+  "sponsors": [
+    {
+      "name": "Serum Institute of India Pvt. Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Serum%20Institute%20of%20India%20Pvt.%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "659877",
+      "generic_name": "Gardasil",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1231533",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Gardasil%20as%20three%20dose%20regimen+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Gardasil%20as%20three%20dose%20regimen+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Gardasil%20as%20three%20dose%20regimen+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Human Papillomavirus Infection",
+    "slug": "human-papillomavirus-infection"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06281119",
+      "title": "Clinical Study to Evaluate SIIPL qHPV Vaccine (CERVAVAC®) in Women Living With HIV Aged 15-25 Years",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06281119",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "41932289",
+        "title": "Immunogenicity and safety of a quadrivalent recombinant human papillomavirus vaccine (type 6/11/16/18) (Hansenula polymorpha): A randomized controlled phase 2 non-inferiority clinical trial.",
+        "pubdate": "2026 Apr 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41932289/"
+      },
+      {
+        "pmid": "40432121",
+        "title": "Safety, Tolerability, and Immunogenicity of a Recombinant Nonavalent Human Papillomavirus Vaccine (Escherichia coli) in Healthy Chinese Women Aged 18-45 Years: A Phase 1 Clinical Trial.",
+        "pubdate": "2025 May 13",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40432121/"
+      },
+      {
+        "pmid": "36113531",
+        "title": "Immunogenicity and safety of one-dose human papillomavirus vaccine compared with two or three doses in Tanzanian girls (DoRIS): an open-label, randomised, non-inferiority trial.",
+        "pubdate": "2022 Oct",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36113531/"
+      },
+      {
+        "pmid": "31155600",
+        "title": "Safety and Immunogenicity of the Quadrivalent HPV Vaccine in Japanese Boys: a Phase 3, Open-Label Study.",
+        "pubdate": "2019 Sep 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31155600/"
+      },
+      {
+        "pmid": "29474934",
+        "title": "Design and statistical considerations for studies evaluating the efficacy of a single dose of the human papillomavirus (HPV) vaccine.",
+        "pubdate": "2018 May",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29474934/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

@@ -1,9 +1,9 @@
 {
   "drug_name": "IBI362",
   "slug": "ibi362",
-  "enriched_at": "2026-10-29T14:40:39Z",
+  "enriched_at": "2026-12-18T13:46:43Z",
   "source_trial_ids": [
-    "NCT07469800"
+    "NCT06884293"
   ],
   "sponsors": [
     {
@@ -51,16 +51,28 @@
   },
   "source_trials": [
     {
-      "nct_id": "NCT07469800",
-      "title": "Efficacy and Safety of IBI362 in Hypertensive Patients With Overweight/Obesity",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT07469800",
+      "nct_id": "NCT06884293",
+      "title": "A Study Comparing IBI362 vs Semaglutide in Chinese Overweight or Obese Adults With Metabolic Dysfunction-associated Fatty Liver Disease （MAFLD）",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06884293",
       "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43057751",
+        "title": "The metabolic paradigm shift in gastroenterology and hepatology: Clinical applications of incretin-based co-agonists.",
+        "pubdate": "2026 Sep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43057751/"
+      },
+      {
+        "pmid": "43027901",
+        "title": "From Oxyntomodulin to Retatrutide: A Translational Review of Metabolic Polyagonism.",
+        "pubdate": "2026 Oct 28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43027901/"
+      },
       {
         "pmid": "42860310",
         "title": "The Power of Two: Harnessing Dual Glucagon and Incretin Signaling for Treatment of Obesity and Metabolic Dysfunction-Associated Steatohepatitis-A Narrative Review with a Translational Focus.",
@@ -78,18 +90,6 @@
         "title": "Treatment With 9-mg Mazdutide for Weight Reduction in Chinese Adults With Obesity: The GLORY-2 Randomized Clinical Trial.",
         "pubdate": "2026 Aug 4",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42251595/"
-      },
-      {
-        "pmid": "41407859",
-        "title": "Mazdutide versus placebo in Chinese adults with type 2 diabetes.",
-        "pubdate": "2026 Apr",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41407859/"
-      },
-      {
-        "pmid": "41260459",
-        "title": "Mazdutide versus Semaglutide for the treatment of type 2 diabetes and obesity: Rationale, design and baseline data of DREAMS-3 phase 3 trial.",
-        "pubdate": "2026 Jan",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41260459/"
       }
     ]
   },

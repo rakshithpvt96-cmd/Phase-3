@@ -1,11 +1,18 @@
 {
   "drug_name": "Atezolizumab",
   "slug": "atezolizumab",
-  "enriched_at": "2026-12-16T18:26:57Z",
+  "enriched_at": "2026-12-18T13:43:15Z",
   "source_trial_ids": [
-    "NCT04770896"
+    "NCT04770896",
+    "NCT06109272"
   ],
   "sponsors": [
+    {
+      "name": "AbbVie",
+      "ticker": "ABBV",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Hoffmann-La Roche",
       "ticker": null,
@@ -53,6 +60,13 @@
       "title": "A Study of Atezolizumab With Lenvatinib or Sorafenib Versus Lenvatinib or Sorafenib Alone in Hepatocellular Carcinoma Previously Treated With Atezolizumab and Bevacizumab",
       "status": "COMPLETED",
       "url": "https://clinicaltrials.gov/study/NCT04770896",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06109272",
+      "title": "A Study to Assess the Dose, Adverse Events, and Change in Disease Activity of Livmoniplimab as an Intravenous (IV) Solution in Combination With Budigalimab as an IV Solution in Adult Participants With Hepatocellular Carcinoma (HCC)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06109272",
       "has_results": false
     }
   ],

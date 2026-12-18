@@ -1,9 +1,10 @@
 {
   "drug_name": "Keytruda®",
   "slug": "keytruda",
-  "enriched_at": "2026-11-20T17:42:03Z",
+  "enriched_at": "2026-12-18T13:47:12Z",
   "source_trial_ids": [
-    "NCT06754644"
+    "NCT06754644",
+    "NCT07162883"
   ],
   "sponsors": [
     {
@@ -54,40 +55,47 @@
       "status": "RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06754644",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT07162883",
+      "title": "Pharmacokinetic Study of QL2107 Versus Keytruda® for Adjuvant Therapy of Non-Small Cell Lung Cancer (NSCLC)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07162883",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43059839",
-        "title": "Deep Learning-Based Spatial Profiling Identifies MET-Associated Immune Exclusion and Therapeutic Vulnerability Underlying Racial Disparities in Head and Neck Cancer.",
-        "pubdate": "2026 Nov 10",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43059839/"
-      },
-      {
-        "pmid": "43051705",
-        "title": "French AFU Cancer Committee Guidelines - Update 2026-2028: Kidney cancer.",
-        "pubdate": "2026 Nov",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43051705/"
-      },
-      {
-        "pmid": "43020000",
-        "title": "Real-world use of pembrolizumab in early-stage triple-negative breast cancer: Data from the French Early Access Program.",
+        "pmid": "43198954",
+        "title": "[Recent Advances in Adjuvant Therapy for Renal Cell Carcinoma].",
         "pubdate": "2026 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43020000/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43198954/"
       },
       {
-        "pmid": "43018951",
-        "title": "Perioperative immunotherapy in muscle-invasive bladder cancer: a narrative review of neoadjuvant, adjuvant, and antibody-drug conjugate-based strategies.",
-        "pubdate": "2026 Oct",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43018951/"
+        "pmid": "43189882",
+        "title": "Comprehensive genomic profiling identifies an actionable ERBB2 p.Ser310Phe mutation leading to tucatinib, trastuzumab and capecitabine treatment in metastatic cervical cancer: a case report.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189882/"
       },
       {
-        "pmid": "43013837",
-        "title": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.",
-        "pubdate": "2026 Nov 11",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43013837/"
+        "pmid": "43173812",
+        "title": "From Molecular Actionability to Clinical Trial Access: Real-World Barriers to ATR Inhibitor Treatment in Precision Oncology.",
+        "pubdate": "2026 Nov 25",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173812/"
+      },
+      {
+        "pmid": "43172629",
+        "title": "First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies.",
+        "pubdate": "2026 Dec 11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43172629/"
+      },
+      {
+        "pmid": "43145215",
+        "title": "A kit formulated under good manufacturing practices (GMP) for preparing [(89)Zr]Zr-Bn-DFO-Pembrolizumab injection for human administration and associated preclinical imaging, biodistribution, dosimetry and toxicity studies.",
+        "pubdate": "2026 Sep 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43145215/"
       }
     ]
   },

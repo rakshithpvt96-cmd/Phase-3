@@ -1,0 +1,85 @@
+{
+  "drug_name": "Treprostinil Palmitil",
+  "slug": "treprostinil-palmitil",
+  "enriched_at": "2026-12-18T13:51:14Z",
+  "source_trial_ids": [
+    "NCT05649748"
+  ],
+  "sponsors": [
+    {
+      "name": "Insmed Incorporated",
+      "ticker": "INSM",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001104506&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 91617675,
+    "iupac_name": "hexadecyl 2-[[(1R,2R,3aS,9aS)-2-hydroxy-1-[(3S)-3-hydroxyoctyl]-2,3,3a,4,9,9a-hexahydro-1H-cyclopenta[g]naphthalen-5-yl]oxy]acetate",
+    "molecular_formula": "C39H66O5",
+    "molecular_weight": "614.9",
+    "canonical_smiles": null,
+    "inchikey": "XOKCXRVJBBLBSX-HDMCCQRMSA-N",
+    "rxnorm": {
+      "rxcui": "2686408",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4650232",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Treprostinil%20Palmitil+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Treprostinil%20Palmitil+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Treprostinil%20Palmitil+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Pulmonary Arterial Hypertension",
+    "slug": "pulmonary-arterial-hypertension"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05649748",
+      "title": "An Extension Study of Treprostinil Palmitil Inhalation Powder (TPIP) for Pulmonary Arterial Hypertension (PAH)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05649748",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Ralinepag",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: United Therapeutics"
+      },
+      {
+        "name": "Seralutinib",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Gossamer Bio USA, Inc."
+      }
+    ]
+  }
+}

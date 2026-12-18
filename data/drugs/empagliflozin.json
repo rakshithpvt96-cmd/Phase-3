@@ -1,11 +1,18 @@
 {
   "drug_name": "empagliflozin",
   "slug": "empagliflozin",
-  "enriched_at": "2026-11-20T17:13:52Z",
+  "enriched_at": "2026-12-18T13:45:37Z",
   "source_trial_ids": [
+    "NCT06531824",
     "NCT07093476"
   ],
   "sponsors": [
+    {
+      "name": "Boehringer Ingelheim",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Boehringer%20Ingelheim&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Celltrion",
       "ticker": null,
@@ -45,7 +52,7 @@
     "openfda_generic_names": [
       "EMPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5777b8a8-ada6-4950-8548-43a1de11f075",
     "note": null,
     "further_reading": null
   },
@@ -54,6 +61,13 @@
     "slug": "t2dm"
   },
   "source_trials": [
+    {
+      "nct_id": "NCT06531824",
+      "title": "EASi-KIDNEY™ (The Studies of Heart & Kidney Protection With BI 690517 in Combination With Empagliflozin)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06531824",
+      "has_results": false
+    },
     {
       "nct_id": "NCT07093476",
       "title": "Efficacy and Safety of Add-On Therapy With Empagliflozin in Patients With Type 2 Diabetes on a Background of Alogliptin and Metformin",
@@ -66,6 +80,24 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43151508",
+        "title": "Beyond the Average Patient: A Population-Focused Review of Sodium-Glucose Cotransporter 2 Inhibitors in Autosomal Dominant Polycystic Kidney Disease.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151508/"
+      },
+      {
+        "pmid": "43123573",
+        "title": "Empagliflozin After Aortic Valve Replacement: The EMPAVR Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43123573/"
+      },
+      {
+        "pmid": "43088988",
+        "title": "Effects of Empagliflozin on Oxidative Stress in Patients with Obstructive Sleep Apnea and Heart Failure: A Randomized Clinical Trial.",
+        "pubdate": "2026 Oct 22",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43088988/"
+      },
+      {
         "pmid": "43032907",
         "title": "Efficacy and safety of teneligliptin as add-on therapy in patients with type 2 diabetes treated with empagliflozin and metformin: A 24-week, randomized, double-blind, placebo-controlled phase 3 trial.",
         "pubdate": "2026 Nov 14",
@@ -76,24 +108,6 @@
         "title": "A roadmap for therapeutic innovation in paediatric chronic kidney disease.",
         "pubdate": "2026 Nov 12",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43020879/"
-      },
-      {
-        "pmid": "42998105",
-        "title": "EMAIL-HF: Can Digital Strategies Shorten the Path from Scientific Evidence to Clinical Practice in Heart Failure?",
-        "pubdate": "2026 Nov 7",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42998105/"
-      },
-      {
-        "pmid": "42986123",
-        "title": "Efficacy of empagliflozin in heart failure with preserved ejection fraction according to the presence of echocardiographic features of diastolic dysfunction in the EMPEROR-Preserved trial.",
-        "pubdate": "2026 Nov 5",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42986123/"
-      },
-      {
-        "pmid": "42959236",
-        "title": "Aldosterone synthase inhibition for treatment of people with chronic kidney disease.",
-        "pubdate": "2026 Oct",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42959236/"
       }
     ]
   },

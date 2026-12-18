@@ -1,11 +1,18 @@
 {
   "drug_name": "Tremelimumab",
   "slug": "tremelimumab",
-  "enriched_at": "2026-12-16T02:57:07Z",
+  "enriched_at": "2026-12-18T13:51:08Z",
   "source_trial_ids": [
-    "NCT05557838"
+    "NCT05557838",
+    "NCT06109272"
   ],
   "sponsors": [
+    {
+      "name": "AbbVie",
+      "ticker": "ABBV",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "AstraZeneca",
       "ticker": "AZN",
@@ -54,11 +61,24 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05557838",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT06109272",
+      "title": "A Study to Assess the Dose, Adverse Events, and Change in Disease Activity of Livmoniplimab as an Intravenous (IV) Solution in Combination With Budigalimab as an IV Solution in Adult Participants With Hepatocellular Carcinoma (HCC)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06109272",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43198954",
+        "title": "[Recent Advances in Adjuvant Therapy for Renal Cell Carcinoma].",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43198954/"
+      },
       {
         "pmid": "43173780",
         "title": "Immune Checkpoint Inhibitors in Microsatellite Stable Colorectal Cancer.",
@@ -82,12 +102,6 @@
         "title": "Brief Report: Patterns of Disease Progression With Durvalumab Versus Placebo After Concurrent Chemoradiotherapy for Limited-Stage SCLC in the Phase 3 ADRIATIC Trial.",
         "pubdate": "2026 Nov 3",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42971506/"
-      },
-      {
-        "pmid": "42929692",
-        "title": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.",
-        "pubdate": "2026 Dec 10",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42929692/"
       }
     ]
   },

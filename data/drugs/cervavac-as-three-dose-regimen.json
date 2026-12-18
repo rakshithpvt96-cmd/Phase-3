@@ -1,0 +1,68 @@
+{
+  "drug_name": "Cervavac as three dose regimen",
+  "slug": "cervavac-as-three-dose-regimen",
+  "enriched_at": "2026-12-18T13:44:51Z",
+  "source_trial_ids": [
+    "NCT06281119"
+  ],
+  "sponsors": [
+    {
+      "name": "Serum Institute of India Pvt. Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Serum%20Institute%20of%20India%20Pvt.%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "284796",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1231533",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Cervavac%20as%20three%20dose%20regimen+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Cervavac%20as%20three%20dose%20regimen+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Cervavac%20as%20three%20dose%20regimen+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Human Papillomavirus Infection",
+    "slug": "human-papillomavirus-infection"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06281119",
+      "title": "Clinical Study to Evaluate SIIPL qHPV Vaccine (CERVAVAC®) in Women Living With HIV Aged 15-25 Years",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06281119",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

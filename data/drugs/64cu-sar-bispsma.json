@@ -1,9 +1,9 @@
 {
   "drug_name": "64Cu-SAR-bisPSMA",
   "slug": "64cu-sar-bispsma",
-  "enriched_at": "2026-11-28T16:38:49Z",
+  "enriched_at": "2026-12-18T13:42:18Z",
   "source_trial_ids": [
-    "NCT06056830"
+    "NCT06970847"
   ],
   "sponsors": [
     {
@@ -49,10 +49,10 @@
   },
   "source_trials": [
     {
-      "nct_id": "NCT06056830",
-      "title": "Positron Emission Tomography Using 64Cu-SAR-bisPSMA in Participants With High-risk Prostate Cancer Prior to Radical Prostatectomy",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06056830",
+      "nct_id": "NCT06970847",
+      "title": "64Cu-SAR-bisPSMA Positron Emission Tomography: A Phase 3 Study of Participants With Biochemical Recurrence of Prostate Cancer",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06970847",
       "has_results": false
     }
   ],
@@ -78,6 +78,11 @@
         "name": "Abiraterone - Study",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: Han Xu, M.D., Ph.D., FAPCR, Sponsor-Investigator, IRB Chair"
+      },
+      {
+        "name": "68Ga-PSMA-11",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Telix Pharmaceuticals (Innovations) Pty Limited"
       }
     ]
   }

@@ -1,11 +1,19 @@
 {
   "drug_name": "Durvalumab",
   "slug": "durvalumab",
-  "enriched_at": "2026-12-16T02:53:19Z",
+  "enriched_at": "2026-12-18T13:45:29Z",
   "source_trial_ids": [
-    "NCT05557838"
+    "NCT05303532",
+    "NCT05557838",
+    "NCT06109272"
   ],
   "sponsors": [
+    {
+      "name": "AbbVie",
+      "ticker": "ABBV",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "AstraZeneca",
       "ticker": "AZN",
@@ -49,16 +57,42 @@
   },
   "source_trials": [
     {
+      "nct_id": "NCT05303532",
+      "title": "Roll Over StudY for Patients Who Have Completed a Previous Oncology Study With Durvalumab",
+      "status": "ENROLLING_BY_INVITATION",
+      "url": "https://clinicaltrials.gov/study/NCT05303532",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT05557838",
       "title": "Durvalumab Plus Tremelimumab as First-line Treatment in Chinese Patients With uHCC",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05557838",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06109272",
+      "title": "A Study to Assess the Dose, Adverse Events, and Change in Disease Activity of Livmoniplimab as an Intravenous (IV) Solution in Combination With Budigalimab as an IV Solution in Adult Participants With Hepatocellular Carcinoma (HCC)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06109272",
       "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43198954",
+        "title": "[Recent Advances in Adjuvant Therapy for Renal Cell Carcinoma].",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43198954/"
+      },
+      {
+        "pmid": "43192694",
+        "title": "Unexpected hCG elevation in a 66-year-old patient: artifact or reality?",
+        "pubdate": "2026 Dec 15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43192694/"
+      },
       {
         "pmid": "43173780",
         "title": "Immune Checkpoint Inhibitors in Microsatellite Stable Colorectal Cancer.",
@@ -76,18 +110,6 @@
         "title": "ctDNA predicts radiological response to immune checkpoint inhibition for patients with advanced oesophageal adenocarcinoma: a pilot interventional phase 2 study.",
         "pubdate": "2026 Aug 12",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43086353/"
-      },
-      {
-        "pmid": "43070857",
-        "title": "Multidisciplinary management of inoperable stage III nonsmall-cell lung cancer.",
-        "pubdate": "2027 Jan 1",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43070857/"
-      },
-      {
-        "pmid": "43063870",
-        "title": "Co-targeting VEGF and PD-(L)1 in gastrointestinal cancers: biology, clinical landscape, and therapeutic frontiers.",
-        "pubdate": "2026 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43063870/"
       }
     ]
   },

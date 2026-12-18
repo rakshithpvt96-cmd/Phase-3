@@ -1,0 +1,110 @@
+{
+  "drug_name": "30 mg/day vormatrogine for 12 weeks",
+  "slug": "30-mg-day-vormatrogine-for-12-weeks",
+  "enriched_at": "2026-12-18T13:42:03Z",
+  "source_trial_ids": [
+    "NCT07505004"
+  ],
+  "sponsors": [
+    {
+      "name": "Praxis Precision Medicines",
+      "ticker": "PRAX",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001689548&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "427652",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL5314922",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=30%20mg/day%20vormatrogine%20for%2012%20weeks+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=30%20mg/day%20vormatrogine%20for%2012%20weeks+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=30%20mg/day%20vormatrogine%20for%2012%20weeks+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Focal Epilepsy",
+    "slug": "focal-epilepsy"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07505004",
+      "title": "Randomized Clinical Trial Evaluating the Efficacy and Safety of Vormatrigine in Adults With Focal Seizures",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07505004",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43199700",
+        "title": "Efficacy of crocin supplementation on atherogenic indices and endothelial function in people with type 2 diabetes under metformin treatment: a randomized double-blind controlled clinical trial.",
+        "pubdate": "2026 Dec 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43199700/"
+      },
+      {
+        "pmid": "43152219",
+        "title": "Comparison of Clinical Outcomes and Quality of Life of Transcutaneous Tibial Nerve Stimulation and Anticholinergic Therapy in Patients With Multiple Sclerosis and Neurogenic Overactive Bladder: A Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43152219/"
+      },
+      {
+        "pmid": "42923238",
+        "title": "Usability of digital medicine systems in patients with schizophrenia or schizoaffective disorder.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42923238/"
+      },
+      {
+        "pmid": "42919408",
+        "title": "A randomized controlled double-blinded trial to assess the risk of gestational diabetes mellitus in non-anemic pregnant women who receive oral iron supplementation.",
+        "pubdate": "2026 Jul 28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42919408/"
+      },
+      {
+        "pmid": "42911655",
+        "title": "Sequential therapy with anlotinib and radioiodine for distant metastatic differentiated thyroid cancer: a phase II clinical trial.",
+        "pubdate": "2026 Nov 5",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42911655/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "BHV-7000",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Biohaven Therapeutics Ltd."
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Biohaven Therapeutics Ltd."
+      }
+    ]
+  }
+}

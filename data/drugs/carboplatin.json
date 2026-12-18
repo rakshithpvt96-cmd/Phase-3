@@ -1,13 +1,14 @@
 {
   "drug_name": "Carboplatin",
   "slug": "carboplatin",
-  "enriched_at": "2026-12-12T00:16:32Z",
+  "enriched_at": "2026-12-18T13:44:28Z",
   "source_trial_ids": [
     "NCT03981796",
     "NCT04129502",
     "NCT04498117",
     "NCT04634877",
     "NCT05116462",
+    "NCT05302284",
     "NCT05654454",
     "NCT06151574",
     "NCT06747338",
@@ -49,6 +50,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Qilu%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "RemeGen Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=RemeGen%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Shanghai JMT-Bio Inc.",
@@ -143,6 +150,13 @@
       "title": "Neoadjuvant and Adjuvant Therapy Studies of Sindilizumab in Resectable Lung Cancer",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05116462",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT05302284",
+      "title": "A Study of RC48-ADC Combined With Toripalimab For First-line Treatment of Urothelial Carcinoma",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05302284",
       "has_results": false
     },
     {

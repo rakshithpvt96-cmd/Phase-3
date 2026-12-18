@@ -1,0 +1,117 @@
+{
+  "drug_name": "Artrodar",
+  "slug": "artrodar",
+  "enriched_at": "2026-12-18T13:43:07Z",
+  "source_trial_ids": [
+    "NCT04318041"
+  ],
+  "sponsors": [
+    {
+      "name": "TRB Chemedica",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=TRB%20Chemedica&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 26248,
+    "iupac_name": "4,5-diacetyloxy-9,10-dioxoanthracene-2-carboxylic acid",
+    "molecular_formula": "C19H12O8",
+    "molecular_weight": "368.3",
+    "canonical_smiles": null,
+    "inchikey": "TYNLGDBUJLVSMA-UHFFFAOYSA-N",
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL41286",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": "Unknown"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Artrodar+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Artrodar+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Artrodar+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Knee Osteoarthritis",
+    "slug": "knee-osteoarthritis"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT04318041",
+      "title": "Evaluation of the Structural Modification Effect of Diacerein (Artrodar®) in Knee Osteoarthritic Patients",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT04318041",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42698930",
+        "title": "A Comparison of Clinical Outcomes Among Undenatured Collagen Type II, Glucosamine Sulfate, and Diacerein on Osteoarthritic Knee Treatment: A Randomized Clinical Trial.",
+        "pubdate": "2026 Jul-Sep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42698930/"
+      },
+      {
+        "pmid": "41770553",
+        "title": "Diacerein for Knee Osteoarthritis: A Randomized Clinical Trial.",
+        "pubdate": "2026 May 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41770553/"
+      },
+      {
+        "pmid": "41261710",
+        "title": "Risk factors for severe knee osteoarthritis and efficacy of diacerein in obese vietnamese patients: A randomized, single-blind, noncontrolled clinical trial.",
+        "pubdate": "2025 Oct 31",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41261710/"
+      },
+      {
+        "pmid": "40095377",
+        "title": "Safety of Anti-osteoarthritis Medications: A Systematic Literature Review of Post-marketing Surveillance Studies.",
+        "pubdate": "2025 Apr",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40095377/"
+      },
+      {
+        "pmid": "39434905",
+        "title": "Diacerein reduces inflammasome activation and SARS-CoV-2 virus replication: a proof-of-concept translational study.",
+        "pubdate": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39434905/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Mesenchymal Stem Cells",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Wuxi Cellular Biopharmaceutical Group Ltd."
+      },
+      {
+        "name": "Sodium Hyaluronate Injection",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Wuxi Cellular Biopharmaceutical Group Ltd."
+      },
+      {
+        "name": "JOINTSTEM",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: R-Bio"
+      }
+    ]
+  }
+}

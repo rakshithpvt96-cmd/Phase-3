@@ -1,0 +1,99 @@
+{
+  "drug_name": "anti-PD1",
+  "slug": "anti-pd1",
+  "enriched_at": "2026-12-18T13:42:52Z",
+  "source_trial_ids": [
+    "NCT05751928"
+  ],
+  "sponsors": [
+    {
+      "name": "Biocad",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Biocad&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2688570",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL5315001",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=anti-PD1+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=anti-PD1+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=anti-PD1+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Melanoma Stage III",
+    "slug": "melanoma-stage-iii"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05751928",
+      "title": "A Study of Neoadjuvant Therapy With BCD-217 (Nurulimab + Prolgolimab) in Patients With Resectable Stage III Skin Melanoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05751928",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43193568",
+        "title": "Evaluating the NFPp10a/NF5310 glioblastoma model as a faithful avatar for screening tumour microenvironment-targeted therapies.",
+        "pubdate": "2026 Sep 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193568/"
+      },
+      {
+        "pmid": "43111996",
+        "title": "The LDH4/LDH1 isoenzyme ratio is a prognostic and predictive biomarker that informs immunotherapy selection in metastatic melanoma.",
+        "pubdate": "2026 Nov 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111996/"
+      },
+      {
+        "pmid": "42922758",
+        "title": "Ex vivo human tumor slices more accurately predict patient responses to an oncolytic virus than in vivo mouse models.",
+        "pubdate": "2026 Sep 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42922758/"
+      },
+      {
+        "pmid": "42902674",
+        "title": "Risk Factors and Emerging Therapies for Immune Checkpoint Inhibitor-related Myocarditis: A Narrative Review.",
+        "pubdate": "2026 Aug 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42902674/"
+      },
+      {
+        "pmid": "42768041",
+        "title": "In vivo effect of anti-PD-1 on HIV-specific CD8+T-cells in men with HIV.",
+        "pubdate": "2026 Sep 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42768041/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

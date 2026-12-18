@@ -1,8 +1,9 @@
 {
   "drug_name": "Vehicle",
   "slug": "vehicle",
-  "enriched_at": "2026-11-21T15:25:15Z",
+  "enriched_at": "2026-12-18T13:51:35Z",
   "source_trial_ids": [
+    "NCT05456425",
     "NCT07173478",
     "NCT07578363"
   ],
@@ -12,6 +13,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Alcon%20Research&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Cloudbreak Therapeutics, LLC",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Cloudbreak%20Therapeutics%2C%20LLC&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Otsuka Pharmaceutical Co., Ltd.",
@@ -56,6 +63,13 @@
   },
   "source_trials": [
     {
+      "nct_id": "NCT05456425",
+      "title": "A Clinical Trial on Safety and Efficacy of CBT-001 in Patients With Pterygium",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05456425",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT07173478",
       "title": "A Phase 3 Trial to Demonstrate the Superiority of 1% OPA-15406 Foam to the Vehicle in Adult Patients With Atopic Dermatitis",
       "status": "NOT_YET_RECRUITING",
@@ -65,7 +79,7 @@
     {
       "nct_id": "NCT07578363",
       "title": "An Investigation of FID 123472 Ophthalmic Solution to Vehicle for the Reduction of Ocular Redness in Adults",
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT07578363",
       "has_results": false
     }
@@ -74,34 +88,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43058444",
-        "title": "Clinicoepidemiological profile and outcome of geriatric trauma in the emergency department of tertiary care centre - an ambispective observational study.",
-        "pubdate": "2026 Aug 6",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43058444/"
+        "pmid": "43206717",
+        "title": "Prehospital emergency medical services in Somalia: ambulance use, access barriers, and factors associated with ambulance arrival among emergency patients at a tertiary referral hospital in Mogadishu.",
+        "pubdate": "2026 Sep 29",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206717/"
       },
       {
-        "pmid": "43049345",
-        "title": "Topical Minoxidil for Female Pattern Hair Loss: Clinical Outcomes in Postmenopausal Women.",
-        "pubdate": "2026 Nov 19",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43049345/"
+        "pmid": "43203604",
+        "title": "Abstract Supplement: Clinical Manifestations.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43203604/"
       },
       {
-        "pmid": "43048825",
-        "title": "Emerging Nanocarrier-based Therapies and Advanced Formulating Approaches for Breast Cancer (BrCr): Insights Review into Clinical Trials and Patent Landscape.",
-        "pubdate": "2026 Nov 16",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43048825/"
+        "pmid": "43193447",
+        "title": "Safety of delgocitinib cream in adult patients with chronic hand eczema (CHE): pooled analysis of five phase 2b and phase 3 trials.",
+        "pubdate": "2026 Dec 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193447/"
       },
       {
-        "pmid": "43037917",
-        "title": "Nanoparticle therapeutics for infectious diseases integrating AI-guided design, crispr delivery, phage synergy, and immune modulation.",
-        "pubdate": "2026 Nov 16",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43037917/"
+        "pmid": "43193441",
+        "title": "Delgocitinib cream 20 mg/g for moderate to severe chronic hand eczema: outcomes over 16 weeks by prior systemic therapy exposure.",
+        "pubdate": "2026 Dec 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193441/"
       },
       {
-        "pmid": "43034781",
-        "title": "Acoltremon Ophthalmic Solution 0.003% for Symptom Reduction in Dry Eye Disease: Integrated Analysis of the COMET-1, COMET-2, and COMET-3 Studies.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43034781/"
+        "pmid": "43193436",
+        "title": "The DELTA TEEN phase 3 trial: systemic exposure and safety profile of delgocitinib cream in adolescents with moderate to severe chronic hand eczema.",
+        "pubdate": "2026 Dec 16",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193436/"
       }
     ]
   },

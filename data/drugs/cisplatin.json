@@ -1,12 +1,13 @@
 {
   "drug_name": "Cisplatin",
   "slug": "cisplatin",
-  "enriched_at": "2026-12-16T02:52:34Z",
+  "enriched_at": "2026-12-18T13:45:15Z",
   "source_trial_ids": [
     "NCT04129502",
     "NCT04634877",
     "NCT04658862",
     "NCT05116462",
+    "NCT05302284",
     "NCT06151574"
   ],
   "sponsors": [
@@ -33,6 +34,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Merck%20Sharp%20%26%20Dohme%20LLC&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "RemeGen Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=RemeGen%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Takeda",
@@ -108,6 +115,13 @@
       "title": "Neoadjuvant and Adjuvant Therapy Studies of Sindilizumab in Resectable Lung Cancer",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05116462",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT05302284",
+      "title": "A Study of RC48-ADC Combined With Toripalimab For First-line Treatment of Urothelial Carcinoma",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05302284",
       "has_results": false
     },
     {
