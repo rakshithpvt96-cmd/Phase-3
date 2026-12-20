@@ -1,7 +1,7 @@
 {
   "drug_name": "TQB3616 capsules, Letrozole, Anastrozole, Tamoxifen",
   "slug": "tqb3616-capsules-letrozole-anastrozole-tamoxifen",
-  "enriched_at": "2026-12-12T23:19:00Z",
+  "enriched_at": "2026-12-20T13:46:46Z",
   "source_trial_ids": [
     "NCT05780567"
   ],
@@ -23,7 +23,7 @@
   "mechanism": {
     "chembl_id": "CHEMBL1444",
     "target_chembl_id": "CHEMBL1978",
-    "target_name": "Aromatase",
+    "target_name": null,
     "mechanism_of_action_chembl": "Cytochrome P450 19A1 inhibitor"
   },
   "fda_label": {
@@ -67,27 +67,27 @@
       {
         "name": "TESTOLACTONE",
         "chembl_id": "CHEMBL1571",
-        "reason": "same target: Aromatase"
+        "reason": "same target: CHEMBL1978"
       },
       {
         "name": "ANASTROZOLE",
         "chembl_id": "CHEMBL1399",
-        "reason": "same target: Aromatase"
+        "reason": "same target: CHEMBL1978"
       },
       {
         "name": "EXEMESTANE",
         "chembl_id": "CHEMBL1200374",
-        "reason": "same target: Aromatase"
+        "reason": "same target: CHEMBL1978"
       },
       {
         "name": "AMINOGLUTETHIMIDE",
         "chembl_id": "CHEMBL488",
-        "reason": "same target: Aromatase"
+        "reason": "same target: CHEMBL1978"
       },
       {
         "name": "FADROZOLE HYDROCHLORIDE",
         "chembl_id": "CHEMBL468419",
-        "reason": "same target: Aromatase"
+        "reason": "same target: CHEMBL1978"
       }
     ]
   }
