@@ -1,7 +1,7 @@
 {
   "drug_name": "ICP-332 Placebo Tablets",
   "slug": "icp-332-placebo-tablets",
-  "enriched_at": "2026-12-12T23:44:38Z",
+  "enriched_at": "2026-12-20T14:06:45Z",
   "source_trial_ids": [
     "NCT06775860"
   ],
@@ -91,6 +91,16 @@
       },
       {
         "name": "Upadacitinib 30mg Dose",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AbbVie"
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AbbVie"
+      },
+      {
+        "name": "Upadacitinib",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: AbbVie"
       }
