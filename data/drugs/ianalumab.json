@@ -1,7 +1,7 @@
 {
   "drug_name": "Ianalumab",
   "slug": "ianalumab",
-  "enriched_at": "2026-12-12T23:05:09Z",
+  "enriched_at": "2026-12-20T13:12:59Z",
   "source_trial_ids": [
     "NCT05653349"
   ],
@@ -27,21 +27,21 @@
     "mechanism_of_action_chembl": "Tumor necrosis factor receptor superfamily member 13C binding agent"
   },
   "fda_label": {
-    "has_label": false,
-    "source": null,
-    "mechanism_of_action": null,
-    "pharmacokinetics": null,
-    "indications_and_usage": null,
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Ianalumab-bdux is a B lymphocyte activating factor receptor (BAFF-R) antagonist. It is an afucosylated fully human monoclonal antibody, belonging to the IgG1/κ isotype. Ianalumab-bdux depletes B cells via antibody-dependent cellular cytotoxicity (ADCC) and blocks BAFF-R-mediated signaling, which is involved in B cell activation and survival. B cells are implicated in the pathogenesis of severe Sjögren's disease, including infiltration of target organs and production of autoantibodies. BAFF, a cytokine that signals through BAFF-R, is detected at elevated levels in the serum and tissue of patients with severe Sjögren's disease and has been associated with the activation and survival of B cell clones.",
+    "pharmacokinetics": "12.3 Pharmacokinetics The pharmacokinetics (PK) of ianalumab-bdux have been studied in adult patients with Sjögren’s disease following administration of KHONDAYA. Absorption The absorption PK parameters are provided in Table 2. Table 2: Absorption PK Parameters of Ianalumab-bdux 1 Value derived from population PK analysis (median at Week 48) 2 Observed value PK Measure Typical value (standard error) Maximum concentration, C max 1 17 (0.1) µg/mL Area under the curve, AUC tau 1 234 (3.4) µg×day/mL Time to C max , T max 2 72 hours Bioavailability 1 46 (0.7) % Distribution and Elimination The estimated distribution and elimination parameters based on population PK analyses are summarized in Table 3. Metabolism : Ianalumab-bdux is a protein for which the expected metabolic pathway is degradation to small peptides and amino acids by ubiquitous proteolytic enzymes. Excretion : Ianalumab-bdux is expected to be eliminated by intracellular catabolism, following fluid-phase or receptor-mediated endocytosis. As intact immunoglobulins with large molecular size (~150 kDa) are not excreted via the kidneys, a minimal antibody quantity is expected to be excreted in the urine. Population pharmacokinetic analyses indicated that ianalumab-bdux clearance decreased over time and was predicted to approach its steady-state value by Week 62. Table 3: Distribution and Elimination PK parameters of Ianalumab-bdux 1 Estimated value from population PK model 2 Value derived from population PK analysis (median at Week 100) PK Measure Typical value (standard error) Central volume of distribution 1 3.9 (0.09) L Peripheral volume of distribution 1 2.46 (0.05) L Clearance (initial) 1 0.76 (0.02) L/day Clearance (steady-state) 1 0.45 (0.01) L/day Half-life, derived 2 10.6 (0.1) days Dose proportionality : The PK of ianalumab-bdux was dose proportional between 5 mg (1/60 times the recommended dose) and 300 mg following subcutaneous administration. Specific Populations Subgroup Analyses : Based on population PK analyses, no clinically significant effect of sex, age (range: 20-80 years), race (White (757/1047: 72%), Asian (144/1047: 14%), Black (42/1047: 4%), Other (104/1047: 10%)) or body weight (range: 38.5–141 kg) was observed on ianalumab-bdux pharmacokinetics. Patients with Renal Impairment : No renal impairment studies have been performed with KHONDAYA. Renal impairment is not expected to affect the pharmacokinetics of ianalumab-bdux. Patients with Hepatic Impairment : No hepatic impairment studies have been performed with KHONDAYA. Hepatic impairment is not expected to affect the pharmacokinetics of ianalumab-bdux.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE KHONDAYA ® is indicated for the treatment of severe Sjögren's disease in adults. KHONDAYA is a B lymphocyte activating factor receptor antagonist indicated for the treatment of severe Sjögren's disease in adults. ( 1 )",
     "boxed_warning": null,
-    "openfda_brand_names": [],
-    "openfda_generic_names": [],
-    "dailymed_url": null,
-    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
-    "further_reading": {
-      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Ianalumab+mechanism+of+action",
-      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Ianalumab+pharmacokinetics",
-      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Ianalumab+efficacy+phase+3"
-    }
+    "openfda_brand_names": [
+      "KHONDAYA"
+    ],
+    "openfda_generic_names": [
+      "IANALUMAB-BDUX"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b91656b2-3cbd-4b69-a716-80afd2095495",
+    "note": null,
+    "further_reading": null
   },
   "condition": {
     "raw": "Primary Immune Thrombocytopenia (ITP)",

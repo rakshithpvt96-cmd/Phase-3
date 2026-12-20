@@ -1,10 +1,9 @@
 {
   "drug_name": "PCV21",
   "slug": "pcv21",
-  "enriched_at": "2026-12-12T23:08:06Z",
+  "enriched_at": "2026-12-20T13:16:05Z",
   "source_trial_ids": [
-    "NCT06838000",
-    "NCT07284654"
+    "NCT06838000"
   ],
   "sponsors": [
     {
@@ -12,12 +11,6 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sanofi%20Pasteur%2C%20a%20Sanofi%20Company&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Vaxcyte, Inc.",
-      "ticker": "PCVX",
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001649094&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -51,8 +44,8 @@
     }
   },
   "condition": {
-    "raw": "Pneumococcal Disease",
-    "slug": "pneumococcal-disease"
+    "raw": "Pneumococcal Infections",
+    "slug": "pneumococcal-infections"
   },
   "source_trials": [
     {
@@ -60,13 +53,6 @@
       "title": "Study of the Safety and Immunogenicity of Catch-up Vaccination With a 21-valent Pneumococcal Conjugate Vaccine (PCV21) in Healthy Infants, Toddlers, Children, and Adolescents",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06838000",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT07284654",
-      "title": "Safety, Tolerability, and Immunogenicity of VAX-31 in Adults ≥50 Years With Immunobridging to Adults 18-49",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT07284654",
       "has_results": false
     }
   ],
