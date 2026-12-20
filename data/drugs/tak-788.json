@@ -1,7 +1,7 @@
 {
   "drug_name": "TAK-788",
   "slug": "tak-788",
-  "enriched_at": "2026-12-13T00:28:29Z",
+  "enriched_at": "2026-12-20T14:46:21Z",
   "source_trial_ids": [
     "NCT04129502"
   ],
@@ -100,6 +100,27 @@
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "eftilagimod alfa",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Immutep S.A.S."
+      },
+      {
+        "name": "carboplatin plus paclitaxel",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Immutep S.A.S."
+      },
+      {
+        "name": "cisplatin or carboplatin + pemetrexed",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Immutep S.A.S."
+      },
+      {
+        "name": "pembrolizumab (KEYTRUDA®)",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Immutep S.A.S."
+      }
+    ]
   }
 }
