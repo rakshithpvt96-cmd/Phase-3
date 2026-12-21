@@ -1,7 +1,7 @@
 {
   "drug_name": "Placebo",
   "slug": "placebo",
-  "enriched_at": "2026-12-18T13:48:41Z",
+  "enriched_at": "2026-12-21T16:48:05Z",
   "source_trial_ids": [
     "NCT02428218",
     "NCT03767244",
@@ -51,6 +51,7 @@
     "NCT06568367",
     "NCT06582485",
     "NCT06588855",
+    "NCT06641089",
     "NCT06660394",
     "NCT06660992",
     "NCT06664619",
@@ -72,6 +73,7 @@
     "NCT06962280",
     "NCT06972264",
     "NCT06994650",
+    "NCT07000136",
     "NCT07010471",
     "NCT07016750",
     "NCT07029711",
@@ -84,7 +86,6 @@
     "NCT07249632",
     "NCT07251309",
     "NCT07265284",
-    "NCT07279194",
     "NCT07285291",
     "NCT07300839",
     "NCT07363720",
@@ -93,7 +94,6 @@
     "NCT07435428",
     "NCT07500506",
     "NCT07505004",
-    "NCT07555392",
     "NCT07576868",
     "NCT07669454",
     "NCT07669467",
@@ -160,12 +160,6 @@
       "ticker": "AXSM",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001579428&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Bharat Biotech International Limited",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Bharat%20Biotech%20International%20Limited&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "BioNTech SE",
@@ -378,6 +372,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Materia%20Medica%20Holding&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "MoonLake Immunotherapeutics AG",
+      "ticker": "MLTX",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001821586&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Natureceuticals Sdn Bhd",
       "ticker": null,
       "market_cap_display": null,
@@ -547,8 +547,8 @@
     }
   },
   "condition": {
-    "raw": "Obesity & Overweight",
-    "slug": "obesity-overweight"
+    "raw": "Dementia Moderate",
+    "slug": "dementia-moderate"
   },
   "source_trials": [
     {
@@ -888,6 +888,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT06641089",
+      "title": "Evaluation of Sonelokimab in Patients With Active Psoriatic Arthritis and Anti-TNFα Inadequate Response",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06641089",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06660394",
       "title": "A Phase 3, Placebo-Controlled Study to Investigate LP352 in Children and Adults With Dravet Syndrome (DS)",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -1035,6 +1042,13 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT07000136",
+      "title": "A Phase III Study to Assess the Effect of AZD0780 on LDL-C in Patients With HeFH",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07000136",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT07010471",
       "title": "A Clinical Trial for Participants With DEE to Assess Efficacy, Safety, Tolerability, and PK of Relutrigine",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -1119,13 +1133,6 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT07279194",
-      "title": "Efficacy and Safety of HDM1005 in Chinese Obesity or Overweight Patients Without Diabetes",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT07279194",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT07285291",
       "title": "A Phase 3 Study of TS-172 in Hyperphosphatemia Patients on Hemodialysis With Phosphate Binders",
       "status": "RECRUITING",
@@ -1182,13 +1189,6 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT07555392",
-      "title": "A Seamless Phase II/III, Observer-blind, to Evaluate Immunogenicity and Safety of Chikungunya Virus Vaccine in Healthy Subjects 12-65Years of Age.",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT07555392",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT07576868",
       "title": "A Study of CP-COV03 Compared With Placebo in Participants With Dengue (Part 1) and Dengue-like Illness (Part 2)",
       "status": "RECRUITING",
@@ -1228,34 +1228,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43208690",
-        "title": "Randomized Placebo-Controlled Trial of Flibanserin for Men Receiving Androgen-Deprivation Therapy for Prostate Cancer.",
-        "pubdate": "2026 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43208690/"
+        "pmid": "43220046",
+        "title": "Catheter Ablation versus Sham Procedures for atrial fibrillation: A systematic review and meta-analysis of randomized controlled trials.",
+        "pubdate": "2026 Dec 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43220046/"
       },
       {
-        "pmid": "43208462",
-        "title": "Effects of Endoscopically Guided Glottic Dexmedetomidine Instillation on Postoperative Sore Throat Following Rigid Bronchoscopy: A Two-Center, Randomized Controlled Trial.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43208462/"
+        "pmid": "43219102",
+        "title": "Neutrophil/lymphocyte ratio as a peripheral inflammatory biomarker in bipolar depression.",
+        "pubdate": "2026 Dec 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219102/"
       },
       {
-        "pmid": "43207938",
-        "title": "Dietary supplementation with French maritime pine bark extract Pycnogenol is associated with reduced sodium sensitivity of the erythrocyte glycocalyx: a pre-post study.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43207938/"
+        "pmid": "43219001",
+        "title": "Survodutide in adults with obesity and metabolic dysfunction--associated steatotic liver disease: SYNCHRONIZE®-MASLD, a randomized, double-blind, placebo-controlled phase 3 trial.",
+        "pubdate": "2026 Dec 8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219001/"
       },
       {
-        "pmid": "43207832",
-        "title": "Multimodal analgesia with esketamine and erector spinae plane block for chronic post-surgical pain after thoracoscopic lobectomy: a randomized clinical trial.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43207832/"
+        "pmid": "43218483",
+        "title": "The effect of Bailing (Cordyceps sinesis) capsule in preventing recurrence of mycobacterium avium complex pulmonary disease: a protocol of multicenter, randomized, double-blind, placebo-controlled trial.",
+        "pubdate": "2026 Sep 29",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43218483/"
       },
       {
-        "pmid": "43207504",
-        "title": "Efficacy and safety of cannabidiol in rheumatoid arthritis patients: A randomized placebo-controlled clinical trial.",
-        "pubdate": "2026 Dec 17",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43207504/"
+        "pmid": "43216773",
+        "title": "Response to Wang et al., \"Comment on 'Treatment of androgenetic alopecia in transgender people receiving testosterone therapy with sublingual minoxidil: A randomized, double-blind, placebo-controlled clinical trial'\".",
+        "pubdate": "2026 Dec 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43216773/"
       }
     ]
   },

@@ -1,0 +1,99 @@
+{
+  "drug_name": "AZD0780",
+  "slug": "azd0780",
+  "enriched_at": "2026-12-21T16:43:30Z",
+  "source_trial_ids": [
+    "NCT07000136"
+  ],
+  "sponsors": [
+    {
+      "name": "AstraZeneca",
+      "ticker": "AZN",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 154653847,
+    "iupac_name": "1-[6-[[(1S,3S)-3-[[5-(difluoromethoxy)pyrimidin-2-yl]amino]cyclopentyl]amino]-3-pyridinyl]pyridin-2-one",
+    "molecular_formula": "C20H20F2N6O2",
+    "molecular_weight": "414.4",
+    "canonical_smiles": null,
+    "inchikey": "NCHUWRLOTSAFFN-KBPBESRZSA-N",
+    "rxnorm": {
+      "rxcui": "2744064",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": null,
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=AZD0780+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=AZD0780+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=AZD0780+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Heterozygous Familial Hypercholesterolaemia",
+    "slug": "heterozygous-familial-hypercholesterolaemia"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07000136",
+      "title": "A Phase III Study to Assess the Effect of AZD0780 on LDL-C in Patients With HeFH",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07000136",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43139999",
+        "title": "Effect of Hepatic or Renal Impairment on the Pharmacokinetics of Laroprovstat, a Small Molecule, Oral PCSK9 Inhibitor.",
+        "pubdate": "2026 Dec 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139999/"
+      },
+      {
+        "pmid": "43116178",
+        "title": "Updated evidence for oral PCSK9 inhibitors: a drug-specific, GRADE-assessed systematic review and meta-analysis of phase 3 enlicitide trials.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43116178/"
+      },
+      {
+        "pmid": "42837061",
+        "title": "Comparative efficacy and safety of orally administered PCSK9 inhibitors in patients with Hypercholesterolaemia: a dose-stratified systematic review and network meta-analysis.",
+        "pubdate": "2026 Oct 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42837061/"
+      },
+      {
+        "pmid": "42137960",
+        "title": "Laroprovstat, the First Oral Small-Molecule PCSK9 Inhibitor for the Treatment of Hypercholesterolemia: Results From a Randomized, Single-Blind, Placebo-Controlled Phase 1 Trial in Treatment-Naïve Patients.",
+        "pubdate": "2026 Jun 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42137960/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

@@ -1,6 +1,101 @@
 {
-  "generated_at": "2026-12-20T15:06:29Z",
-  "new_trial_count": 0,
-  "new_trials": [],
-  "removed_trial_ids": []
+  "generated_at": "2026-12-21T16:42:44Z",
+  "new_trial_count": 2,
+  "new_trials": [
+    {
+      "nct_id": "NCT06641089",
+      "title": "Evaluation of Sonelokimab in Patients With Active Psoriatic Arthritis and Anti-TNFα Inadequate Response",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "MoonLake Immunotherapeutics AG",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2027-01-04",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Arthritis, Psoriatic"
+      ],
+      "interventions": [
+        {
+          "name": "Sonelokimab",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG"
+        },
+        {
+          "name": "Risankizumab",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Sonelokimab",
+        "Placebo",
+        "Risankizumab"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06641089",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "MoonLake Immunotherapeutics AG",
+        "ticker": "MLTX",
+        "cik": "0001821586",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001821586&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-20T13:06:13Z"
+      }
+    },
+    {
+      "nct_id": "NCT07000136",
+      "title": "A Phase III Study to Assess the Effect of AZD0780 on LDL-C in Patients With HeFH",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "AstraZeneca",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2027-01-04",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Heterozygous Familial Hypercholesterolaemia"
+      ],
+      "interventions": [
+        {
+          "name": "AZD0780",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "AZD0780",
+        "Placebo"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07000136",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "AstraZeneca",
+        "ticker": "AZN",
+        "cik": "0000901832",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-16T02:50:55Z"
+      }
+    }
+  ],
+  "removed_trial_ids": [
+    "NCT05693142",
+    "NCT06750289"
+  ]
 }

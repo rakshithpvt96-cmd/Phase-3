@@ -1,16 +1,16 @@
 {
   "drug_name": "Risankizumab",
   "slug": "risankizumab",
-  "enriched_at": "2026-11-21T15:18:29Z",
+  "enriched_at": "2026-12-21T16:48:59Z",
   "source_trial_ids": [
-    "NCT06100744"
+    "NCT06641089"
   ],
   "sponsors": [
     {
-      "name": "AbbVie",
-      "ticker": "ABBV",
+      "name": "MoonLake Immunotherapeutics AG",
+      "ticker": "MLTX",
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001821586&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -44,21 +44,27 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Juvenile Psoriatic Arthritis",
-    "slug": "juvenile-psoriatic-arthritis"
+    "raw": "Arthritis, Psoriatic",
+    "slug": "arthritis-psoriatic"
   },
   "source_trials": [
     {
-      "nct_id": "NCT06100744",
-      "title": "A Study to Assess Adverse Events, Change in Disease Activity, and How the Drug Moves Through the Body in Children With Juvenile Psoriatic Arthritis (jPsA) Receiving Subcutaneously Injected Risankizumab or Adalimumab",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06100744",
+      "nct_id": "NCT06641089",
+      "title": "Evaluation of Sonelokimab in Patients With Active Psoriatic Arthritis and Anti-TNFα Inadequate Response",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06641089",
       "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43169918",
+        "title": "Three-year Real-World Outcomes of Risankizumab versus Other Biologics in Moderate-to-Severe Psoriasis: Quality of Life, Psychosocial Burden, Effectiveness, and Drug Survival in the German VALUE Cohort.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43169918/"
+      },
       {
         "pmid": "42983172",
         "title": "Efficacy and safety profile of advanced therapies in Crohn's disease: a systematic review and network meta-analysis.",
@@ -68,7 +74,7 @@
       {
         "pmid": "42908036",
         "title": "Efficacy and Safety of Risankizumab Among Patients With Ulcerative Colitis in East Asia: A Post Hoc Analysis of Two Randomized Clinical Trials.",
-        "pubdate": "2026 Oct 21",
+        "pubdate": "2026 Dec",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42908036/"
       },
       {
@@ -82,12 +88,6 @@
         "title": "Targeting IL-23p19 in Inflammatory Bowel Disease: The Road Ahead.",
         "pubdate": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42835383/"
-      },
-      {
-        "pmid": "42577288",
-        "title": "Dose Reduction of IL17 and IL23 Inhibitors in Psoriasis (BeNeBio study): An International, Pragmatic, Multicentre, Randomised, Controlled, Non-Inferiority Trial.",
-        "pubdate": "2026 Aug",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42577288/"
       }
     ]
   },

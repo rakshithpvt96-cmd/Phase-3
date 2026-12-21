@@ -1,9 +1,8 @@
 {
   "drug_name": "Retatrutide",
   "slug": "retatrutide",
-  "enriched_at": "2026-11-20T16:47:21Z",
+  "enriched_at": "2026-12-21T16:48:44Z",
   "source_trial_ids": [
-    "NCT06260722",
     "NCT06297603",
     "NCT06662383"
   ],
@@ -46,21 +45,14 @@
     }
   },
   "condition": {
-    "raw": "Diabetes Mellitus, Type 2",
-    "slug": "diabetes-mellitus-type-2"
+    "raw": "Type 2 Diabetes",
+    "slug": "type-2-diabetes"
   },
   "source_trials": [
     {
-      "nct_id": "NCT06260722",
-      "title": "Effect of Retatrutide Compared With Semaglutide in Adult Participants With Type 2 Diabetes and Inadequate Glycemic Control With Metformin With or Without SGLT2 Inhibitor (TRANSCEND-T2D-2)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06260722",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT06297603",
       "title": "Effect of Retatrutide Compared With Placebo in Participants With Type 2 Diabetes and Moderate or Severe Renal Impairment, With Inadequate Glycemic Control on Basal Insulin, With or Without Metformin and/or SGLT2 Inhibitor (TRANSCEND-T2D-3)",
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "url": "https://clinicaltrials.gov/study/NCT06297603",
       "has_results": false
     },
@@ -75,6 +67,12 @@
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43179998",
+        "title": "Biased agonism and receptor trafficking in incretin-based therapeutics: From molecular mechanisms to clinical translation.",
+        "pubdate": "2026 Dec 12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179998/"
+      },
       {
         "pmid": "43057751",
         "title": "The metabolic paradigm shift in gastroenterology and hepatology: Clinical applications of incretin-based co-agonists.",
@@ -98,12 +96,6 @@
         "title": "Future directions in obesity pharmacotherapy: Novel targets and pipeline therapies.",
         "pubdate": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42977350/"
-      },
-      {
-        "pmid": "42942810",
-        "title": "Retatrutide as a Unimolecular GIP/GLP-1/Glucagon Receptor Tri-Agonist: Molecular Design, Pharmaceutical Development and Critical Interpretation of Emerging Phase 3 Evidence.",
-        "pubdate": "2026 Oct 9",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42942810/"
       }
     ]
   },

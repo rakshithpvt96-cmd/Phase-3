@@ -1,7 +1,7 @@
 {
   "drug_name": "Sunitinib",
   "slug": "sunitinib",
-  "enriched_at": "2026-11-20T16:50:06Z",
+  "enriched_at": "2026-12-21T16:50:05Z",
   "source_trial_ids": [
     "NCT05477576"
   ],
@@ -45,7 +45,7 @@
     "openfda_generic_names": [
       "SUNITINIB MALATE"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9479e5f-914f-46ca-95c1-327c66457e47",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04d34bce-1296-d2b9-e063-6394a90a7018",
     "note": null,
     "further_reading": null
   },
@@ -66,6 +66,12 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43186206",
+        "title": "In Silico Machine Learning Phase III Clinical Trial of Avelumab Plus Axitinib Versus Sunitinib in RCC.",
+        "pubdate": "2026 Oct-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43186206/"
+      },
+      {
         "pmid": "43036976",
         "title": "Integrated evaluation of pharmacokinetics and pharmacogenomics of sunitinib and pazopanib in patients with metastatic renal carcinoma.",
         "pubdate": "2026 Nov 16",
@@ -78,22 +84,16 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/43009462/"
       },
       {
+        "pmid": "43204726",
+        "title": "",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43204726/"
+      },
+      {
         "pmid": "42886006",
         "title": "Target-Engagement Prediction From Molecular Structure, In Vitro and Animal Data: A Tutorial for Early Assessment of Clinical Drug Exposure and Therapeutic/Adverse Potential Using the ANDROMEDA and PLATO Software on the InSilicoTrials Platform.",
         "pubdate": "2026 Nov",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42886006/"
-      },
-      {
-        "pmid": "42848188",
-        "title": "Summary of Research: Health-Related Quality-of-Life Profile and Clinical Outcomes in First-Line Advanced Renal Cell Carcinoma: A Modeling Analysis Based on the CheckMate 9ER Study.",
-        "pubdate": "2026 Oct 8",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42848188/"
-      },
-      {
-        "pmid": "42848187",
-        "title": "Summary of Research: Two-Stage Estimation of Overall Survival in the Phase 3 CheckMate 9ER Trial, Adjusting for the Impact of Subsequent Therapy.",
-        "pubdate": "2026 Oct 8",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42848187/"
       }
     ]
   },
