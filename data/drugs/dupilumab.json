@@ -1,7 +1,7 @@
 {
   "drug_name": "Dupilumab",
   "slug": "dupilumab",
-  "enriched_at": "2026-11-22T15:10:08Z",
+  "enriched_at": "2026-12-22T15:32:40Z",
   "source_trial_ids": [
     "NCT02612454"
   ],
@@ -60,34 +60,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43064158",
-        "title": "Switching From Dupilumab to Upadacitinib in Moderate-to-Severe Atopic Dermatitis: 52-Week Safety and Efficacy Results From an Open-Label Extension of the Phase 3 Heads Up Study.",
-        "pubdate": "2026 Nov 20",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43064158/"
+        "pmid": "43211800",
+        "title": "Re: \"Dupilumab treatment improves linear growth and bone biomarkers in children with atopic dermatitis: Post hoc analysis of a phase 3 randomized, placebo-controlled clinical trial and an open-label extension study\".",
+        "pubdate": "2026 Dec 18",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211800/"
       },
       {
-        "pmid": "43024188",
-        "title": "Dupilumab Safety and Efficacy up to 3 Years in Children Aged 6 Months to 11 Years with Atopic Dermatitis: Results from a Phase III Open-Label Extension Study.",
-        "pubdate": "2026 Nov 13",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43024188/"
+        "pmid": "43189810",
+        "title": "Dupilumab efficacy on exacerbations and lung function by cough and sputum score: pooled results from the phase 3 BOREAS and NOTUS trials.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189810/"
       },
       {
-        "pmid": "43022000",
-        "title": "A progressive ODE model of seasonal allergic rhinitis: from core Th2 axis to 21-dimensional multi- pathway integration with seasonal dynamics and directional assessment.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43022000/"
+        "pmid": "43172336",
+        "title": "Letter to editor on \"Dupilumab treatment improves linear growth and bone biomarkers in children with atopic dermatitis: Post hoc analysis of a phase 3 randomized, placebo-controlled clinical trial and an open-label extension study\".",
+        "pubdate": "2026 Dec 11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43172336/"
       },
       {
-        "pmid": "42996603",
-        "title": "COPD: real-world evidence on single-inhaler triple therapy and the emergence of biologic therapy.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42996603/"
+        "pmid": "43087716",
+        "title": "Biologic Therapies in COPD: The Development Pipeline and the Unresolved Problem of Patient Selection.",
+        "pubdate": "2026 Oct 27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43087716/"
       },
       {
-        "pmid": "42980500",
-        "title": "Pharmacokinetics, efficacy and safety of dupilumab administered with prefilled pen devices in patients aged <12 years with atopic dermatitis.",
-        "pubdate": "2026 Nov 4",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42980500/"
+        "pmid": "43085467",
+        "title": "Cardiovascular outcomes of anti-type 2 biologic therapies in eosinophilic chronic obstructive pulmonary disease: A systematic review and meta-analysis of adjudicated cardiovascular events in phase 3 randomized controlled trials.",
+        "pubdate": "2027 Feb 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43085467/"
       }
     ]
   },
@@ -95,11 +95,6 @@
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
-      {
-        "name": "CM310",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Keymed Biosciences Co.Ltd"
-      },
       {
         "name": "Tralokinumab + TCS",
         "chembl_id": null,
@@ -134,6 +129,11 @@
         "name": "ICP-332 Placebo Tablets",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: Beijing InnoCare Pharma Tech Co., Ltd."
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AbbVie"
       }
     ]
   }
