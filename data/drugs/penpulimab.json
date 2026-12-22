@@ -1,0 +1,150 @@
+{
+  "drug_name": "Penpulimab",
+  "slug": "penpulimab",
+  "enriched_at": "2026-12-22T14:51:10Z",
+  "source_trial_ids": [
+    "NCT05244642"
+  ],
+  "sponsors": [
+    {
+      "name": "Akeso",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Akeso&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2712542",
+      "generic_name": "penpulimab",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL4297571",
+    "target_chembl_id": "CHEMBL3307223",
+    "target_name": "Programmed cell death protein 1",
+    "mechanism_of_action_chembl": "Programmed cell death protein 1 inhibitor"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Binding of the PD-1 ligands, PD-L1 and PD-L2, to the PD-1 receptor found on T cells, inhibits T-cell proliferation and cytokine production. Upregulation of PD-1 ligands occurs in some tumors and signaling through this pathway can contribute to inhibition of active T-cell immune surveillance of tumors. Penpulimab-kcqx injection is a humanized IgG1 monoclonal antibody that binds to PD-1 and blocks its interaction with PD-L1 and PD-L2, releasing PD-1 pathway-mediated inhibition of the immune response, including the anti-tumor immune response. In murine tumor models, blocking PD-1 activity resulted in decreased tumor growth.",
+    "pharmacokinetics": "12.3 Pharmacokinetics Penpulimab-kcqx exposure increased dose proportionally over the dose range of 1 to 10 mg/kg (0.35 to 3.5 times the approved recommended dosage in a 70 kg patient) after the first dose. The mean accumulation ratio was 1.5 for maximum concentration (C max ) and 2.1 for area under the concentration curve (AUC) following multiple doses of 200 mg every 3 weeks. Steady-state concentrations of penpulimab-kcqx were reached by Week 15, with mean (CV%) steady-state trough and peak concentrations of 30 μg/mL (38%) and 88 μg/mL (21%), respectively. Distribution The mean (CV%) volume of distribution was 10 L (44%). Elimination The mean (CV%) clearance was 0.2 L/day (33%) and the mean (CV%) terminal half-life was 32 days (44%). Metabolism Penpulimab-kcqx is expected to be metabolized into small peptides by catabolic pathways. Specific Populations No clinically significant differences in the pharmacokinetics of penpulimab-kcqx were observed based on body weight (32 to 113 kg), age (18 to 91 years), sex, race (White and Asian), serum albumin (22 to 54.5 g/L), baseline LDH (111 to 4,450 IU/L), baseline C-reactive protein (0 to 328 mg/L), baseline ECOG score (0 and 1), immunogenicity status, tumor type (NPC and other tumors), co-administration (with chemotherapy), mild or moderate renal impairment (creatinine clearance [CLcr] ≥ 30 mL/min), mild (total bilirubin ≤ ULN and AST > ULN or total bilirubin > 1 to 1.5 times ULN and any AST) or moderate hepatic impairment (total bilirubin > 1.5 to 3 times ULN and any AST). The effect of severe hepatic (total bilirubin > 3 times ULN and any AST) or renal impairment (CLcr < 30 mL/min) on the pharmacokinetics of penpulimab-kcqx is unknown.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE Penpulimab-kcqx is a programmed death receptor-1 (PD-1)-blocking antibody indicated: in combination with either cisplatin or carboplatin and gemcitabine for the first-line treatment of adults with recurrent or metastatic non-keratinizing nasopharyngeal carcinoma (NPC) ( 1.1 ) as a single agent for the treatment of adults with metastatic non-keratinizing NPC with disease progression on or after platinum-based chemotherapy and at least one other prior line of therapy. ( 1.2 ) 1.1 First-line Treatment of Recurrent or Metastatic Non-Keratinizing Nasopharyngeal Carcinoma Penpulimab-kcqx, in combination with either cisplatin or carboplatin and gemcitabine, is indicated for the first-line treatment of adults with recurrent or metastatic non-keratinizing nasopharyngeal carcinoma (NPC). 1.2 Recurrent Metastatic Non-Keratinizing Nasopharyngeal Carcinoma Penpulimab-kcqx, as a single agent, is indicated for the treatment of adults with metastatic non-keratinizing NPC and disease progression on or after platinum-based chemotherapy and at least one other prior line of therapy.",
+    "boxed_warning": null,
+    "openfda_brand_names": [
+      "Penpulimab kcqx"
+    ],
+    "openfda_generic_names": [
+      "PENPULIMAB"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=830004e8-31af-4cc6-ab16-e870cab1c5ca",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Hodgkin Disease Lymphoma",
+    "slug": "hodgkin-disease-lymphoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05244642",
+      "title": "A Phase III Study to Evaluate the Efficacy and Safety of Penpulimab in the Relapsed and Refractory Classical Hodgkin's Lymphoma",
+      "status": "TERMINATED",
+      "url": "https://clinicaltrials.gov/study/NCT05244642",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42947700",
+        "title": "Economic evaluation of six immune checkpoint inhibitor-based first-line therapies for advanced squamous non-small-cell lung cancer: a cost-effectiveness analysis based on network meta-analysis.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42947700/"
+      },
+      {
+        "pmid": "42255232",
+        "title": "Anlotinib plus penpulimab versus sorafenib as first-line treatment for unresectable hepatocellular carcinoma: a cost-effectiveness analysis from the perspective of the Chinese healthcare system.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42255232/"
+      },
+      {
+        "pmid": "41963080",
+        "title": "Anti-TIM-3 antibody TQB2618 in combination with penpulimab in relapsed or refractory classic Hodgkin lymphoma previously treated with PD-1/PD-L1 therapy: a multicenter, open-label, single-arm, phase Ib clinical trial.",
+        "pubdate": "2026 Apr 10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41963080/"
+      },
+      {
+        "pmid": "41946687",
+        "title": "Anti-PD-1 antibody penpulimab plus chemotherapy for recurrent or metastatic nasopharyngeal carcinoma: a randomized, double-blind phase 3 study.",
+        "pubdate": "2026 Apr 8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41946687/"
+      },
+      {
+        "pmid": "41672977",
+        "title": "Penpulimab combined with rituximab, high-dose methotrexate, and cytarabine (Pen-RMA) in newly diagnosed primary central nervous system lymphoma (PCNSL): a phase 2 trial.",
+        "pubdate": "2026 Feb 11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41672977/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "PEMBROLIZUMAB",
+        "chembl_id": "CHEMBL3137343",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "NIVOLUMAB",
+        "chembl_id": "CHEMBL2108738",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "PIDILIZUMAB",
+        "chembl_id": "CHEMBL2108680",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "CEMIPLIMAB",
+        "chembl_id": "CHEMBL4297723",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "DOSTARLIMAB",
+        "chembl_id": "CHEMBL4298124",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "CAMRELIZUMAB",
+        "chembl_id": "CHEMBL4297715",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "SERPLULIMAB",
+        "chembl_id": "CHEMBL4594550",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "RETIFANLIMAB",
+        "chembl_id": "CHEMBL4298037",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "SPARTALIZUMAB",
+        "chembl_id": "CHEMBL4297831",
+        "reason": "same target: Programmed cell death protein 1"
+      },
+      {
+        "name": "SASANLIMAB",
+        "chembl_id": "CHEMBL4298191",
+        "reason": "same target: Programmed cell death protein 1"
+      }
+    ]
+  }
+}

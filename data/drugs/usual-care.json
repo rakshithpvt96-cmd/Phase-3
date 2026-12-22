@@ -1,0 +1,99 @@
+{
+  "drug_name": "Usual Care",
+  "slug": "usual-care",
+  "enriched_at": "2026-12-22T14:51:22Z",
+  "source_trial_ids": [
+    "NCT05926349"
+  ],
+  "sponsors": [
+    {
+      "name": "AstraZeneca",
+      "ticker": "AZN",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "218965",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL545",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Usual%20Care+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Usual%20Care+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Usual%20Care+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Urgent Surgery",
+    "slug": "urgent-surgery"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05926349",
+      "title": "A Study of Andexanet Alfa in Patients Requiring Urgent Surgery or Procedure",
+      "status": "WITHDRAWN",
+      "url": "https://clinicaltrials.gov/study/NCT05926349",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43225756",
+        "title": "Home-Based Airway Clearance Supported by Telerehabilitation in People with Nontuberculous Mycobacterial Pulmonary Disease: A Randomized Controlled Trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225756/"
+      },
+      {
+        "pmid": "43223249",
+        "title": "Internet-Based Cognitive Behavioral Therapy for Adolescents With Chronic Medical Conditions and Symptoms of Depression and Anxiety: A Multicenter Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43223249/"
+      },
+      {
+        "pmid": "43222218",
+        "title": "Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43222218/"
+      },
+      {
+        "pmid": "43216518",
+        "title": "Effects of a nurse-led mHealth-based cancer rehabilitation programme on health-promoting behaviours, psychological distress and health-related quality of life amongst women treated for gynaecological cancer: A randomised controlled trial.",
+        "pubdate": "2026 Dec 7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43216518/"
+      },
+      {
+        "pmid": "43213889",
+        "title": "Effectiveness of a digital peer-delivered continuing care intervention to improve recovery capital following residential alcohol and other drug treatment: a pilot randomised controlled trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43213889/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

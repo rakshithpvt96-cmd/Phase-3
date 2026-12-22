@@ -1,0 +1,99 @@
+{
+  "drug_name": "Investigator's choice of Chemotherapy",
+  "slug": "investigator-s-choice-of-chemotherapy",
+  "enriched_at": "2026-12-22T14:50:54Z",
+  "source_trial_ids": [
+    "NCT05244642"
+  ],
+  "sponsors": [
+    {
+      "name": "Akeso",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Akeso&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "1037027",
+      "generic_name": "Doctor's Choice",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3770173",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Investigator%27s%20choice%20of%20Chemotherapy+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Investigator%27s%20choice%20of%20Chemotherapy+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Investigator%27s%20choice%20of%20Chemotherapy+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Hodgkin Disease Lymphoma",
+    "slug": "hodgkin-disease-lymphoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05244642",
+      "title": "A Phase III Study to Evaluate the Efficacy and Safety of Penpulimab in the Relapsed and Refractory Classical Hodgkin's Lymphoma",
+      "status": "TERMINATED",
+      "url": "https://clinicaltrials.gov/study/NCT05244642",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43158512",
+        "title": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43158512/"
+      },
+      {
+        "pmid": "43149607",
+        "title": "Phase 1/2 studies of birelentinib (DZD8586), a novel LYN/BTK dual inhibitor, for relapsed or refractory chronic lymphocytic leukemia/small lymphocytic lymphoma.",
+        "pubdate": "2026 Dec 8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149607/"
+      },
+      {
+        "pmid": "43137993",
+        "title": "First-Line ADCs in Metastatic Triple-Negative Breast Cancer: What TROPION-Breast02 Settles, and what It Leaves Open.",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43137993/"
+      },
+      {
+        "pmid": "43098296",
+        "title": "Rucaparib versus docetaxel or second-generation androgen pathway inhibitor therapy for metastatic castration-resistant prostate cancer: final overall survival and safety from the phase III TRITON3 study.",
+        "pubdate": "2026 Nov 26",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43098296/"
+      },
+      {
+        "pmid": "43070857",
+        "title": "Multidisciplinary management of inoperable stage III nonsmall-cell lung cancer.",
+        "pubdate": "2027 Jan 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43070857/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

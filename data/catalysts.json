@@ -1,197 +1,12 @@
 {
-  "generated_at": "2026-12-21T18:43:14Z",
+  "generated_at": "2026-12-22T14:50:28Z",
   "window_upcoming_days": 14,
   "window_lookback_days": [
     1,
     90
   ],
-  "trial_count": 399,
+  "trial_count": 398,
   "trials": [
-    {
-      "nct_id": "NCT04129502",
-      "title": "TAK-788 as First-Line Treatment Versus Platinum-Based Chemotherapy for Non-Small Cell Lung Cancer (NSCLC) With EGFR Exon 20 Insertion Mutations",
-      "status": "COMPLETED",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Takeda",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-22",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "Advanced/Metastatic Non-Small Cell Lung Cancer (NSCLC)"
-      ],
-      "interventions": [
-        {
-          "name": "TAK-788",
-          "type": "DRUG"
-        },
-        {
-          "name": "Pemetrexed",
-          "type": "DRUG"
-        },
-        {
-          "name": "Cisplatin",
-          "type": "DRUG"
-        },
-        {
-          "name": "Carboplatin",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "TAK-788",
-        "Pemetrexed",
-        "Cisplatin",
-        "Carboplatin"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT04129502",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Takeda",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Takeda&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-16T02:51:22Z"
-      }
-    },
-    {
-      "nct_id": "NCT06125951",
-      "title": "Effect of 10 mg Xanamem on Dementia Due to Alzheimer's Disease",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE2",
-        "PHASE3"
-      ],
-      "sponsor": "Actinogen Medical",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-22",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "Dementia Moderate",
-        "Dementia, Mild",
-        "Alzheimer Disease"
-      ],
-      "interventions": [
-        {
-          "name": "Xanamem",
-          "type": "DRUG"
-        },
-        {
-          "name": "Placebo",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Xanamem",
-        "Placebo"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06125951",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Actinogen Medical",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Actinogen%20Medical&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-20T13:06:00Z"
-      }
-    },
-    {
-      "nct_id": "NCT07292441",
-      "title": "Extension Study of the Phase 3 Clinical Study of GZR18 Injection for Weight Loss",
-      "status": "COMPLETED",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Gan & Lee Pharmaceuticals.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-22",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "Overweight or Obesity"
-      ],
-      "interventions": [
-        {
-          "name": "GZR18 injection",
-          "type": "DRUG"
-        },
-        {
-          "name": "Placebo",
-          "type": "OTHER"
-        }
-      ],
-      "drug_names": [
-        "GZR18 injection"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07292441",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Gan & Lee Pharmaceuticals.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Gan%20%26%20Lee%20Pharmaceuticals.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-16T02:51:09Z"
-      }
-    },
-    {
-      "nct_id": "NCT07300839",
-      "title": "A Study to Learn About a COVID-19 Vaccine in Healthy Adults 50 Through 64 Years of Age",
-      "status": "COMPLETED",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "BioNTech SE",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-22",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "COVID-19",
-        "SARS-COV-2 Infection"
-      ],
-      "interventions": [
-        {
-          "name": "BNT162b2 Vaccine",
-          "type": "BIOLOGICAL"
-        },
-        {
-          "name": "Placebo",
-          "type": "BIOLOGICAL"
-        }
-      ],
-      "drug_names": [
-        "BNT162b2 Vaccine",
-        "Placebo"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07300839",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "BioNTech SE",
-        "ticker": "BNTX",
-        "cik": "0001776985",
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001776985&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-16T02:50:56Z"
-      }
-    },
     {
       "nct_id": "NCT06738485",
       "title": "Recombinant Single-chain Factor VIII (rVIII-SingleChain) in Chinese Participants With Hemophilia A Previously Treated With FVIII Products",
@@ -6143,6 +5958,48 @@
       }
     },
     {
+      "nct_id": "NCT04199689",
+      "title": "Efficacy Against Oral Persistent Infection, Immunogenicity and Safety of the 9-valent Human Papillomavirus Vaccine (9vHPV) in Men Aged 20-45 Years (V503-049)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-11-02",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Papillomavirus Infections"
+      ],
+      "interventions": [
+        {
+          "name": "9vHPV Vaccine",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Placebo (Saline for Injection)",
+          "type": "OTHER"
+        }
+      ],
+      "drug_names": [
+        "9vHPV Vaccine"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT04199689",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Merck Sharp & Dohme LLC",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Merck%20Sharp%20%26%20Dohme%20LLC&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-16T02:51:13Z"
+      }
+    },
+    {
       "nct_id": "NCT05115110",
       "title": "A Study to Investigate the Safety and Efficacy of RO7204239 in Combination With Risdiplam (RO7034067) in Participants With Spinal Muscular Atrophy",
       "status": "COMPLETED",
@@ -6271,6 +6128,49 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-12-16T02:50:59Z"
+      }
+    },
+    {
+      "nct_id": "NCT05244642",
+      "title": "A Phase III Study to Evaluate the Efficacy and Safety of Penpulimab in the Relapsed and Refractory Classical Hodgkin's Lymphoma",
+      "status": "TERMINATED",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Akeso",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-11-03",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Hodgkin Disease Lymphoma"
+      ],
+      "interventions": [
+        {
+          "name": "Penpulimab",
+          "type": "DRUG"
+        },
+        {
+          "name": "Investigator's choice of Chemotherapy",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Penpulimab",
+        "Investigator's choice of Chemotherapy"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05244642",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Akeso",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Akeso&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-20T13:06:00Z"
       }
     },
     {
@@ -6426,70 +6326,6 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sandoz&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-12-21T16:42:44Z"
-      }
-    },
-    {
-      "nct_id": "NCT06647745",
-      "title": "A Randomized, Double-blind, Multi-center, Active-controlled, Phase 3 Clinical Trial to Evaluate the Efficacy and Safety of Combination Therapy of THP-00101, THP-00102, and THP-00103 in Subjects With T2DM and Essential Hypertension",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "THPharm Corp.",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-11-04",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "Type 2 Diabetes",
-        "Hypertension"
-      ],
-      "interventions": [
-        {
-          "name": "THP-00101",
-          "type": "DRUG"
-        },
-        {
-          "name": "THP-00102",
-          "type": "DRUG"
-        },
-        {
-          "name": "THP-00103",
-          "type": "DRUG"
-        },
-        {
-          "name": "THP-00104",
-          "type": "DRUG"
-        },
-        {
-          "name": "THP-00105",
-          "type": "DRUG"
-        },
-        {
-          "name": "THP-00106",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "THP-00101",
-        "THP-00102",
-        "THP-00103",
-        "THP-00104",
-        "THP-00105",
-        "THP-00106"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06647745",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "THPharm Corp.",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=THPharm%20Corp.&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-16T02:51:22Z"
       }
     },
     {
@@ -7723,6 +7559,57 @@
       }
     },
     {
+      "nct_id": "NCT07103148",
+      "title": "A Phase III Control Study of the Safety and Immunogenicity of vYF in Pediatric Population",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Sanofi",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-11-25",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Yellow Fever Immunization"
+      ],
+      "interventions": [
+        {
+          "name": "Yellow fever vaccine (live)",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Yellow fever vaccine (live)",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Yellow fever vaccine (live)",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "Measles, combinations with mumps and rubella, live attenuated",
+          "type": "BIOLOGICAL"
+        }
+      ],
+      "drug_names": [
+        "Yellow fever vaccine (live)",
+        "Measles, combinations with mumps and rubella, live attenuated"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07103148",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Sanofi",
+        "ticker": "SNY",
+        "cik": "0001121404",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001121404&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-16T02:51:21Z"
+      }
+    },
+    {
       "nct_id": "NCT07216079",
       "title": "Rilzabrutinib for the Adult Participants With Chronic ITP Who Have Completed Phase 3 Study in Japan",
       "status": "COMPLETED",
@@ -7948,57 +7835,6 @@
       }
     },
     {
-      "nct_id": "NCT07103148",
-      "title": "A Phase III Control Study of the Safety and Immunogenicity of vYF in Pediatric Population",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Sanofi",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-11-28",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Yellow Fever Immunization"
-      ],
-      "interventions": [
-        {
-          "name": "Yellow fever vaccine (live)",
-          "type": "BIOLOGICAL"
-        },
-        {
-          "name": "Yellow fever vaccine (live)",
-          "type": "BIOLOGICAL"
-        },
-        {
-          "name": "Yellow fever vaccine (live)",
-          "type": "BIOLOGICAL"
-        },
-        {
-          "name": "Measles, combinations with mumps and rubella, live attenuated",
-          "type": "BIOLOGICAL"
-        }
-      ],
-      "drug_names": [
-        "Yellow fever vaccine (live)",
-        "Measles, combinations with mumps and rubella, live attenuated"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07103148",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Sanofi",
-        "ticker": "SNY",
-        "cik": "0001121404",
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001121404&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-16T02:51:21Z"
-      }
-    },
-    {
       "nct_id": "NCT06641466",
       "title": "A Study to Learn About the Study Medicine Called Rimegepant in Women When Used for Intermittent Prevention of Menstrual Migraine",
       "status": "RECRUITING",
@@ -8048,6 +7884,54 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-12-16T02:51:16Z"
+      }
+    },
+    {
+      "nct_id": "NCT03767244",
+      "title": "A Study of Apalutamide in Participants With High-Risk, Localized or Locally Advanced Prostate Cancer Who Are Candidates for Radical Prostatectomy",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Janssen Research & Development, LLC",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2026-11-30",
+      "primary_completion_date_type": "ACTUAL",
+      "window": "lookback",
+      "conditions": [
+        "Prostatic Neoplasms"
+      ],
+      "interventions": [
+        {
+          "name": "Apalutamide",
+          "type": "DRUG"
+        },
+        {
+          "name": "Androgen Deprivation Therapy (ADT)",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Apalutamide",
+        "Androgen Deprivation Therapy (ADT)",
+        "Placebo"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT03767244",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Janssen Research & Development, LLC",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Janssen%20Research%20%26%20Development%2C%20LLC&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-20T13:06:08Z"
       }
     },
     {
@@ -10069,17 +9953,12 @@
           "type": "DRUG"
         },
         {
-          "name": "Solriamfetol 300 mg",
-          "type": "DRUG"
-        },
-        {
           "name": "Placebo",
           "type": "DRUG"
         }
       ],
       "drug_names": [
         "Solriamfetol 150 mg",
-        "Solriamfetol 300 mg",
         "Placebo"
       ],
       "url": "https://clinicaltrials.gov/study/NCT06568367",
@@ -11543,54 +11422,6 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Dexa%20Medica%20Group&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-12-16T02:51:09Z"
-      }
-    },
-    {
-      "nct_id": "NCT03767244",
-      "title": "A Study of Apalutamide in Participants With High-Risk, Localized or Locally Advanced Prostate Cancer Who Are Candidates for Radical Prostatectomy",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Janssen Research & Development, LLC",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-12-01",
-      "primary_completion_date_type": "ESTIMATED",
-      "window": "lookback",
-      "conditions": [
-        "Prostatic Neoplasms"
-      ],
-      "interventions": [
-        {
-          "name": "Apalutamide",
-          "type": "DRUG"
-        },
-        {
-          "name": "Androgen Deprivation Therapy (ADT)",
-          "type": "DRUG"
-        },
-        {
-          "name": "Placebo",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Apalutamide",
-        "Androgen Deprivation Therapy (ADT)",
-        "Placebo"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT03767244",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Janssen Research & Development, LLC",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Janssen%20Research%20%26%20Development%2C%20LLC&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-20T13:06:08Z"
       }
     },
     {
@@ -18055,6 +17886,92 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-12-16T02:50:55Z"
+      }
+    },
+    {
+      "nct_id": "NCT05926349",
+      "title": "A Study of Andexanet Alfa in Patients Requiring Urgent Surgery or Procedure",
+      "status": "WITHDRAWN",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "AstraZeneca",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2027-01-05",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Urgent Surgery"
+      ],
+      "interventions": [
+        {
+          "name": "Andexanet alfa",
+          "type": "DRUG"
+        },
+        {
+          "name": "Usual Care",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "Andexanet alfa",
+        "Usual Care"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05926349",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "AstraZeneca",
+        "ticker": "AZN",
+        "cik": "0000901832",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-16T02:50:55Z"
+      }
+    },
+    {
+      "nct_id": "NCT07540442",
+      "title": "A Phase III Study of MG-K10 in Adolescents With Moderate-to-Severe Atopic Dermatitis",
+      "status": "NOT_YET_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Shanghai Mabgeek Biotech.Co.Ltd",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2027-01-05",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Dermatitis, Atopic"
+      ],
+      "interventions": [
+        {
+          "name": "MG-K10 Injection (Humanized Monoclonal Antibody)",
+          "type": "DRUG"
+        },
+        {
+          "name": "Placebo for MG-K10",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "MG-K10 Injection (Humanized Monoclonal Antibody)",
+        "Placebo for MG-K10"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07540442",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Shanghai Mabgeek Biotech.Co.Ltd",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Mabgeek%20Biotech.Co.Ltd&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-22T14:50:28Z"
       }
     }
   ]

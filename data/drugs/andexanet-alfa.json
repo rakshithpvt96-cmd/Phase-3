@@ -1,0 +1,105 @@
+{
+  "drug_name": "Andexanet alfa",
+  "slug": "andexanet-alfa",
+  "enriched_at": "2026-12-22T14:50:46Z",
+  "source_trial_ids": [
+    "NCT05926349"
+  ],
+  "sponsors": [
+    {
+      "name": "AstraZeneca",
+      "ticker": "AZN",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2045114",
+      "generic_name": "andexanet alfa",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3301583",
+    "target_chembl_id": "CHEMBL4495555",
+    "target_name": "Rivaroxaban",
+    "mechanism_of_action_chembl": "Rivaroxaban sequestering agent"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Coagulation factor Xa (recombinant), inactivated-zhzo exerts its procoagulant effect by binding and sequestering the FXa inhibitors, rivaroxaban and apixaban. Another observed procoagulant effect of the ANDEXXA protein is its ability to bind to, and inhibit the activity of, Tissue Factor Pathway Inhibitor (TFPI). Inhibition of TFPI activity can increase tissue factor (TF)-initiated thrombin generation.",
+    "pharmacokinetics": "12.3 Pharmacokinetics A summary of the pharmacokinetic (PK) properties of ANDEXXA in healthy patients is shown in the table below (see Table 3 ). Table 3: Summary of PK Parameters with High and Low Doses Low Dose High Dose Data presented are geometric mean (Geometric Mean % Coefficient of Variation), [range]. n 11 10 AUC 0-∞ (hr*µg/mL) 200.5 (16.3) [153.4; 255.6] 572.9 (16.0) [467.1; 783.9] C max (µg/mL) 76.6 (17.5) [61.1; 100.1] 206.6 (18.8) [158.9; 280.5] Clearance (L/hr) 4.4 (16.3) [3.4; 5.7] 3.1 (16.0) [2.3; 3.8] T 1/2 (hr) 3.3 (15.0) [2.3; 4.0] 2.7 (20.0) [1.9; 3.4] V ss (L) 4.4 (17.6) [3.3; 5.7] 3.0 (23.3) [2.2; 5.0] Drug-Drug Interaction The pharmacokinetics of ANDEXXA were not affected by apixaban (5 mg orally BID for six days) or rivaroxaban (20 mg orally once daily for six days).",
+    "indications_and_usage": "1 INDICATIONS AND USAGE ANDEXXA is indicated for patients treated with rivaroxaban or apixaban, when reversal of anticoagulation is needed due to life-threatening or uncontrolled bleeding. This indication is approved under accelerated approval based on the change from baseline in anti-FXa activity in healthy volunteers [see Clinical Studies (14) ] . An improvement in hemostasis has not been established. Continued approval for this indication may be contingent upon the results of studies that demonstrate an improvement in hemostasis in patients. ANDEXXA (coagulation factor Xa (recombinant), inactivated-zhzo) is a recombinant modified human factor Xa (FXa) protein indicated for patients treated with rivaroxaban or apixaban, when reversal of anticoagulation is needed due to life-threatening or uncontrolled bleeding. ( 1 ) This indication is approved under accelerated approval based on the change from baseline in anti-FXa activity in healthy volunteers. An improvement in hemostasis has not been established. Continued approval for this indication may be contingent upon the results of studies that demonstrate an improvement in hemostasis in patients. ( 1 , 14 ) Limitations of Use ANDEXXA has not been shown to be effective for, and is not indicated for, the treatment of bleeding related to any FXa inhibitors other than apixaban or rivaroxaban. ( 1 ) Limitations of Use ANDEXXA has not been shown to be effective for, and is not indicated for, the treatment of bleeding related to any FXa inhibitors other than apixaban or rivaroxaban.",
+    "boxed_warning": "WARNING: THROMBOEMBOLIC RISKS, ISCHEMIC RISKS, CARDIAC ARREST, AND SUDDEN DEATHS Treatment with ANDEXXA has been associated with serious and life-threatening adverse events, including: ( 5.1 ) • Arterial and venous thromboembolic events • Ischemic events, including myocardial infarction and ischemic stroke • Cardiac arrest • Sudden deaths Monitor for thromboembolic events and initiate anticoagulation when medically appropriate. Monitor for symptoms and signs that precede cardiac arrest and provide treatment as needed. WARNING: THROMBOEMBOLIC RISKS, ISCHEMIC RISKS, CARDIAC ARREST, and SUDDEN DEATHS See full prescribing information for complete boxed warning Treatment with ANDEXXA has been associated with serious and life-threatening adverse events, including: ( 5.1 ) • Arterial and venous thromboembolic events • Ischemic events, including myocardial infarction and ischemic stroke • Cardiac arrest • Sudden deaths Monitor for thromboembolic events and initiate anticoagulation when medically appropriate. Monitor for symptoms and signs that precede cardiac arrest and provide treatment as needed.",
+    "openfda_brand_names": [
+      "ANDEXXA"
+    ],
+    "openfda_generic_names": [
+      "ANDEXANET ALFA"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Urgent Surgery",
+    "slug": "urgent-surgery"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05926349",
+      "title": "A Study of Andexanet Alfa in Patients Requiring Urgent Surgery or Procedure",
+      "status": "WITHDRAWN",
+      "url": "https://clinicaltrials.gov/study/NCT05926349",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42093656",
+        "title": "Predictors of Hematoma Expansion and Response to Andexanet in Patients With Intracerebral Hemorrhage: Secondary Analyses of the ANNEXA-I Randomized Clinical Trial.",
+        "pubdate": "2026 Jul",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42093656/"
+      },
+      {
+        "pmid": "42093017",
+        "title": "Reperfusion thrombolytic therapy for ischemic stroke in patients on non-vitamin K antagonist oral anticoagulants: study protocol of a phase II randomized clinical trial.",
+        "pubdate": "2026 May 7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42093017/"
+      },
+      {
+        "pmid": "41623545",
+        "title": "Combined Antithrombin and Heparin Supplementation to Blood for Restoring Heparin Responsiveness After Andexanet Alfa Exposure: An In Vitro Model.",
+        "pubdate": "2026 Feb",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41623545/"
+      },
+      {
+        "pmid": "41098965",
+        "title": "Procoagulant off-target effect of the direct oral anticoagulant reversal agent Andexanet alfa.",
+        "pubdate": "2025 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41098965/"
+      },
+      {
+        "pmid": "40718899",
+        "title": "Tadalafil Treatment in Patients With Cerebral Small Vessel Disease: The ETLAS-2 Randomized Clinical Trial.",
+        "pubdate": "2025 Oct",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40718899/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "CIRAPARANTAG",
+        "chembl_id": "CHEMBL3544919",
+        "reason": "same target: Rivaroxaban"
+      }
+    ]
+  }
+}
