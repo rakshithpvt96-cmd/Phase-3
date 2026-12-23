@@ -1,7 +1,7 @@
 {
   "drug_name": "Acotiamide",
   "slug": "acotiamide",
-  "enriched_at": "2026-12-16T02:57:27Z",
+  "enriched_at": "2026-12-23T14:47:36Z",
   "source_trial_ids": [
     "NCT07174297"
   ],
@@ -100,6 +100,17 @@
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Lianxiaxiaopi Granules",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Tasly Pharmaceutical Group Co., Ltd"
+      },
+      {
+        "name": "a simulated agent of Lianxiaxiaopi Granules",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Tasly Pharmaceutical Group Co., Ltd"
+      }
+    ]
   }
 }

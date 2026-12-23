@@ -1,7 +1,7 @@
 {
   "drug_name": "Matching placebo",
   "slug": "matching-placebo",
-  "enriched_at": "2026-12-16T02:54:44Z",
+  "enriched_at": "2026-12-23T14:45:36Z",
   "source_trial_ids": [
     "NCT07042126"
   ],
@@ -60,40 +60,51 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43228429",
+        "title": "Combination of baricitinib and a TNF inhibitor versus baricitinib alone in patients with rheumatoid arthritis with inadequate response to targeted therapies: study protocol for a randomised controlled phase III trial (CRI-RA).",
+        "pubdate": "2026 Dec 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43228429/"
+      },
+      {
+        "pmid": "43224932",
+        "title": "Safety, Pharmacokinetic and Pharmacodynamic Characteristics of a Novel CGRP Antibody, JS010 in Healthy Adults: A Placebo-Controlled Phase 1 Study.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224932/"
+      },
+      {
+        "pmid": "43223819",
+        "title": "Topical Cannabidiol and Urea for Neuropathic Symptoms and Skin Condition in Diabetic Foot: A Randomized Controlled Trial.",
+        "pubdate": "2026 Dec 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43223819/"
+      },
+      {
+        "pmid": "43196095",
+        "title": "A standardized purple tea extract (Porelis™) reduces trimethylamine N-oxide, the gut microbial metabolite to exert weight loss in overweight individuals: a randomized, placebo-controlled, cross-over study.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43196095/"
+      },
+      {
         "pmid": "43186918",
         "title": "Aberrant Emotion Processing Circuitry in Youth At Risk for Bipolar Disorder Receiving Treatment.",
         "pubdate": "2026 Dec 14",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43186918/"
-      },
-      {
-        "pmid": "43186682",
-        "title": "Safety and efficacy of ifezuntirgene inilparvovec for Huntington's disease: a 3-year pooled analysis of two phase 1/2 trials versus external controls.",
-        "pubdate": "2026 Dec 14",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43186682/"
-      },
-      {
-        "pmid": "43186322",
-        "title": "Earlier versus delayed initiation of vitamin B(12) supplementation on brain atrophy in older diabetic people with borderline-low serum vitamin B(12): An open-label extension study.",
-        "pubdate": "2026 Dec 3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43186322/"
-      },
-      {
-        "pmid": "43181936",
-        "title": "The evolution of precision oncology toward cancer-omics ecosystems: Lessons from the SCRUM-MONSTAR.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43181936/"
-      },
-      {
-        "pmid": "43178037",
-        "title": "Exploratory evaluation of tau PET and Braak staging in the TANGO phase 2 trial of gosuranemab.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43178037/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "MG-K10 Injection (Humanized Monoclonal Antibody)",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Shanghai Mabgeek Biotech.Co.Ltd"
+      },
+      {
+        "name": "Placebo for MG-K10",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Shanghai Mabgeek Biotech.Co.Ltd"
+      }
+    ]
   }
 }

@@ -1,0 +1,150 @@
+{
+  "drug_name": "Placebo (blinded)",
+  "slug": "placebo-blinded",
+  "enriched_at": "2026-12-23T14:46:11Z",
+  "source_trial_ids": [
+    "NCT05925803"
+  ],
+  "sponsors": [
+    {
+      "name": "AstraZeneca",
+      "ticker": "AZN",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "8375",
+      "generic_name": "placebo",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1201825",
+    "target_chembl_id": "CHEMBL1783",
+    "target_name": "Vascular endothelial growth factor A, long form",
+    "mechanism_of_action_chembl": "Vascular endothelial growth factor A inhibitor"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Placebo%20%28blinded%29+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Placebo%20%28blinded%29+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Placebo%20%28blinded%29+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Systemic Sclerosis",
+    "slug": "systemic-sclerosis"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05925803",
+      "title": "Determine Effectiveness of Anifrolumab In SYstemic Sclerosis (DAISY)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05925803",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43229767",
+        "title": "Efficacy of a Ziziphus jujuba and Viola odorata extract syrup in mild-to-moderate atopic dermatitis: a randomized, triple-blind, placebo-controlled trial.",
+        "pubdate": "2026 Dec 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43229767/"
+      },
+      {
+        "pmid": "43228447",
+        "title": "Efficacy of deucravacitinib in mucocutaneous manifestations of SLE by Cutaneous Lupus Erythematosus Disease Area and Severity Index (CLASI): post hoc analyses from the randomised, placebo-controlled, phase 2 PAISLEY SLE trial.",
+        "pubdate": "2026 Dec 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43228447/"
+      },
+      {
+        "pmid": "43228429",
+        "title": "Combination of baricitinib and a TNF inhibitor versus baricitinib alone in patients with rheumatoid arthritis with inadequate response to targeted therapies: study protocol for a randomised controlled phase III trial (CRI-RA).",
+        "pubdate": "2026 Dec 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43228429/"
+      },
+      {
+        "pmid": "43227953",
+        "title": "Clinical and patient-reported outcomes with mepolizumab in chronic obstructive pulmonary disease with an eosinophilic phenotype: pooled analysis of randomised, double-blind, placebo-controlled, phase 3 trials.",
+        "pubdate": "2026 Dec 22",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43227953/"
+      },
+      {
+        "pmid": "43226477",
+        "title": "Levodopa and Long-Term Stroke Recovery: 12-Month Follow-Up of the ESTREL Randomized Clinical Trial.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226477/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "PEGAPTANIB SODIUM",
+        "chembl_id": "CHEMBL1201421",
+        "reason": "same target: Vascular endothelial growth factor A, long form"
+      },
+      {
+        "name": "AFLIBERCEPT",
+        "chembl_id": "CHEMBL1742982",
+        "reason": "same target: Vascular endothelial growth factor A, long form"
+      },
+      {
+        "name": "BEVACIZUMAB",
+        "chembl_id": "CHEMBL1201583",
+        "reason": "same target: Vascular endothelial growth factor A, long form"
+      },
+      {
+        "name": "BEVACIZUMAB 111IN",
+        "chembl_id": "CHEMBL3707253",
+        "reason": "same target: Vascular endothelial growth factor A, long form"
+      },
+      {
+        "name": "MUPARFOSTAT",
+        "chembl_id": "CHEMBL4297163",
+        "reason": "same target: Vascular endothelial growth factor A, long form"
+      },
+      {
+        "name": "CONBERCEPT",
+        "chembl_id": "CHEMBL2108313",
+        "reason": "same target: Vascular endothelial growth factor A, long form"
+      },
+      {
+        "name": "BROLUCIZUMAB",
+        "chembl_id": "CHEMBL3707357",
+        "reason": "same target: Vascular endothelial growth factor A, long form"
+      },
+      {
+        "name": "VANUCIZUMAB",
+        "chembl_id": "CHEMBL3545259",
+        "reason": "same target: Vascular endothelial growth factor A, long form"
+      },
+      {
+        "name": "FARICIMAB",
+        "chembl_id": "CHEMBL4297750",
+        "reason": "same target: Vascular endothelial growth factor A, long form"
+      },
+      {
+        "name": "ABICIPAR PEGOL",
+        "chembl_id": "CHEMBL4297684",
+        "reason": "same target: Vascular endothelial growth factor A, long form"
+      }
+    ]
+  }
+}
