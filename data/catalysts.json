@@ -1,98 +1,12 @@
 {
-  "generated_at": "2026-12-23T16:22:24Z",
+  "generated_at": "2026-12-24T14:41:57Z",
   "window_upcoming_days": 14,
   "window_lookback_days": [
     1,
     90
   ],
-  "trial_count": 397,
+  "trial_count": 396,
   "trials": [
-    {
-      "nct_id": "NCT06834360",
-      "title": "A Phase 3 Study to Assess the Efficacy, Safety, and Tolerability of Itepekimab (Anti-IL-33 mAb) in Participants With Inadequately-controlled Chronic Rhinosinusitis With Nasal Polyps",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "Sanofi",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-24",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "Chronic Rhinosinusitis With Nasal Polyps"
-      ],
-      "interventions": [
-        {
-          "name": "Itepekimab (SAR440340)",
-          "type": "DRUG"
-        },
-        {
-          "name": "Placebo",
-          "type": "DRUG"
-        },
-        {
-          "name": "Mometasone furoate nasal spray (MFNS)",
-          "type": "DRUG"
-        }
-      ],
-      "drug_names": [
-        "Itepekimab (SAR440340)",
-        "Placebo",
-        "Mometasone furoate nasal spray (MFNS)"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06834360",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "Sanofi",
-        "ticker": "SNY",
-        "cik": "0001121404",
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001121404&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-23T14:42:03Z"
-      }
-    },
-    {
-      "nct_id": "NCT07596199",
-      "title": "A Study on the Immune Response and Safety of a Combined Vaccine Against Diphtheria, Tetanus and Acellular Pertussis (dTpa) in Japanese Healthy Pregnant Women",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phases": [
-        "PHASE3"
-      ],
-      "sponsor": "GlaxoSmithKline",
-      "sponsor_class": "INDUSTRY",
-      "primary_completion_date": "2026-09-24",
-      "primary_completion_date_type": "ACTUAL",
-      "window": "lookback",
-      "conditions": [
-        "Diphtheria-Tetanus-acellular Pertussis Vaccines"
-      ],
-      "interventions": [
-        {
-          "name": "dTpa",
-          "type": "BIOLOGICAL"
-        }
-      ],
-      "drug_names": [
-        "dTpa"
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT07596199",
-      "has_results": false,
-      "results_first_post_date": null,
-      "company_info": {
-        "sponsor": "GlaxoSmithKline",
-        "ticker": null,
-        "cik": null,
-        "market_cap": null,
-        "market_cap_display": null,
-        "market_cap_asof": null,
-        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=GlaxoSmithKline&type=10-K&dateb=&owner=include&count=40",
-        "cached_at": "2026-12-23T14:41:58Z"
-      }
-    },
     {
       "nct_id": "NCT04961567",
       "title": "A Study to Learn About the Safety of Litifilimab (BIIB059) Injections and Whether They Can Improve Symptoms of Adult Participants Who Have Systemic Lupus Erythematosus",
@@ -13277,7 +13191,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-23",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Knee Osteoarthritis"
       ],
@@ -13315,7 +13229,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-23",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Asthma"
       ],
@@ -13358,7 +13272,7 @@
       "sponsor_class": "INDUSTRY",
       "primary_completion_date": "2026-12-23",
       "primary_completion_date_type": "ESTIMATED",
-      "window": "upcoming",
+      "window": "lookback",
       "conditions": [
         "Remineralization",
         "Enamel Lesions",
@@ -17933,6 +17847,49 @@
         "market_cap_asof": null,
         "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40",
         "cached_at": "2026-12-23T14:41:50Z"
+      }
+    },
+    {
+      "nct_id": "NCT07247188",
+      "title": "Study of a Single Dose of a 21-valent Pneumococcal Conjugate Vaccine in Children and Adolescents With Sickle Cell Disease",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Sanofi",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2027-01-07",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Sickle Cell Disease"
+      ],
+      "interventions": [
+        {
+          "name": "PCV21",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "name": "20vPCV",
+          "type": "BIOLOGICAL"
+        }
+      ],
+      "drug_names": [
+        "PCV21",
+        "20vPCV"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07247188",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Sanofi",
+        "ticker": "SNY",
+        "cik": "0001121404",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001121404&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-23T14:42:03Z"
       }
     }
   ]

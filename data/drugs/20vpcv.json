@@ -1,11 +1,18 @@
 {
   "drug_name": "20vPCV",
   "slug": "20vpcv",
-  "enriched_at": "2026-12-20T13:06:53Z",
+  "enriched_at": "2026-12-24T14:42:55Z",
   "source_trial_ids": [
-    "NCT06838000"
+    "NCT06838000",
+    "NCT07247188"
   ],
   "sponsors": [
+    {
+      "name": "Sanofi",
+      "ticker": "SNY",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001121404&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Sanofi Pasteur, a Sanofi Company",
       "ticker": null,
@@ -49,6 +56,13 @@
       "title": "Study of the Safety and Immunogenicity of Catch-up Vaccination With a 21-valent Pneumococcal Conjugate Vaccine (PCV21) in Healthy Infants, Toddlers, Children, and Adolescents",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06838000",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT07247188",
+      "title": "Study of a Single Dose of a 21-valent Pneumococcal Conjugate Vaccine in Children and Adolescents With Sickle Cell Disease",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07247188",
       "has_results": false
     }
   ],
