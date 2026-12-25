@@ -1,8 +1,9 @@
 {
   "drug_name": "Aflibercept",
   "slug": "aflibercept",
-  "enriched_at": "2026-12-08T19:23:11Z",
+  "enriched_at": "2026-12-25T14:35:52Z",
   "source_trial_ids": [
+    "NCT06495918",
     "NCT06856577"
   ],
   "sponsors": [
@@ -11,6 +12,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Adverum%20Biotechnologies%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Ocular Therapeutix, Inc.",
+      "ticker": "OCUL",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001393434&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -39,7 +46,7 @@
     "openfda_generic_names": [
       "AFLIBERCEPT-MRBB"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d69a7b0-9511-c030-3b85-13b23f9d2980",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6725df6-50ee-4b0a-b900-d02ba634395d",
     "note": null,
     "further_reading": null
   },
@@ -48,6 +55,13 @@
     "slug": "neovascular-age-related-macular-degeneration-namd"
   },
   "source_trials": [
+    {
+      "nct_id": "NCT06495918",
+      "title": "Study to Evaluate the Efficacy and Safety of Intravitreal OTX-TKI (Axitinib Implant) in Subjects With Neovascular Age- Related Macular Degeneration",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06495918",
+      "has_results": false
+    },
     {
       "nct_id": "NCT06856577",
       "title": "Efficacy and Safety Study of Ixoberogene Soroparvovec (Ixo-vec) in Participants With Neovascular Age-Related Macular Degeneration",
@@ -60,15 +74,27 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43201276",
+        "title": "Suprachoroidal injection of AL-001 in patients with neovascular age-related macular degeneration: a phase I trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43201276/"
+      },
+      {
         "pmid": "43145606",
         "title": "Absolute Benefit and Injection Exposure of Preventive Aflibercept Across Diabetic Retinopathy Severity: A Secondary Analysis of the Protocol W Randomized Clinical Trial.",
         "pubdate": "2026 Dec 6",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43145606/"
       },
       {
+        "pmid": "43139425",
+        "title": "Vision related quality-of-life, treatment satisfaction and visual acuity outcomes over 4 years in aflibercept 2 mg treated neovascular age-related macular degeneration: MATE studies report 3.",
+        "pubdate": "2026 Dec 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139425/"
+      },
+      {
         "pmid": "43139124",
         "title": "Intravitreal aflibercept in retinopathy of prematurity: results from the randomized BUTTERFLEYE trial.",
-        "pubdate": "2026 Dec 4",
+        "pubdate": "2026 Dec",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43139124/"
       },
       {
@@ -76,18 +102,6 @@
         "title": "Senolytic UBX1325 (foselutoclax) in diabetic macular edema: the ASPIRE phase 2b trial.",
         "pubdate": "2026 Dec 4",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43139071/"
-      },
-      {
-        "pmid": "43013386",
-        "title": "Four-Year Outcomes of Faricimab in Diabetic Macular Edema: Results from the RHONE-X Extension Trial.",
-        "pubdate": "2026 Nov 10",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43013386/"
-      },
-      {
-        "pmid": "42935789",
-        "title": "Longitudinal Quantitative Analysis of Ultra-Widefield Fluorescein Angiography Leakage Metrics: Analysis of the KINGFISHER Clinical Trial.",
-        "pubdate": "2026 Nov",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42935789/"
       }
     ]
   },
