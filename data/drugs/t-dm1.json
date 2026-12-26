@@ -1,12 +1,19 @@
 {
   "drug_name": "T-DM1",
   "slug": "t-dm1",
-  "enriched_at": "2026-12-23T14:46:42Z",
+  "enriched_at": "2026-12-26T14:03:48Z",
   "source_trial_ids": [
     "NCT06316531",
-    "NCT06968585"
+    "NCT06968585",
+    "NCT07673029"
   ],
   "sponsors": [
+    {
+      "name": "GeneQuantum Healthcare (Suzhou) Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=GeneQuantum%20Healthcare%20%28Suzhou%29%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Sichuan Baili Pharmaceutical Co., Ltd.",
       "ticker": null,
@@ -68,6 +75,13 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06968585",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT07673029",
+      "title": "A Trial Comparing GQ1005 and T-DM1 in Patients With HER2-Positive Unresectable or Metastatic Breast Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07673029",
+      "has_results": false
     }
   ],
   "prior_results": {
@@ -113,6 +127,11 @@
         "name": "A166",
         "chembl_id": null,
         "reason": "same indication trial, sponsor: Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
+      },
+      {
+        "name": "GQ1005",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: GeneQuantum Healthcare (Suzhou) Co., Ltd."
       }
     ]
   }
