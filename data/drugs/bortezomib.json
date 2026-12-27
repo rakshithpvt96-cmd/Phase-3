@@ -1,16 +1,16 @@
 {
   "drug_name": "Bortezomib",
   "slug": "bortezomib",
-  "enriched_at": "2026-11-14T14:08:59Z",
+  "enriched_at": "2026-12-27T14:52:45Z",
   "source_trial_ids": [
-    "NCT06152575"
+    "NCT05519085"
   ],
   "sponsors": [
     {
-      "name": "Pfizer",
-      "ticker": "PFE",
+      "name": "Celgene",
+      "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Celgene&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -45,20 +45,20 @@
     "openfda_generic_names": [
       "BORTEZOMIB"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b605b541-4bfd-db3e-9710-11c27f6dee6c",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1521d321-e724-4ffc-adad-34bf4f44fac7",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Multiple Myeloma",
-    "slug": "multiple-myeloma"
+    "raw": "Relapsed or Refractory Multiple Myeloma",
+    "slug": "relapsed-or-refractory-multiple-myeloma"
   },
   "source_trials": [
     {
-      "nct_id": "NCT06152575",
-      "title": "MagnetisMM-32: A Study to Learn About the Study Medicine Called Elranatamab in People With Multiple Myeloma (MM) That Has Come Back After Taking Other Treatments (Including Prior Treatment With an Anti-CD38 Antibody and Lenalidomide)",
+      "nct_id": "NCT05519085",
+      "title": "A Study to Evaluate Mezigdomide, Bortezomib and Dexamethasone (MEZIVd) Versus Pomalidomide, Bortezomib and Dexamethasone (PVd) in Participants With Relapsed or Refractory Multiple Myeloma (RRMM)",
       "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06152575",
+      "url": "https://clinicaltrials.gov/study/NCT05519085",
       "has_results": false
     }
   ],
@@ -66,34 +66,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43024087",
-        "title": "Pharmacokinetics of Clinically Applied Boron-Containing Compounds.",
-        "pubdate": "2026 Nov 14",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43024087/"
+        "pmid": "43220069",
+        "title": "Cardiac Immunoglobulin Light Chain (AL) Amyloidosis: Advances in Diagnosis, Prognostication, and Immunotherapy.",
+        "pubdate": "2026 Dec 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43220069/"
       },
       {
-        "pmid": "43000469",
-        "title": "IL-6-driven metabolic reprogramming of the multiple myeloma microenvironment.",
-        "pubdate": "2026 Aug 6",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43000469/"
+        "pmid": "43190629",
+        "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
+        "pubdate": "2026 Dec 15",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43190629/"
       },
       {
-        "pmid": "42997469",
-        "title": "Multiple Myeloma in a Resource-Limited Setting: Clinical Presentation, Treatment Patterns, and Outcomes From a 99-Patient Cohort in Senegal.",
+        "pmid": "43188872",
+        "title": "Treatment Toxicity and Treatment Discontinuation Differentially Affect Outcome in MM Patients Treated With VMP Versus Autologous Transplantation: Multistate Modeling of the Randomized Phase 3 EMN02/HO95 Trial.",
         "pubdate": "2026 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42997469/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43188872/"
       },
       {
-        "pmid": "42970164",
-        "title": "Teclistamab Plus Daratumumab Versus Standard Daratumumab-Based Proteasome Inhibitor Combinations for Relapsed/Refractory Multiple Myeloma: An Inverse Probability of Treatment Weighting Analysis.",
-        "pubdate": "2026 Nov 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42970164/"
+        "pmid": "43180180",
+        "title": "Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43180180/"
       },
       {
-        "pmid": "42813070",
-        "title": "Repeated Response to Daratumumab in Refractory MGUS-Associated Pure Red Cell Aplasia Persisting After Allogeneic Transplantation: A Case Report.",
-        "pubdate": "2026 Oct",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42813070/"
+        "pmid": "43179928",
+        "title": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
+        "pubdate": "2026 Dec 12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179928/"
       }
     ]
   },
