@@ -1,8 +1,9 @@
 {
   "drug_name": "Mezigdomide",
   "slug": "mezigdomide",
-  "enriched_at": "2026-12-20T13:14:58Z",
+  "enriched_at": "2026-12-27T14:24:23Z",
   "source_trial_ids": [
+    "NCT05519085",
     "NCT05552976"
   ],
   "sponsors": [
@@ -11,6 +12,12 @@
       "ticker": "BMY",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Celgene",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Celgene&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -54,6 +61,13 @@
     "slug": "relapsed-or-refractory-multiple-myeloma"
   },
   "source_trials": [
+    {
+      "nct_id": "NCT05519085",
+      "title": "A Study to Evaluate Mezigdomide, Bortezomib and Dexamethasone (MEZIVd) Versus Pomalidomide, Bortezomib and Dexamethasone (PVd) in Participants With Relapsed or Refractory Multiple Myeloma (RRMM)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05519085",
+      "has_results": false
+    },
     {
       "nct_id": "NCT05552976",
       "title": "A Study to Evaluate Mezigdomide in Combination With Carfilzomib and Dexamethasone (MeziKD) Versus Carfilzomib and Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma (SUCCESSOR-2)",
@@ -100,6 +114,22 @@
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Pomalidomide",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Celgene"
+      },
+      {
+        "name": "Bortezomib",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Celgene"
+      },
+      {
+        "name": "Dexamethasone",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Celgene"
+      }
+    ]
   }
 }

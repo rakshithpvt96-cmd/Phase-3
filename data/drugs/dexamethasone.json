@@ -1,8 +1,9 @@
 {
   "drug_name": "Dexamethasone",
   "slug": "dexamethasone",
-  "enriched_at": "2026-12-16T02:53:00Z",
+  "enriched_at": "2026-12-27T14:21:11Z",
   "source_trial_ids": [
+    "NCT05519085",
     "NCT05552976"
   ],
   "sponsors": [
@@ -11,6 +12,12 @@
       "ticker": "BMY",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Celgene",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Celgene&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -45,7 +52,7 @@
     "openfda_generic_names": [
       "DEXAMETHASONE"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d9b22ca-c619-4ee3-98eb-74544d0d5cb3",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3166db4f-66a5-496a-a194-3cc01b7347d3",
     "note": null,
     "further_reading": null
   },
@@ -54,6 +61,13 @@
     "slug": "relapsed-or-refractory-multiple-myeloma"
   },
   "source_trials": [
+    {
+      "nct_id": "NCT05519085",
+      "title": "A Study to Evaluate Mezigdomide, Bortezomib and Dexamethasone (MEZIVd) Versus Pomalidomide, Bortezomib and Dexamethasone (PVd) in Participants With Relapsed or Refractory Multiple Myeloma (RRMM)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05519085",
+      "has_results": false
+    },
     {
       "nct_id": "NCT05552976",
       "title": "A Study to Evaluate Mezigdomide in Combination With Carfilzomib and Dexamethasone (MeziKD) Versus Carfilzomib and Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma (SUCCESSOR-2)",
@@ -66,40 +80,56 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43190629",
-        "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
-        "pubdate": "2026 Dec 15",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43190629/"
+        "pmid": "43224116",
+        "title": "Zanubrutinib-based induction and maintenance therapy in young and fit patients with untreated mantle cell lymphoma (BRIDGE): a prospective study.",
+        "pubdate": "2026 Dec 22",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224116/"
       },
       {
-        "pmid": "43184026",
-        "title": "Association of Baseline Characteristics and Intraocular Pressure Elevation Following Dexamethasone Implant in Phase 3 MEAD Studies.",
-        "pubdate": "2026 Dec 14",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43184026/"
+        "pmid": "43222217",
+        "title": "Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43222217/"
       },
       {
-        "pmid": "43180180",
-        "title": "Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.",
-        "pubdate": "2026 Dec 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43180180/"
+        "pmid": "43220069",
+        "title": "Cardiac Immunoglobulin Light Chain (AL) Amyloidosis: Advances in Diagnosis, Prognostication, and Immunotherapy.",
+        "pubdate": "2026 Dec 21",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43220069/"
       },
       {
-        "pmid": "43179928",
-        "title": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
-        "pubdate": "2026 Dec 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43179928/"
+        "pmid": "43211837",
+        "title": "From formulation success to clinical disappointment: Lessons from cyclodextrin-enabled topical drug delivery to the retina.",
+        "pubdate": "2026 Dec 18",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211837/"
       },
       {
-        "pmid": "43175217",
-        "title": "Perineural Dexmedetomidine Added to Dexamethasone in Ultrasound-Guided Pudendal Nerve Block: A Randomized Controlled Trial of Block Duration and Neurological Outcomes.",
-        "pubdate": "2026 Nov 25",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43175217/"
+        "pmid": "43207565",
+        "title": "Plain language summary of IRAKLIA phase 3 study: subcutaneous isatuximab by on-body injector for relapsed/refractory multiple myeloma.",
+        "pubdate": "2026 Dec 18",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207565/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "mezigdomide",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Celgene"
+      },
+      {
+        "name": "Pomalidomide",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Celgene"
+      },
+      {
+        "name": "Bortezomib",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Celgene"
+      }
+    ]
   }
 }
