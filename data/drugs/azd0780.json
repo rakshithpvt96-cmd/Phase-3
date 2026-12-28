@@ -1,8 +1,9 @@
 {
   "drug_name": "AZD0780",
   "slug": "azd0780",
-  "enriched_at": "2026-12-21T16:43:30Z",
+  "enriched_at": "2026-12-28T17:34:10Z",
   "source_trial_ids": [
+    "NCT07000123",
     "NCT07000136"
   ],
   "sponsors": [
@@ -54,6 +55,13 @@
     "slug": "heterozygous-familial-hypercholesterolaemia"
   },
   "source_trials": [
+    {
+      "nct_id": "NCT07000123",
+      "title": "A Phase III Study to Assess the Effect of AZD0780 on LDL-C in Patients With Clinical ASCVD or at Risk for a First ASCVD Event",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07000123",
+      "has_results": false
+    },
     {
       "nct_id": "NCT07000136",
       "title": "A Phase III Study to Assess the Effect of AZD0780 on LDL-C in Patients With HeFH",

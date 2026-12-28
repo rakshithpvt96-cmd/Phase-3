@@ -1,12 +1,19 @@
 {
   "drug_name": "Osimertinib",
   "slug": "osimertinib",
-  "enriched_at": "2026-11-28T16:42:38Z",
+  "enriched_at": "2026-12-28T17:35:45Z",
   "source_trial_ids": [
+    "NCT06417814",
     "NCT06735391",
     "NCT07376382"
   ],
   "sponsors": [
+    {
+      "name": "AstraZeneca",
+      "ticker": "AZN",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "CSPC Megalith Biopharmaceutical Co.,Ltd.",
       "ticker": null,
@@ -62,6 +69,13 @@
   },
   "source_trials": [
     {
+      "nct_id": "NCT06417814",
+      "title": "A Study to Investigate the Efficacy and Safety of Dato-DXd With or Without Osimertinib Compared With Platinum Based Doublet Chemotherapy in Participants With EGFR-Mutated Locally Advanced or Metastatic Non-Small Cell Lung Cancer",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06417814",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT06735391",
       "title": "A Clinical Study of JMT101 in Combination With Osimertinib Versus Osimertinib Alone as First-Line Treatment for Patients With Locally Advanced or Metastatic Non-Squamous Non-Small Cell Lung Cancer (NSCLC) Harboring Epidermal Growth Factor Receptor (EGFR) Sensitive Mutations",
       "status": "RECRUITING",
@@ -80,34 +94,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43233796",
+        "title": "A three-phase preclinical-to-clinical translational approach for colorectal peritoneal metastases using osimertinib as a model compound.",
+        "pubdate": "2026 Dec 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43233796/"
+      },
+      {
+        "pmid": "43173436",
+        "title": "T-DXd plus osimertinib for HER2-overexpressing NSCLC after osimertinib resistance: a multicenter real-world study.",
+        "pubdate": "2026 Nov 6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173436/"
+      },
+      {
+        "pmid": "43126165",
+        "title": "Erlotinib plus ramucirumab versus osimertinib in untreated patients with EGFR L858R-mutated advanced non-small-cell lung cancer (REVOL858R): a multicentre, open-label, randomised phase 3 trial.",
+        "pubdate": "2026 Dec 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126165/"
+      },
+      {
+        "pmid": "43123634",
+        "title": "Unmet Need in Early and Locally Advanced Non-small Cell Lung Cancer: Should Adjuvant Tyrosine Kinase Inhibitor Therapy Be Considered in Patients With Incomplete Resection?",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43123634/"
+      },
+      {
         "pmid": "42954342",
         "title": "A plain language summary of results from the NeoADAURA study: treatment with osimertinib before surgery for patients with EGFR-mutated non-small cell lung cancer that can be surgically removed.",
         "pubdate": "2026 Oct",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42954342/"
-      },
-      {
-        "pmid": "42929693",
-        "title": "Osimertinib-Savolitinib in Advanced NSCLC after Progression during EGFR-TKI Therapy.",
-        "pubdate": "2026 Oct 25",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42929693/"
-      },
-      {
-        "pmid": "42870814",
-        "title": "Amivantamab plus chemotherapy vs. chemotherapy in participants with EGFR-mutant advanced non-small cell lung cancer after progression on osimertinib: a MARIPOSA-2 analysis of the Asian subgroup.",
-        "pubdate": "2026 Sep 30",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42870814/"
-      },
-      {
-        "pmid": "42770465",
-        "title": "AI-Driven precision targeted therapy for EGFR-mutant non-small cell lung cancer: From therapeutic evolution and resistance mechanisms to intelligent decision systems.",
-        "pubdate": "2026 Sep 22",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42770465/"
-      },
-      {
-        "pmid": "42735369",
-        "title": "P-Loop/αC-Helix Compressing Mutations and Exon 20 Insertions in EGFR-Mutant NSCLC: A Rapidly Evolving Therapeutic Landscape.",
-        "pubdate": "2026 Nov 10",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42735369/"
       }
     ]
   },

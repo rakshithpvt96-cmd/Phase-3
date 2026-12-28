@@ -1,16 +1,22 @@
 {
   "drug_name": "Cisplatin",
   "slug": "cisplatin",
-  "enriched_at": "2026-12-18T13:45:15Z",
+  "enriched_at": "2026-12-28T17:34:32Z",
   "source_trial_ids": [
-    "NCT04129502",
     "NCT04634877",
     "NCT04658862",
     "NCT05116462",
     "NCT05302284",
-    "NCT06151574"
+    "NCT06151574",
+    "NCT06417814"
   ],
   "sponsors": [
+    {
+      "name": "AstraZeneca",
+      "ticker": "AZN",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Boehringer Ingelheim",
       "ticker": null,
@@ -40,12 +46,6 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=RemeGen%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Takeda",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Takeda&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -85,17 +85,10 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Advanced/Metastatic Non-Small Cell Lung Cancer (NSCLC)",
-    "slug": "advanced-metastatic-non-small-cell-lung-cancer-nsclc"
+    "raw": "Non-Small Cell Lung Cancer",
+    "slug": "non-small-cell-lung-cancer"
   },
   "source_trials": [
-    {
-      "nct_id": "NCT04129502",
-      "title": "TAK-788 as First-Line Treatment Versus Platinum-Based Chemotherapy for Non-Small Cell Lung Cancer (NSCLC) With EGFR Exon 20 Insertion Mutations",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT04129502",
-      "has_results": false
-    },
     {
       "nct_id": "NCT04634877",
       "title": "Study of Pembrolizumab (MK-3475) in Combination With Adjuvant Chemotherapy With or Without Radiotherapy in Participants With Newly Diagnosed Endometrial Cancer After Surgery With Curative Intent (MK-3475-B21 / KEYNOTE-B21 / ENGOT-en11 / GOG-3053)",
@@ -130,40 +123,47 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06151574",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT06417814",
+      "title": "A Study to Investigate the Efficacy and Safety of Dato-DXd With or Without Osimertinib Compared With Platinum Based Doublet Chemotherapy in Participants With EGFR-Mutated Locally Advanced or Metastatic Non-Small Cell Lung Cancer",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06417814",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43231484",
+        "title": "Chemoradiotherapy With or Without Nimotuzumab for Locally Advanced Cervical Squamous Cell Carcinoma: A Phase 3 Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43231484/"
+      },
+      {
+        "pmid": "43231346",
+        "title": "Causes and long-term course of ototoxicity in pediatric medulloblastoma and ependymoma patients - cumulative platinum and cochlear irradiation dose matter.",
+        "pubdate": "2026 Dec 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43231346/"
+      },
+      {
+        "pmid": "43225664",
+        "title": "Mesoporous Silica Nanoparticles for Addressing Methotrexate Resistance in Cancer: Current Insights and Future Directions-A Review.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225664/"
+      },
+      {
+        "pmid": "43219698",
+        "title": "Randomized trial of adjuvant intra-arterial chemotherapy versus observation after cystectomy for stage III bladder cancer.",
+        "pubdate": "2027 Jan 18",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219698/"
+      },
+      {
         "pmid": "43163061",
         "title": "Metastatic Neuroendocrine Carcinoma of the Cervix With Negative HPV Testing: A Case Report.",
         "pubdate": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43163061/"
-      },
-      {
-        "pmid": "43161361",
-        "title": "Multicenter randomized phase II trial comparing chemoradiotherapy and triplet chemotherapy as initial induction therapy for clinical T4b esophageal cancer: long term results.",
-        "pubdate": "2026 Dec 9",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43161361/"
-      },
-      {
-        "pmid": "43160232",
-        "title": "Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.",
-        "pubdate": "2026 Dec 9",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43160232/"
-      },
-      {
-        "pmid": "43143480",
-        "title": "After VOLGA: How Much Perioperative Therapy Does Muscle-invasive Bladder Cancer Need?",
-        "pubdate": "2026 Dec 5",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43143480/"
-      },
-      {
-        "pmid": "43139048",
-        "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
-        "pubdate": "2026 Dec 4",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43139048/"
       }
     ]
   },
@@ -172,24 +172,44 @@
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
       {
-        "name": "eftilagimod alfa",
+        "name": "PLB1001",
         "chembl_id": null,
-        "reason": "same indication trial, sponsor: Immutep S.A.S."
+        "reason": "same indication trial, sponsor: Beijing Pearl Biotechnology Limited Liability Company"
       },
       {
-        "name": "carboplatin plus paclitaxel",
+        "name": "SKB264",
         "chembl_id": null,
-        "reason": "same indication trial, sponsor: Immutep S.A.S."
+        "reason": "same indication trial, sponsor: Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
       },
       {
-        "name": "cisplatin or carboplatin + pemetrexed",
+        "name": "Pembrolizumab",
         "chembl_id": null,
-        "reason": "same indication trial, sponsor: Immutep S.A.S."
+        "reason": "same indication trial, sponsor: Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
       },
       {
-        "name": "pembrolizumab (KEYTRUDA®)",
+        "name": "Bevacizumab",
         "chembl_id": null,
-        "reason": "same indication trial, sponsor: Immutep S.A.S."
+        "reason": "same indication trial, sponsor: Mabscale, LLC"
+      },
+      {
+        "name": "Paclitaxel",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Mabscale, LLC"
+      },
+      {
+        "name": "Carboplatin",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Mabscale, LLC"
+      },
+      {
+        "name": "BL-B01D1",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Sichuan Baili Pharmaceutical Co., Ltd."
+      },
+      {
+        "name": "Docetaxel",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Sichuan Baili Pharmaceutical Co., Ltd."
       }
     ]
   }

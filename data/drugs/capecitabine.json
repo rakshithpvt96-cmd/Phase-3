@@ -1,12 +1,19 @@
 {
   "drug_name": "capecitabine",
   "slug": "capecitabine",
-  "enriched_at": "2026-12-18T13:44:21Z",
+  "enriched_at": "2026-12-28T17:34:17Z",
   "source_trial_ids": [
     "NCT06081959",
-    "NCT06118333"
+    "NCT06118333",
+    "NCT06177041"
   ],
   "sponsors": [
+    {
+      "name": "FutureGen Biopharmaceutical (Beijing) Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=FutureGen%20Biopharmaceutical%20%28Beijing%29%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Sichuan Baili Pharmaceutical Co., Ltd.",
       "ticker": null,
@@ -74,11 +81,36 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06118333",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT06177041",
+      "title": "M108 Plus CAPOX Versus Placebo Plus CAPOX as First-line Treatment for Claudin (CLDN) 18.2-Positive, HER2-Negative, PD-L1 CPS<5, Locally Advanced Unresectable or Metastatic Gastric or Gastroesophageal Junction (GEJ) Adenocarcinoma.",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06177041",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43239384",
+        "title": "Durable Disease Control Exceeding Two Years with Fruquintinib After Progression on Bevacizumab and Ramucirumab in KRAS G12D-Mutant, Microsatellite-Stable Metastatic Colorectal Cancer: A Case Report and Literature Review.",
+        "pubdate": "2026 Dec 18",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43239384/"
+      },
+      {
+        "pmid": "43233925",
+        "title": "Tislelizumab with or without capecitabine continuation in gastric or gastroesophageal junction cancer: RATIONALE-305 post hoc analysis.",
+        "pubdate": "2026 Dec 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43233925/"
+      },
+      {
+        "pmid": "43231476",
+        "title": "Adjuvant Sintilimab-Capecitabine vs Capecitabine Alone in Locoregionally Advanced Nasopharyngeal Carcinoma: A Randomized Clinical Trial.",
+        "pubdate": "2026 Dec 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43231476/"
+      },
       {
         "pmid": "43203215",
         "title": "Updated recommendations for management of cancer therapy-related dermatologic adverse events in Asian patients: A JASCC multidisciplinary consensus.",
@@ -90,24 +122,6 @@
         "title": "Comprehensive genomic profiling identifies an actionable ERBB2 p.Ser310Phe mutation leading to tucatinib, trastuzumab and capecitabine treatment in metastatic cervical cancer: a case report.",
         "pubdate": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43189882/"
-      },
-      {
-        "pmid": "43100889",
-        "title": "PD--1 inhibitor and chemotherapy combined with online adaptive short-course radiotherapy as neoadjuvant therapy in mid-to-low locally advanced rectal cancer: a study protocol for a prospective, two-arm, randomized controlled phase II trial.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43100889/"
-      },
-      {
-        "pmid": "43082482",
-        "title": "Update on the Systemic Treatment of Biliary Tract Cancer in Canada.",
-        "pubdate": "2026 Nov 19",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43082482/"
-      },
-      {
-        "pmid": "43025953",
-        "title": "Neoadjuvant chemotherapy followed by surgery versus upfront surgery for mid-to-high rectal cancer with cT3a-bN0-1 (NESAR): study protocol for a multicentre, randomised, phase 3 trial.",
-        "pubdate": "2026 Nov 13",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43025953/"
       }
     ]
   },

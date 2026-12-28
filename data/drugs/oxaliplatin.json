@@ -1,16 +1,16 @@
 {
   "drug_name": "Oxaliplatin",
   "slug": "oxaliplatin",
-  "enriched_at": "2026-12-16T02:54:52Z",
+  "enriched_at": "2026-12-28T17:38:21Z",
   "source_trial_ids": [
-    "NCT06206733"
+    "NCT06177041"
   ],
   "sponsors": [
     {
-      "name": "AskGene Pharma, Inc.",
+      "name": "FutureGen Biopharmaceutical (Beijing) Co., Ltd",
       "ticker": null,
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=AskGene%20Pharma%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=FutureGen%20Biopharmaceutical%20%28Beijing%29%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -45,26 +45,44 @@
     "openfda_generic_names": [
       "OXALIPLATIN"
     ],
-    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5",
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29a5d098-bfa7-4a65-bb4f-5daa1fef1c2f",
     "note": null,
     "further_reading": null
   },
   "condition": {
-    "raw": "Gastroesophageal Junction Adenocarcinoma",
-    "slug": "gastroesophageal-junction-adenocarcinoma"
+    "raw": "Locally Advanced Unresectable or Metastatic Gastric Cancer",
+    "slug": "locally-advanced-unresectable-or-metastatic-gastric-cancer"
   },
   "source_trials": [
     {
-      "nct_id": "NCT06206733",
-      "title": "ASKB589 in Combination With CAPOX and PD-1 Inhibitor in Patients With Advanced or Metastatic GC/GEJ Adenocarcinoma",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06206733",
+      "nct_id": "NCT06177041",
+      "title": "M108 Plus CAPOX Versus Placebo Plus CAPOX as First-line Treatment for Claudin (CLDN) 18.2-Positive, HER2-Negative, PD-L1 CPS<5, Locally Advanced Unresectable or Metastatic Gastric or Gastroesophageal Junction (GEJ) Adenocarcinoma.",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06177041",
       "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43233925",
+        "title": "Tislelizumab with or without capecitabine continuation in gastric or gastroesophageal junction cancer: RATIONALE-305 post hoc analysis.",
+        "pubdate": "2026 Dec 23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43233925/"
+      },
+      {
+        "pmid": "43224116",
+        "title": "Zanubrutinib-based induction and maintenance therapy in young and fit patients with untreated mantle cell lymphoma (BRIDGE): a prospective study.",
+        "pubdate": "2026 Dec 22",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224116/"
+      },
+      {
+        "pmid": "43203474",
+        "title": "Clinical Outcomes and Adverse Effects of Modified FOLFIRINOX for Advanced Urachal Cancer: A Nonrandomized Clinical Trial.",
+        "pubdate": "2026 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43203474/"
+      },
       {
         "pmid": "43167981",
         "title": "Adjuvant Oxaliplatin After Oxaliplatin-Based Neoadjuvant Therapy in ypStage II-III Rectal Cancer: A Post Hoc Analysis of the FOWARC Trial.",
@@ -76,24 +94,6 @@
         "title": "Preoperative chemotherapy with intra-arterial etoposide, epirubicin, and oxaliplatin plus S-1 vs. intravenous oxaliplatin plus S-1 for stage IIIb/IIIc gastric cancer (SVOSA): An open-label, phase 3 randomized controlled trial.",
         "pubdate": "2026 Dec 7",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43167094/"
-      },
-      {
-        "pmid": "43146807",
-        "title": "Tislelizumab, Bevacizumab, and Chemotherapy in PD-L1-Positive, RAS-Mutant Metastatic Colorectal Cancer: A Phase II Clinical Trial.",
-        "pubdate": "2026 Dec 7",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43146807/"
-      },
-      {
-        "pmid": "43116111",
-        "title": "Donepezil for chronic oxaliplatin-induced peripheral neuropathy: a randomized, triple-blind, phase II signal-seeking trial (PRODIGE S8-FFCD 1705-DONEPEZOX).",
-        "pubdate": "2026 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43116111/"
-      },
-      {
-        "pmid": "43100889",
-        "title": "PD--1 inhibitor and chemotherapy combined with online adaptive short-course radiotherapy as neoadjuvant therapy in mid-to-low locally advanced rectal cancer: a study protocol for a prospective, two-arm, randomized controlled phase II trial.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43100889/"
       }
     ]
   },

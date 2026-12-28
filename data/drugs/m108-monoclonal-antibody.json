@@ -1,0 +1,109 @@
+{
+  "drug_name": "M108 monoclonal antibody",
+  "slug": "m108-monoclonal-antibody",
+  "enriched_at": "2026-12-28T17:38:07Z",
+  "source_trial_ids": [
+    "NCT06177041"
+  ],
+  "sponsors": [
+    {
+      "name": "FutureGen Biopharmaceutical (Beijing) Co., Ltd",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=FutureGen%20Biopharmaceutical%20%28Beijing%29%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "911",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL2109418",
+    "target_chembl_id": "CHEMBL3390823",
+    "target_name": "Disialoganglioside GD2",
+    "mechanism_of_action_chembl": "Disialoganglioside GD2 other"
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=M108%20monoclonal%20antibody+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=M108%20monoclonal%20antibody+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=M108%20monoclonal%20antibody+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Locally Advanced Unresectable or Metastatic Gastric Cancer",
+    "slug": "locally-advanced-unresectable-or-metastatic-gastric-cancer"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06177041",
+      "title": "M108 Plus CAPOX Versus Placebo Plus CAPOX as First-line Treatment for Claudin (CLDN) 18.2-Positive, HER2-Negative, PD-L1 CPS<5, Locally Advanced Unresectable or Metastatic Gastric or Gastroesophageal Junction (GEJ) Adenocarcinoma.",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06177041",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "DINUTUXIMAB",
+        "chembl_id": "CHEMBL3137342",
+        "reason": "same target: Disialoganglioside GD2"
+      },
+      {
+        "name": "EMD-273063",
+        "chembl_id": "CHEMBL2109417",
+        "reason": "same target: Disialoganglioside GD2"
+      },
+      {
+        "name": "4B5",
+        "chembl_id": "CHEMBL2109421",
+        "reason": "same target: Disialoganglioside GD2"
+      },
+      {
+        "name": "BIW-8962",
+        "chembl_id": "CHEMBL2109426",
+        "reason": "same target: Disialoganglioside GD2"
+      },
+      {
+        "name": "14G2A",
+        "chembl_id": "CHEMBL2109425",
+        "reason": "same target: Disialoganglioside GD2"
+      },
+      {
+        "name": "MORAB-028",
+        "chembl_id": "CHEMBL2109416",
+        "reason": "same target: Disialoganglioside GD2"
+      },
+      {
+        "name": "NAXITAMAB",
+        "chembl_id": "CHEMBL4297984",
+        "reason": "same target: Disialoganglioside GD2"
+      },
+      {
+        "name": "DINUTUXIMAB BETA",
+        "chembl_id": "CHEMBL5315068",
+        "reason": "same target: Disialoganglioside GD2"
+      }
+    ]
+  }
+}
