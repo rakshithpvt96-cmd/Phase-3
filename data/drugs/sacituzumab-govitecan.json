@@ -1,0 +1,120 @@
+{
+  "drug_name": "Sacituzumab Govitecan",
+  "slug": "sacituzumab-govitecan",
+  "enriched_at": "2026-12-29T15:44:03Z",
+  "source_trial_ids": [
+    "NCT05609968"
+  ],
+  "sponsors": [
+    {
+      "name": "Merck Sharp & Dohme LLC",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Merck%20Sharp%20%26%20Dohme%20LLC&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2360232",
+      "generic_name": "sacituzumab govitecan",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3545262",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": "12.1 Mechanism of Action Sacituzumab govitecan-hziy is a Trop-2-directed antibody-drug conjugate. Sacituzumab is a humanized antibody that recognizes Trop-2. The small molecule, SN-38, is a topoisomerase I inhibitor, which is covalently attached to the antibody by a linker. Pharmacology data suggest that sacituzumab govitecan-hziy binds to Trop-2-expressing cancer cells and is internalized with the subsequent release of SN-38 via hydrolysis of the linker. SN-38 interacts with topoisomerase I and prevents re-ligation of topoisomerase I-induced single strand breaks. The resulting DNA damage leads to apoptosis and cell death. Sacituzumab govitecan-hziy decreased tumor growth in mouse xenograft models of triple-negative breast cancer.",
+    "pharmacokinetics": "12.3 Pharmacokinetics The serum pharmacokinetics of sacituzumab govitecan-hziy and SN-38 were estimated in patients with mBC who received sacituzumab govitecan-hziy at the approved recommended dosage as a single agent or in combination with pembrolizumab and are presented as mean (%CV) unless otherwise specified. The pharmacokinetic parameters of sacituzumab govitecan-hziy and free SN-38 are presented in Table 13. No clinically significant differences in the pharmacokinetics of sacituzumab govitecan or SN-38 were observed when coadministered with pembrolizumab. Table 13: Summary of Mean PK Parameters (CV%) of Sacituzumab Govitecan-hziy and Free SN-38 Parameters estimated based on population PK analyses as a single-agent Sacituzumab govitecan-hziy (N=827) Free SN-38 (N=827) C max : maximum serum concentration from 0-168 hours after the first dose AUC 0-168h : area under serum concentration curve through 168 hours after the first dose C max [ng/mL] 25,7107 (18%) 108 (39%) AUC 0-168h [ng*h/mL] 12,049,500 (18%) 3,510 (63%) Distribution Sacituzumab govitecan-hziy steady state volume of distribution is 4.6 L. Elimination The median elimination half-life (t 1/2 ) of sacituzumab govitecan-hziy is 6.5 days and free SN-38 is 22 hours. The terminal half-life (t 1/2 ) of sacituzumab govitecan-hziy is 6.7 days (23%) and the apparent half-life (t 1/2 ) of free SN-38 is 24 hours (50%). The clearance of sacituzumab govitecan-hziy is 0.13 L/h (20%). Renal elimination is known to contribute minimally to the excretion of SN-38, the small molecule moiety of sacituzumab govitecan-hziy. Metabolism No metabolism studies with sacituzumab govitecan-hziy were conducted. SN-38 (the small molecule moiety of sacituzumab govitecan-hziy) is metabolized via UGT1A1. The glucuronide metabolite of SN-38 (SN-38G) was detectable in the serum of patients. Specific Populations No clinically significant differences in the pharmacokinetics of sacituzumab govitecan-hziy were observed based on: age (27 to 88 years), race (75% White, 8% Asian, or 5% Black), or CLcr 30 to 89 mL/min. There are no data on the pharmacokinetics of sacituzumab govitecan-hziy in patients with CLcr 15 to 29 mL/min, or end-stage renal disease (CLcr < 15 mL/min). Patients with Hepatic Impairment The exposure of sacituzumab govitecan-hziy for patients with mild hepatic impairment (total bilirubin ≤ ULN with AST > ULN, or bilirubin > 1 to ≤ 1.5 ULN with any AST) is within range of that of patients with normal hepatic function (total bilirubin and AST < ULN). Sacituzumab govitecan-hziy and free SN-38 exposures are unknown in patients with moderate (total bilirubin > 1.5 to 3 × ULN) or severe (total bilirubin > 3 × ULN) hepatic impairment. Drug Interaction Studies No drug-drug interaction studies were conducted with sacituzumab govitecan-hziy or its components. Inhibitors or inducers of UGT1A1 may increase or decrease SN-38 exposure, respectively.",
+    "indications_and_usage": "1 INDICATIONS AND USAGE TRODELVY is a Trop-2-directed antibody and topoisomerase inhibitor conjugate indicated: Locally Advanced or Metastatic Triple-Negative Breast Cancer First Line As a single agent for the first-line treatment of adult patients with unresectable locally advanced or metastatic triple negative breast cancer (TNBC) who are not candidates for PD-1 or PD-L1 inhibitor-based therapy. ( 1.1 , 14.1 ) In combination with pembrolizumab or pembrolizumab and berahyaluronidase alfa-pmph for the first-line treatment of adult patients with unresectable locally advanced or metastatic TNBC whose tumors express PD-L1 (CPS ≥ 10) as determined by an FDA-authorized test. ( 1.1 , 14.1 ) Second Line or Later For the treatment of adult patients with unresectable locally advanced or mTNBC who have received two or more prior systemic therapies, at least one of them for metastatic disease. ( 1.1 , 14.1 ) Locally Advanced or Metastatic HR-Positive, HER2-Negative Breast Cancer For the treatment of adult patients with unresectable locally advanced or metastatic hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative (IHC 0, IHC 1+ or IHC 2+/ISH–) breast cancer who have received endocrine-based therapy and at least two additional systemic therapies in the metastatic setting. ( 1.1 , 14.2 ) 1.1 Locally Advanced or Metastatic Triple-Negative Breast Cancer First Line TRODELVY as a single agent is indicated for the first-line treatment of adult patients with unresectable locally advanced or metastatic triple negative breast cancer (TNBC) who are not candidates for PD-1 or PD-L1 inhibitor based therapy. TRODELVY, in combination with pembrolizumab or pembrolizumab and berahyaluronidase alfa-pmph, is indicated for the first-line treatment of adult patients with unresectable locally advanced or metastatic TNBC whose tumors express PD-L1 [Combined Positive Score (CPS ≥ 10)] as determined by an FDA-authorized test [see Dosage and Administration (2.1) ] . Second Line or Later TRODELVY is indicated for the treatment of adult patients with unresectable locally advanced or metastatic TNBC who have received two or more prior systemic therapies, at least one of them for metastatic disease. 1.2 Locally Advanced or Metastatic HR-positive, HER2-negative Breast Cancer TRODELVY is indicated for the treatment of adult patients with unresectable locally advanced or metastatic hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative (IHC 0, IHC 1+ or IHC 2+/ISH–) breast cancer who have received endocrine-based therapy and at least two additional systemic therapies in the metastatic setting.",
+    "boxed_warning": "WARNING: NEUTROPENIA AND DIARRHEA TRODELVY can cause severe, life-threatening, or fatal neutropenia. Withhold TRODELVY for absolute neutrophil count below 1500/mm 3 or neutropenic fever. Monitor blood cell counts periodically during treatment. Primary prophylaxis with G-CSF is recommended for all patients at increased risk of febrile neutropenia [see Dosage and Administration (2.4) ] . Initiate anti-infective treatment in patients with febrile neutropenia without delay [see Warnings and Precautions (5.1) ]. TRODELVY can cause severe diarrhea. Monitor patients with diarrhea and give fluid and electrolytes as needed. At the onset of diarrhea, evaluate for infectious causes and, if negative, promptly initiate loperamide [see Warnings and Precautions (5.2) ]. If severe diarrhea occurs, withhold TRODELVY until resolved to ≤ Grade 1 and reduce subsequent doses [see Dosage and Administration (2.4) ]. WARNING: NEUTROPENIA AND DIARRHEA See full prescribing information for complete boxed warning . TRODELVY can cause severe, life-threatening, or fatal neutropenia. Withhold TRODELVY for absolute neutrophil count below 1500/mm 3 or neutropenic fever. Monitor blood cell counts periodically during treatment. Primary prophylaxis with G-CSF is recommended for all patients at increased risk of febrile neutropenia. Initiate anti-infective treatment in patients with febrile neutropenia without delay. ( 2.1 , 2.4 , 5.1 ) TRODELVY can cause severe diarrhea. Monitor patients with diarrhea and give fluid and electrolytes as needed. At the onset of diarrhea, evaluate for infectious causes and, if negative, promptly initiate loperamide. If severe diarrhea occurs, withhold TRODELVY until resolved to ≤ Grade 1 and reduce subsequent doses. ( 2.4 , 5.2 )",
+    "openfda_brand_names": [
+      "TRODELVY"
+    ],
+    "openfda_generic_names": [
+      "SACITUZUMAB GOVITECAN"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Carcinoma, Non-Small-Cell Lung",
+    "slug": "carcinoma-non-small-cell-lung"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05609968",
+      "title": "Study of Pembrolizumab (MK-3475) Monotherapy Versus Sacituzumab Govitecan in Combination With Pembrolizumab for Participants With Metastatic Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-3475-D46)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05609968",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43248395",
+        "title": "Cost-effectiveness of sacituzumab govitecan plus pembrolizumab for PD-L1-positive advanced triple-negative breast cancer: a model-based analysis from the Chinese healthcare perspective.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43248395/"
+      },
+      {
+        "pmid": "43080473",
+        "title": "Antibody-drug conjugates in colorectal cancer: target biology, resistance, and the clinical-trial landscape.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43080473/"
+      },
+      {
+        "pmid": "43033364",
+        "title": "Updated results from ASCENT-J02, a study of sacituzumab govitecan in Japanese participants with metastatic triple-negative breast cancer.",
+        "pubdate": "2026 Nov 14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43033364/"
+      },
+      {
+        "pmid": "42991053",
+        "title": "Antibody-drug conjugates and immunogenic cell death in breast cancer: agent-specific mechanisms, clinical evidence and translational priorities.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42991053/"
+      },
+      {
+        "pmid": "42979888",
+        "title": "[Sustained disease control with sacituzumab govitecan in a patient with HR+/HER2- metastatic breast cancer resistant to endocrine therapy, with a high tumour burden and limited benefit from standard chemotherapy.].",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42979888/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "Entrectinib",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Hoffmann-La Roche"
+      },
+      {
+        "name": "Crizotinib",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Hoffmann-La Roche"
+      },
+      {
+        "name": "QL2107",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Qilu Pharmaceutical Co., Ltd."
+      },
+      {
+        "name": "Keytruda®",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Qilu Pharmaceutical Co., Ltd."
+      }
+    ]
+  }
+}
