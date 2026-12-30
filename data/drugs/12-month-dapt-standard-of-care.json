@@ -1,0 +1,91 @@
+{
+  "drug_name": "12-month DAPT (Standard of care)",
+  "slug": "12-month-dapt-standard-of-care",
+  "enriched_at": "2026-12-30T14:56:12Z",
+  "source_trial_ids": [
+    "NCT05952206"
+  ],
+  "sponsors": [
+    {
+      "name": "iVascular S.L.U.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=iVascular%20S.L.U.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "2562100",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3932503",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=12-month%20DAPT%20%28Standard%20of%20care%29+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=12-month%20DAPT%20%28Standard%20of%20care%29+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=12-month%20DAPT%20%28Standard%20of%20care%29+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Coronary Artery Disease",
+    "slug": "coronary-artery-disease"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05952206",
+      "title": "Ischemic and Bleeding Outcomes After Angiolite Stent Implantation and an Abbreviated Dual Antiplatelet Therapy",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05952206",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "34096012",
+        "title": "A new approach to ticagrelor-based de-escalation of antiplatelet therapy after acute coronary syndrome. A rationale for a randomized, double-blind, placebo-controlled, investigator-initiated, multicenter clinical study.",
+        "pubdate": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34096012/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "[O-15]-Water PET Myocardial Perfusion Imaging (MPI)",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: MedTrace Pharma A/S"
+      },
+      {
+        "name": "Inclisiran sodium 300 mg",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Novartis Pharmaceuticals"
+      }
+    ]
+  }
+}

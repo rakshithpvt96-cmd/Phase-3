@@ -1,7 +1,7 @@
 {
   "drug_name": "furmonertinib 240 mg oral, daily",
   "slug": "furmonertinib-240-mg-oral-daily",
-  "enriched_at": "2026-12-23T14:43:57Z",
+  "enriched_at": "2026-12-30T14:59:34Z",
   "source_trial_ids": [
     "NCT05607550"
   ],
@@ -63,6 +63,32 @@
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Dato-DXd",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AstraZeneca"
+      },
+      {
+        "name": "Osimertinib",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AstraZeneca"
+      },
+      {
+        "name": "Pemetrexed",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AstraZeneca"
+      },
+      {
+        "name": "Carboplatin",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AstraZeneca"
+      },
+      {
+        "name": "Cisplatin",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AstraZeneca"
+      }
+    ]
   }
 }

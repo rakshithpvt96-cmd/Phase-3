@@ -1,0 +1,99 @@
+{
+  "drug_name": "Leucovorin and 5-FU",
+  "slug": "leucovorin-and-5-fu",
+  "enriched_at": "2026-12-30T15:09:51Z",
+  "source_trial_ids": [
+    "NCT06951503"
+  ],
+  "sponsors": [
+    {
+      "name": "Akeso",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Akeso&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "4492",
+      "generic_name": "fluorouracil",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL1201138",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Leucovorin%20and%205-FU+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Leucovorin%20and%205-FU+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Leucovorin%20and%205-FU+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Colorectal Adenocarcinoma",
+    "slug": "colorectal-adenocarcinoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT06951503",
+      "title": "AK112 and Chemotherapy in First-line Metastatic Colorectal Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06951503",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43203474",
+        "title": "Clinical Outcomes and Adverse Effects of Modified FOLFIRINOX for Advanced Urachal Cancer: A Nonrandomized Clinical Trial.",
+        "pubdate": "2026 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43203474/"
+      },
+      {
+        "pmid": "43082482",
+        "title": "Update on the Systemic Treatment of Biliary Tract Cancer in Canada.",
+        "pubdate": "2026 Nov 19",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43082482/"
+      },
+      {
+        "pmid": "42976418",
+        "title": "Pembrolizumab plus FLOT as neoadjuvant and adjuvant therapy in locally advanced gastric and gastroesophageal junction cancer: analysis of the FLOT cohort from the phase 3 KEYNOTE-585 study.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42976418/"
+      },
+      {
+        "pmid": "42955495",
+        "title": "Treatment Options After Recurrence Following Perioperative Durvalumab Plus FLOT for Gastric and Gastroesophageal Junction Adenocarcinoma: A Biology-First Sequencing Framework.",
+        "pubdate": "2026 Oct 28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42955495/"
+      },
+      {
+        "pmid": "42914998",
+        "title": "Perioperative chemotherapy and stereotactic body radiotherapy versus perioperative chemotherapy alone in patients with high-risk, localised pancreatic cancer (MASTERPLAN): an open-label, phase 2, multicentre, randomised trial of the Australasian Gastro-Intestinal Trials Group.",
+        "pubdate": "2026 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42914998/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

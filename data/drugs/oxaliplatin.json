@@ -1,11 +1,18 @@
 {
   "drug_name": "Oxaliplatin",
   "slug": "oxaliplatin",
-  "enriched_at": "2026-12-28T17:38:21Z",
+  "enriched_at": "2026-12-30T15:10:51Z",
   "source_trial_ids": [
-    "NCT06177041"
+    "NCT06177041",
+    "NCT06951503"
   ],
   "sponsors": [
+    {
+      "name": "Akeso",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Akeso&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "FutureGen Biopharmaceutical (Beijing) Co., Ltd",
       "ticker": null,
@@ -59,6 +66,13 @@
       "title": "M108 Plus CAPOX Versus Placebo Plus CAPOX as First-line Treatment for Claudin (CLDN) 18.2-Positive, HER2-Negative, PD-L1 CPS<5, Locally Advanced Unresectable or Metastatic Gastric or Gastroesophageal Junction (GEJ) Adenocarcinoma.",
       "status": "RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06177041",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT06951503",
+      "title": "AK112 and Chemotherapy in First-line Metastatic Colorectal Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06951503",
       "has_results": false
     }
   ],

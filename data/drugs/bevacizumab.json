@@ -1,12 +1,13 @@
 {
   "drug_name": "Bevacizumab",
   "slug": "bevacizumab",
-  "enriched_at": "2026-12-18T13:43:57Z",
+  "enriched_at": "2026-12-30T14:57:20Z",
   "source_trial_ids": [
     "NCT05654454",
     "NCT06109272",
     "NCT06496971",
-    "NCT06618664"
+    "NCT06618664",
+    "NCT06951503"
   ],
   "sponsors": [
     {
@@ -14,6 +15,12 @@
       "ticker": "ABBV",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Akeso",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Akeso&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Mabscale, LLC",
@@ -96,11 +103,36 @@
       "status": "RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06618664",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT06951503",
+      "title": "AK112 and Chemotherapy in First-line Metastatic Colorectal Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06951503",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43246730",
+        "title": "Fecal microbiota transplantation combined with QL1706, bevacizumab and XELOX as first-line treatment for advanced MSS-type colorectal cancer with liver metastasis: study protocol for a prospective, multicenter, single-arm phase II trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43246730/"
+      },
+      {
+        "pmid": "43245260",
+        "title": "Anti-vascular endothelial growth factor therapy for corneal neovascularization in sterile inflammatory conditions: A systematic review.",
+        "pubdate": "2027 Jan 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43245260/"
+      },
+      {
+        "pmid": "43239384",
+        "title": "Durable Disease Control Exceeding Two Years with Fruquintinib After Progression on Bevacizumab and Ramucirumab in KRAS G12D-Mutant, Microsatellite-Stable Metastatic Colorectal Cancer: A Case Report and Literature Review.",
+        "pubdate": "2026 Dec 18",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43239384/"
+      },
       {
         "pmid": "43161754",
         "title": "Possible triggering of psychotic symptoms after repeated intravitreal bevacizumab exposure in a polymedicated geriatric patient: a case report.",
@@ -112,24 +144,6 @@
         "title": "Tislelizumab, Bevacizumab, and Chemotherapy in PD-L1-Positive, RAS-Mutant Metastatic Colorectal Cancer: A Phase II Clinical Trial.",
         "pubdate": "2026 Dec 7",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43146807/"
-      },
-      {
-        "pmid": "43141778",
-        "title": "CAPRI-3: a randomized phase III clinical trial evaluating continuation of cetuximab beyond first-line progression in patients with molecularly selected metastatic colorectal cancer.",
-        "pubdate": "2026 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43141778/"
-      },
-      {
-        "pmid": "43140348",
-        "title": "Radiation-Induced Brain Injury: A Narrative Review of Clinical Manifestations, Diagnosis, and Management.",
-        "pubdate": "2026 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43140348/"
-      },
-      {
-        "pmid": "43134011",
-        "title": "Plain language summary of BREAKWATER Cohort 3: Potential benefit of encorafenib plus cetuximab with FOLFIRI for BRAF-mutant metastatic colorectal cancer.",
-        "pubdate": "2026 Dec 4",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43134011/"
       }
     ]
   },

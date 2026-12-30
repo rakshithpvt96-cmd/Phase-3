@@ -1,13 +1,20 @@
 {
   "drug_name": "Irinotecan",
   "slug": "irinotecan",
-  "enriched_at": "2026-12-16T02:54:12Z",
+  "enriched_at": "2026-12-30T15:00:28Z",
   "source_trial_ids": [
     "NCT06194734",
     "NCT06351020",
-    "NCT06356311"
+    "NCT06356311",
+    "NCT06951503"
   ],
   "sponsors": [
+    {
+      "name": "Akeso",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Akeso&type=10-K&dateb=&owner=include&count=40"
+    },
     {
       "name": "Beijing Konruns Pharmaceutical Co., Ltd.",
       "ticker": null,
@@ -88,11 +95,36 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT06356311",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT06951503",
+      "title": "AK112 and Chemotherapy in First-line Metastatic Colorectal Cancer",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT06951503",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43239384",
+        "title": "Durable Disease Control Exceeding Two Years with Fruquintinib After Progression on Bevacizumab and Ramucirumab in KRAS G12D-Mutant, Microsatellite-Stable Metastatic Colorectal Cancer: A Case Report and Literature Review.",
+        "pubdate": "2026 Dec 18",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43239384/"
+      },
+      {
+        "pmid": "43206480",
+        "title": "Longitudinal ctDNA profiling to guide anti-EGFR rechallenge in metastatic colorectal cancer: a prospective single-arm phase II trial.",
+        "pubdate": "2026 Sep 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206480/"
+      },
+      {
+        "pmid": "43203474",
+        "title": "Clinical Outcomes and Adverse Effects of Modified FOLFIRINOX for Advanced Urachal Cancer: A Nonrandomized Clinical Trial.",
+        "pubdate": "2026 Dec 1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43203474/"
+      },
       {
         "pmid": "43182829",
         "title": "Adebrelimab beyond progression plus chemotherapy or targeted therapy as second-line treatment for extensive-stage small cell lung cancer (Able): A single-arm, exploratory trial.",
@@ -104,24 +136,6 @@
         "title": "Tislelizumab, Bevacizumab, and Chemotherapy in PD-L1-Positive, RAS-Mutant Metastatic Colorectal Cancer: A Phase II Clinical Trial.",
         "pubdate": "2026 Dec 7",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43146807/"
-      },
-      {
-        "pmid": "43143305",
-        "title": "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial.",
-        "pubdate": "2026 Dec 5",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43143305/"
-      },
-      {
-        "pmid": "43019770",
-        "title": "Interpretable Prediction of Lymphopenia Following Neoadjuvant Chemoradiotherapy for rectal Cancer: An Analysis of the ARISTOTLE randomized phase 3 Trial.",
-        "pubdate": "2026 Oct 14",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43019770/"
-      },
-      {
-        "pmid": "43018949",
-        "title": "Izalontamab Brengitecan in Recurrent or Metastatic Esophageal Squamous Cell Carcinoma: The PANKU-Esophagus01 Randomized Clinical Trial.",
-        "pubdate": "2026 Nov 12",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43018949/"
       }
     ]
   },

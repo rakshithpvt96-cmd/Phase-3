@@ -1,6 +1,168 @@
 {
-  "generated_at": "2026-12-29T16:59:33Z",
-  "new_trial_count": 0,
-  "new_trials": [],
-  "removed_trial_ids": []
+  "generated_at": "2026-12-30T14:55:38Z",
+  "new_trial_count": 3,
+  "new_trials": [
+    {
+      "nct_id": "NCT05952206",
+      "title": "Ischemic and Bleeding Outcomes After Angiolite Stent Implantation and an Abbreviated Dual Antiplatelet Therapy",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "iVascular S.L.U.",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2027-01-13",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "interventions": [
+        {
+          "name": "Angiolite: Sirolimus-eluting stent",
+          "type": "DEVICE"
+        },
+        {
+          "name": "Xience: Everolimus-eluting stent",
+          "type": "DEVICE"
+        },
+        {
+          "name": "1-month DAPT",
+          "type": "DRUG"
+        },
+        {
+          "name": "12-month DAPT (Standard of care)",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "1-month DAPT",
+        "12-month DAPT (Standard of care)"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT05952206",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "iVascular S.L.U.",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=iVascular%20S.L.U.&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-30T14:55:38Z"
+      }
+    },
+    {
+      "nct_id": "NCT06706817",
+      "title": "A Study to Investigate Changes in Symptoms in Adult Participants With Chronic Rhinosinusitis With Nasal Polyposis Initiating Treatment With Tezepelumab",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "AstraZeneca",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2027-01-13",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Chronic Rhinosinusitis With Nasal Polyps"
+      ],
+      "interventions": [
+        {
+          "name": "Tezepelumab",
+          "type": "COMBINATION_PRODUCT"
+        }
+      ],
+      "drug_names": [],
+      "url": "https://clinicaltrials.gov/study/NCT06706817",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "AstraZeneca",
+        "ticker": "AZN",
+        "cik": "0000901832",
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000901832&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-30T14:55:24Z"
+      }
+    },
+    {
+      "nct_id": "NCT06951503",
+      "title": "AK112 and Chemotherapy in First-line Metastatic Colorectal Cancer",
+      "status": "RECRUITING",
+      "phases": [
+        "PHASE3"
+      ],
+      "sponsor": "Akeso",
+      "sponsor_class": "INDUSTRY",
+      "primary_completion_date": "2027-01-13",
+      "primary_completion_date_type": "ESTIMATED",
+      "window": "upcoming",
+      "conditions": [
+        "Colorectal Adenocarcinoma"
+      ],
+      "interventions": [
+        {
+          "name": "AK112",
+          "type": "DRUG"
+        },
+        {
+          "name": "Oxaliplatin",
+          "type": "DRUG"
+        },
+        {
+          "name": "Irinotecan",
+          "type": "DRUG"
+        },
+        {
+          "name": "Leucovorin and 5-FU",
+          "type": "DRUG"
+        },
+        {
+          "name": "Bevacizumab",
+          "type": "DRUG"
+        }
+      ],
+      "drug_names": [
+        "AK112",
+        "Oxaliplatin",
+        "Irinotecan",
+        "Leucovorin and 5-FU",
+        "Bevacizumab"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06951503",
+      "has_results": false,
+      "results_first_post_date": null,
+      "company_info": {
+        "sponsor": "Akeso",
+        "ticker": null,
+        "cik": null,
+        "market_cap": null,
+        "market_cap_display": null,
+        "market_cap_asof": null,
+        "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Akeso&type=10-K&dateb=&owner=include&count=40",
+        "cached_at": "2026-12-27T14:16:42Z"
+      }
+    }
+  ],
+  "removed_trial_ids": [
+    "NCT03094429",
+    "NCT04167358",
+    "NCT04603807",
+    "NCT04895241",
+    "NCT05116462",
+    "NCT05288179",
+    "NCT05372718",
+    "NCT05557838",
+    "NCT05989542",
+    "NCT06534892",
+    "NCT06735391",
+    "NCT06903338",
+    "NCT06958692",
+    "NCT07265284",
+    "NCT07356349"
+  ]
 }
