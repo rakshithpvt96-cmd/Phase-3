@@ -1,0 +1,120 @@
+{
+  "drug_name": "608 dose",
+  "slug": "608-dose",
+  "enriched_at": "2026-12-31T15:08:08Z",
+  "source_trial_ids": [
+    "NCT07261644"
+  ],
+  "sponsors": [
+    {
+      "name": "Sunshine Guojian Pharmaceutical (Shanghai) Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sunshine%20Guojian%20Pharmaceutical%20%28Shanghai%29%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "rxnorm": {
+      "rxcui": "1723387",
+      "generic_name": null,
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3697289",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=608%20dose+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=608%20dose+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=608%20dose+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Ankylosing Spondylitis",
+    "slug": "ankylosing-spondylitis"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT07261644",
+      "title": "A Study to Evaluate the Efficacy and Safety of 608 in Adult Subjects With Active Ankylosing Spondylitis(AS)",
+      "status": "RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07261644",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "42611163",
+        "title": "Efficacy and Safety of SSGJ-608 in Moderate-to-Severe Plaque Psoriasis: A Pivotal Multicenter, Double-Blind, Placebo-Controlled, Randomized, Phase III Clinical Trial.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42611163/"
+      },
+      {
+        "pmid": "42569309",
+        "title": "Phase I trial and pharmacokinetic study of berubicin (RTA 744) in patients with recurrent or refractory high-grade gliomas.",
+        "pubdate": "2026 Jan-Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42569309/"
+      },
+      {
+        "pmid": "42344898",
+        "title": "SSGJ-608 in moderate-to-severe plaque psoriasis: a multicenter, randomized, open-label, phase 3 study.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42344898/"
+      },
+      {
+        "pmid": "42251859",
+        "title": "Cagrilintide-semaglutide (CagriSema) versus semaglutide or cagrilintide in people with type 2 diabetes (REIMAGINE 2): a double-blind, randomised, controlled, phase 3 study.",
+        "pubdate": "2026 Aug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42251859/"
+      },
+      {
+        "pmid": "42020129",
+        "title": "Effects of nurse-led shared decision-making on low-dose CT uptake and screening outcomes in high-risk populations: a systematic review and meta-analysis.",
+        "pubdate": "2026 Apr 22",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42020129/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "LNK01001",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Lynk Pharmaceuticals Co., Ltd"
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Lynk Pharmaceuticals Co., Ltd"
+      },
+      {
+        "name": "Jitongning tablets",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Tasly Pharmaceutical Group Co., Ltd"
+      },
+      {
+        "name": "a simulated agent of Jitongning tablets",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Tasly Pharmaceutical Group Co., Ltd"
+      }
+    ]
+  }
+}

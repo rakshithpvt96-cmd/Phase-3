@@ -1,7 +1,7 @@
 {
   "drug_name": "Placebo",
   "slug": "placebo",
-  "enriched_at": "2026-12-28T17:36:00Z",
+  "enriched_at": "2026-12-31T15:07:59Z",
   "source_trial_ids": [
     "NCT02428218",
     "NCT03767244",
@@ -10,12 +10,9 @@
     "NCT04498117",
     "NCT04637282",
     "NCT04842617",
-    "NCT04849728",
-    "NCT04895241",
     "NCT04957550",
     "NCT05066217",
     "NCT05115110",
-    "NCT05116462",
     "NCT05327114",
     "NCT05360446",
     "NCT05397639",
@@ -32,12 +29,10 @@
     "NCT05824065",
     "NCT06132893",
     "NCT06177041",
-    "NCT06200207",
     "NCT06239311",
     "NCT06245408",
     "NCT06284265",
     "NCT06297603",
-    "NCT06309966",
     "NCT06339008",
     "NCT06341335",
     "NCT06413433",
@@ -64,7 +59,6 @@
     "NCT06842823",
     "NCT06850805",
     "NCT06914895",
-    "NCT06958692",
     "NCT06962280",
     "NCT06972264",
     "NCT06994650",
@@ -81,7 +75,7 @@
     "NCT07246889",
     "NCT07249632",
     "NCT07251309",
-    "NCT07265284",
+    "NCT07261644",
     "NCT07285291",
     "NCT07363720",
     "NCT07365826",
@@ -159,12 +153,6 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Biohaven%20Therapeutics%20Ltd.&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "CSPC Ouyi Pharmaceutical Co., Ltd.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=CSPC%20Ouyi%20Pharmaceutical%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "CanariaBio Inc.",
@@ -275,22 +263,10 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Innovent%20Biologics%20%28Suzhou%29%20Co.%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     },
     {
-      "name": "Innovent Biopharmaceutical Technology (Hangzhou) Co., LTD.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Innovent%20Biopharmaceutical%20Technology%20%28Hangzhou%29%20Co.%2C%20LTD.&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
       "name": "Insmed Incorporated",
       "ticker": "INSM",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001104506&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Inventiva Pharma",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Inventiva%20Pharma&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Janssen Research & Development, LLC",
@@ -359,12 +335,6 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Novartis%20Pharmaceuticals&type=10-K&dateb=&owner=include&count=40"
     },
     {
-      "name": "Novo Nordisk A/S",
-      "ticker": "NVO",
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000353278&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
       "name": "Oncternal Therapeutics, Inc",
       "ticker": null,
       "market_cap_display": null,
@@ -411,6 +381,12 @@
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Shanghai%20Jiaolian%20Drug%20Research%20and%20Development%20Co.%2C%20Ltd&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Sunshine Guojian Pharmaceutical (Shanghai) Co., Ltd.",
+      "ticker": null,
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Sunshine%20Guojian%20Pharmaceutical%20%28Shanghai%29%20Co.%2C%20Ltd.&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Suven Life Sciences Limited",
@@ -510,8 +486,8 @@
     }
   },
   "condition": {
-    "raw": "NASH - Nonalcoholic Steatohepatitis",
-    "slug": "nash-nonalcoholic-steatohepatitis"
+    "raw": "Type 2 Diabetes",
+    "slug": "type-2-diabetes"
   },
   "source_trials": [
     {
@@ -564,20 +540,6 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT04849728",
-      "title": "A Phase 3 Study Evaluating Efficacy and Safety of Lanifibranor Followed by an Active Treatment Extension in Adult Patients With (NASH) and Fibrosis Stages F2 and F3 ( NATiV3 )",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT04849728",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT04895241",
-      "title": "A Study to Learn About the Safety of Litifilimab (BIIB059) Injections and Whether They Can Improve Symptoms of Adult Participants Who Have Systemic Lupus Erythematosus",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT04895241",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT04957550",
       "title": "To Evaluate the Efficacy and Safety of SHR0302 Tablet in Subjects of Active Psoriatic Arthritis",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -596,13 +558,6 @@
       "title": "A Study to Investigate the Safety and Efficacy of RO7204239 in Combination With Risdiplam (RO7034067) in Participants With Spinal Muscular Atrophy",
       "status": "COMPLETED",
       "url": "https://clinicaltrials.gov/study/NCT05115110",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT05116462",
-      "title": "Neoadjuvant and Adjuvant Therapy Studies of Sindilizumab in Resectable Lung Cancer",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT05116462",
       "has_results": false
     },
     {
@@ -718,13 +673,6 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT06200207",
-      "title": "A Research Study Looking Into How Ziltivekimab Works Compared to Placebo in Participants With Heart Failure and Inflammation",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06200207",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT06239311",
       "title": "Efficacy and Safety of Methotrexate Versus Placebo in Adults With Atopic Dermatitis.",
       "status": "RECRUITING",
@@ -750,13 +698,6 @@
       "title": "Effect of Retatrutide Compared With Placebo in Participants With Type 2 Diabetes and Moderate or Severe Renal Impairment, With Inadequate Glycemic Control on Basal Insulin, With or Without Metformin and/or SGLT2 Inhibitor (TRANSCEND-T2D-3)",
       "status": "COMPLETED",
       "url": "https://clinicaltrials.gov/study/NCT06297603",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT06309966",
-      "title": "Study to Determine if BHV-7000 is Effective and Safe in Adults With Refractory Focal Onset Epilepsy",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06309966",
       "has_results": false
     },
     {
@@ -942,13 +883,6 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT06958692",
-      "title": "A Trial of Dextromethorphan and Bupropion Sustained-Release Tablets in Patients With Major Depressive Disorder",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06958692",
-      "has_results": false
-    },
-    {
       "nct_id": "NCT06962280",
       "title": "A Long-Term Study of Tirzepatide (LY3298176) in Adults With Type 1 Diabetes and Obesity or Overweight",
       "status": "ACTIVE_NOT_RECRUITING",
@@ -1061,10 +995,10 @@
       "has_results": false
     },
     {
-      "nct_id": "NCT07265284",
-      "title": "A Study to Evaluate Efficacy and Safety of IBI112 in Adolescent Participants With Moderate to Severe Plaque Psoriasis",
+      "nct_id": "NCT07261644",
+      "title": "A Study to Evaluate the Efficacy and Safety of 608 in Adult Subjects With Active Ankylosing Spondylitis(AS)",
       "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT07265284",
+      "url": "https://clinicaltrials.gov/study/NCT07261644",
       "has_results": false
     },
     {
@@ -1142,40 +1076,81 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43245068",
-        "title": "Melatonin Improves Prognosis in Inflammatory Bowel Disease Patients: A Randomized Controlled Study.",
-        "pubdate": "2026 Dec 28",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43245068/"
+        "pmid": "43259241",
+        "title": "Statistical performance of quantitative histologic endpoints for clinical trials in celiac disease.",
+        "pubdate": "2027 Dec",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43259241/"
       },
       {
-        "pmid": "43244382",
-        "title": "Maltobionic Acid Suppresses Postprandial Glycemic Responses and Modulates Intestinal Carbohydrate Metabolism.",
-        "pubdate": "2026 Dec 28",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43244382/"
+        "pmid": "43259027",
+        "title": "Impact of Sodium-Glucose Cotransporter Inhibitors on Urolithiasis: A Network Meta-analysis of Randomized Clinical Trial Data.",
+        "pubdate": "2026 Dec 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43259027/"
       },
       {
-        "pmid": "43244184",
-        "title": "Dapagliflozin to prevent cognitive decline after ischemic stroke in type 2 diabetes: a randomized, open-label clinical trial.",
-        "pubdate": "2026 Dec 27",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43244184/"
+        "pmid": "43258720",
+        "title": "Early peri-implant inflammatory response following adjunctive local melatonin administration during surgical treatment of peri-implantitis: a randomized pilot trial.",
+        "pubdate": "2026 Dec 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258720/"
       },
       {
-        "pmid": "43243323",
-        "title": "Additive Benefits of Semaglutide for open-AngLe glaucoma: an Opportunity for Neuroprotection (ABSALON) - study protocol for a randomised, double-masked, placebo-controlled trial.",
-        "pubdate": "2026 Dec 26",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43243323/"
-      },
-      {
-        "pmid": "43242092",
-        "title": "Randomized, Double-Blind, Placebo-Controlled Study of Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of the PIKfyve Inhibitor VRG50635.",
+        "pmid": "43258580",
+        "title": "First-line bemarituzumab plus mFOLFOX6 versus placebo plus mFOLFOX6 for FGFR2b-overexpressing, advanced gastric or gastro-oesophageal junction cancer (FORTITUDE-101): a randomised, double-blind, phase 3 study.",
         "pubdate": "2027 Jan",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43242092/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258580/"
+      },
+      {
+        "pmid": "43257516",
+        "title": "[Efficacy and safety of Cortexin in the acute phase of ischemic stroke. (Results from a multicenter, randomized, double-blind, placebo-controlled study)].",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43257516/"
       }
     ]
   },
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "Farxiga® (dapagliflozin) + Onglyza® (saxagliptin) + Metformin Oral Mix Treat type 2 diabetes",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Han Xu, M.D., Ph.D., FAPCR, Medical Director,, IRB Chair"
+      },
+      {
+        "name": "China Import (dapagliflozin) + China Import (saxagliptin) + Metformin Oral Mix Treat type 2 diabetes",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Han Xu, M.D., Ph.D., FAPCR, Medical Director,, IRB Chair"
+      },
+      {
+        "name": "Retatrutide",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Eli Lilly and Company"
+      },
+      {
+        "name": "CMG190303(Dapagliflozin/Rosuvastatin)",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: CMG Pharmaceutical Co. Ltd"
+      },
+      {
+        "name": "Comparator 1: Dapagliflozin/Rosuvastatin placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: CMG Pharmaceutical Co. Ltd"
+      },
+      {
+        "name": "Rosuvastatin/Dapagliflozin placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: CMG Pharmaceutical Co. Ltd"
+      },
+      {
+        "name": "QLG1091",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Qilu Pharmaceutical Co., Ltd."
+      },
+      {
+        "name": "Rybelsus",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: Qilu Pharmaceutical Co., Ltd."
+      }
+    ]
   }
 }
