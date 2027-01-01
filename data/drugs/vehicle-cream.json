@@ -1,10 +1,8 @@
 {
-  "drug_name": "Vehicle cream",
+  "drug_name": "Vehicle Cream",
   "slug": "vehicle-cream",
-  "enriched_at": "2026-12-25T14:42:59Z",
+  "enriched_at": "2027-01-01T15:54:59Z",
   "source_trial_ids": [
-    "NCT06403501",
-    "NCT06958211",
     "NCT06959225",
     "NCT07186413"
   ],
@@ -20,12 +18,6 @@
       "ticker": "INCY",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879169&type=10-K&dateb=&owner=include&count=40"
-    },
-    {
-      "name": "Zhejiang Sunshine Mandi Pharmaceutical Co.,Ltd.",
-      "ticker": null,
-      "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Zhejiang%20Sunshine%20Mandi%20Pharmaceutical%20Co.%2CLtd.&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -53,30 +45,16 @@
     "dailymed_url": null,
     "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
     "further_reading": {
-      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Vehicle%20cream+mechanism+of+action",
-      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Vehicle%20cream+pharmacokinetics",
-      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Vehicle%20cream+efficacy+phase+3"
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Vehicle%20Cream+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Vehicle%20Cream+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=Vehicle%20Cream+efficacy+phase+3"
     }
   },
   "condition": {
-    "raw": "Acne Vulgaris",
-    "slug": "acne-vulgaris"
+    "raw": "Hidradenitis Suppurativa",
+    "slug": "hidradenitis-suppurativa"
   },
   "source_trials": [
-    {
-      "nct_id": "NCT06403501",
-      "title": "Efficacy and Safety of Clascoterone Cream 1% in Facial Acne Vulgaris",
-      "status": "RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06403501",
-      "has_results": false
-    },
-    {
-      "nct_id": "NCT06958211",
-      "title": "Study to Evaluate the Efficacy and Safety of Ruxolitinib Cream in Participants With Hidradenitis Suppurativa (TRuE-HS2)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT06958211",
-      "has_results": false
-    },
     {
       "nct_id": "NCT06959225",
       "title": "Study to Evaluate the Efficacy and Safety of Ruxolitinib Cream in Participants With Hidradenitis Suppurativa (TRuE-HS1)",
@@ -132,9 +110,19 @@
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
       {
-        "name": "Trifarotene",
+        "name": "Bimekizumab",
         "chembl_id": null,
-        "reason": "same indication trial, sponsor: Galderma R&D"
+        "reason": "same indication trial, sponsor: UCB Biopharma SRL"
+      },
+      {
+        "name": "Lutikizumab",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AbbVie"
+      },
+      {
+        "name": "Placebo",
+        "chembl_id": null,
+        "reason": "same indication trial, sponsor: AbbVie"
       }
     ]
   }

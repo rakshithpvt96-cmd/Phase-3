@@ -1,9 +1,10 @@
 {
   "drug_name": "Nivolumab",
   "slug": "nivolumab",
-  "enriched_at": "2026-12-02T04:08:22Z",
+  "enriched_at": "2027-01-01T15:51:57Z",
   "source_trial_ids": [
-    "NCT05678673"
+    "NCT05678673",
+    "NCT05987332"
   ],
   "sponsors": [
     {
@@ -11,6 +12,12 @@
       "ticker": "EXEL",
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000939767&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "IDEAYA Biosciences",
+      "ticker": "IDYA",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001676725&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -54,40 +61,47 @@
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05678673",
       "has_results": false
+    },
+    {
+      "nct_id": "NCT05987332",
+      "title": "IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05987332",
+      "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43258296",
+        "title": "Late censoring but still informative: When censoring immortalizes patients.",
+        "pubdate": "2026 Dec 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258296/"
+      },
+      {
+        "pmid": "43160232",
+        "title": "Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160232/"
+      },
+      {
+        "pmid": "43151035",
+        "title": "Nivolumab plus ipilimumab in T1aN0M0 renal cell carcinoma: a prospective phase 2 pilot study with 5-year follow-up.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151035/"
+      },
+      {
+        "pmid": "43140736",
+        "title": "Baseline and early on-treatment immune profiling in patients with pleural mesothelioma on dual immune checkpoint inhibition.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140736/"
+      },
+      {
         "pmid": "43105172",
         "title": "Dual immune checkpoint blockade in advanced well-differentiated neuroendocrine tumors, a phase II clinical trial.",
         "pubdate": "2026",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43105172/"
-      },
-      {
-        "pmid": "43085380",
-        "title": "Population characteristics and induction treatment outcomes of patients with metastatic clear-cell renal cell carcinoma treated with ipilimumab plus nivolumab (A031704/PDIGREE): an adaptive, randomised, open-label, phase 3 trial.",
-        "pubdate": "2026 Nov 25",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43085380/"
-      },
-      {
-        "pmid": "43079417",
-        "title": "Clinical characteristics and management of nivolumab-induced hypophysitis: retrospective analysis based on case reports.",
-        "pubdate": "2026 Sep 2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43079417/"
-      },
-      {
-        "pmid": "43057628",
-        "title": "Nivolumab Plus Ipilimumab as First-Line Treatment for Patients With Metastatic Non-Small Cell Lung Cancer: Final, 7.5-Year Outcomes From CheckMate 227.",
-        "pubdate": "2026 Nov 19",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43057628/"
-      },
-      {
-        "pmid": "43047908",
-        "title": "A phase II basket trial of dual anti-CTLA-4 and anti-PD-1 blockade in rare tumors (DART) SWOG S1609: the small bowel tumor cohort.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43047908/"
       }
     ]
   },

@@ -1,10 +1,12 @@
 {
   "drug_name": "Pembrolizumab",
   "slug": "pembrolizumab",
-  "enriched_at": "2026-12-29T15:42:16Z",
+  "enriched_at": "2027-01-01T15:52:20Z",
   "source_trial_ids": [
     "NCT04634877",
+    "NCT05608291",
     "NCT05609968",
+    "NCT05987332",
     "NCT06151574",
     "NCT06430866",
     "NCT06448312",
@@ -24,10 +26,22 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Boehringer%20Ingelheim&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "IDEAYA Biosciences",
+      "ticker": "IDYA",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001676725&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "Merck Sharp & Dohme LLC",
       "ticker": null,
       "market_cap_display": null,
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Merck%20Sharp%20%26%20Dohme%20LLC&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
+      "name": "Regeneron Pharmaceuticals",
+      "ticker": "REGN",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000872589&type=10-K&dateb=&owner=include&count=40"
     },
     {
       "name": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",
@@ -79,10 +93,24 @@
       "has_results": false
     },
     {
+      "nct_id": "NCT05608291",
+      "title": "A Trial to See if the Combination of Fianlimab With Cemiplimab Works Better Than Pembrolizumab for Preventing or Delaying Melanoma From Coming Back After it Has Been Removed With Surgery",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05608291",
+      "has_results": false
+    },
+    {
       "nct_id": "NCT05609968",
       "title": "Study of Pembrolizumab (MK-3475) Monotherapy Versus Sacituzumab Govitecan in Combination With Pembrolizumab for Participants With Metastatic Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-3475-D46)",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05609968",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT05987332",
+      "title": "IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05987332",
       "has_results": false
     },
     {
@@ -118,6 +146,18 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
+        "pmid": "43258976",
+        "title": "Perioperative treatment in resectable hepatocellular carcinoma with lenvatinib plus pembrolizumab: a phase 2 multicentre prospective clinical trial with exploratory ctDNA biomarker analyses.",
+        "pubdate": "2026 Dec 30",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258976/"
+      },
+      {
+        "pmid": "43258296",
+        "title": "Late censoring but still informative: When censoring immortalizes patients.",
+        "pubdate": "2026 Dec 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258296/"
+      },
+      {
         "pmid": "43248405",
         "title": "Systemic ICIs in BCG-naïve high-risk non-muscle-invasive bladder cancer: the additive benefit to intravesical BCG. A critical narrative review of four pivotal phase 3 trials.",
         "pubdate": "2026",
@@ -134,18 +174,6 @@
         "title": "Post-concurrent chemoradiotherapy management of locally advanced cervical cancer: Observations, consolidation chemotherapy, and maintenance therapy (Review).",
         "pubdate": "2027 Feb",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43230006/"
-      },
-      {
-        "pmid": "43229009",
-        "title": "Companion diagnostics for pembrolizumab in patients with dMMR/MSI-H tumors.",
-        "pubdate": "2026 Sep 23",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43229009/"
-      },
-      {
-        "pmid": "43227161",
-        "title": "Evaluation of costs and outcomes associated with first-line treatment with pembrolizumab in combination with enfortumab vedotin in adult patients with unresectable or metastatic urothelial carcinoma in Italy.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43227161/"
       }
     ]
   },

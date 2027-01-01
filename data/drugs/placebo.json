@@ -1,7 +1,7 @@
 {
   "drug_name": "Placebo",
   "slug": "placebo",
-  "enriched_at": "2026-12-31T15:07:59Z",
+  "enriched_at": "2027-01-01T15:52:44Z",
   "source_trial_ids": [
     "NCT02428218",
     "NCT03767244",
@@ -18,6 +18,7 @@
     "NCT05397639",
     "NCT05431179",
     "NCT05531565",
+    "NCT05608291",
     "NCT05649748",
     "NCT05653349",
     "NCT05672576",
@@ -371,6 +372,12 @@
       "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=ReAlta%20Life%20Sciences%2C%20Inc.&type=10-K&dateb=&owner=include&count=40"
     },
     {
+      "name": "Regeneron Pharmaceuticals",
+      "ticker": "REGN",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000872589&type=10-K&dateb=&owner=include&count=40"
+    },
+    {
       "name": "RemeGen Co., Ltd.",
       "ticker": null,
       "market_cap_display": null,
@@ -593,6 +600,13 @@
       "title": "A 2-Part Study to Learn Whether Litifilimab (BIIB059) Injections Can Improve Symptoms of Adult Participants Who Have Active Cutaneous Lupus Erythematosus",
       "status": "ACTIVE_NOT_RECRUITING",
       "url": "https://clinicaltrials.gov/study/NCT05531565",
+      "has_results": false
+    },
+    {
+      "nct_id": "NCT05608291",
+      "title": "A Trial to See if the Combination of Fianlimab With Cemiplimab Works Better Than Pembrolizumab for Preventing or Delaying Melanoma From Coming Back After it Has Been Removed With Surgery",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05608291",
       "has_results": false
     },
     {
@@ -1076,34 +1090,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "43259241",
-        "title": "Statistical performance of quantitative histologic endpoints for clinical trials in celiac disease.",
-        "pubdate": "2027 Dec",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43259241/"
+        "pmid": "43263521",
+        "title": "Intravenous gamma-hydroxybutyrate to increase deep slow-wave sleep in critically ill patients (GAMMA-SLEEP): protocol for a single-centre, double-blind, randomised, placebo-controlled exploratory phase II trial.",
+        "pubdate": "2026 Dec 31",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43263521/"
       },
       {
-        "pmid": "43259027",
-        "title": "Impact of Sodium-Glucose Cotransporter Inhibitors on Urolithiasis: A Network Meta-analysis of Randomized Clinical Trial Data.",
+        "pmid": "43263490",
+        "title": "The Effect of Inhaled Salbutamol and Ipratropium Bromide in Improving the Outcomes of Transient Tachypnea of the Newborn: A Randomized Clinical Trial.",
         "pubdate": "2026 Dec 30",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43259027/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43263490/"
       },
       {
-        "pmid": "43258720",
-        "title": "Early peri-implant inflammatory response following adjunctive local melatonin administration during surgical treatment of peri-implantitis: a randomized pilot trial.",
-        "pubdate": "2026 Dec 30",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43258720/"
+        "pmid": "43263305",
+        "title": "Dupilumab Efficacy and Safety in COPD With Cardiovascular and Metabolic Comorbidities: A Pooled Analysis of the BOREAS and NOTUS Trials.",
+        "pubdate": "2026 Dec 31",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43263305/"
       },
       {
-        "pmid": "43258580",
-        "title": "First-line bemarituzumab plus mFOLFOX6 versus placebo plus mFOLFOX6 for FGFR2b-overexpressing, advanced gastric or gastro-oesophageal junction cancer (FORTITUDE-101): a randomised, double-blind, phase 3 study.",
-        "pubdate": "2027 Jan",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43258580/"
-      },
-      {
-        "pmid": "43257516",
-        "title": "[Efficacy and safety of Cortexin in the acute phase of ischemic stroke. (Results from a multicenter, randomized, double-blind, placebo-controlled study)].",
+        "pmid": "43262048",
+        "title": "Needling Depth in Acupuncture: Classical Principles and Implications for Pain Research.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43257516/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43262048/"
+      },
+      {
+        "pmid": "43261149",
+        "title": "Impact of dietary calanus oil on plasma lipid profiles in normolipidemic individuals.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43261149/"
       }
     ]
   },

@@ -1,0 +1,156 @@
+{
+  "drug_name": "Dacarbazine",
+  "slug": "dacarbazine",
+  "enriched_at": "2027-01-01T15:47:37Z",
+  "source_trial_ids": [
+    "NCT05987332"
+  ],
+  "sponsors": [
+    {
+      "name": "IDEAYA Biosciences",
+      "ticker": "IDYA",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001676725&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 135398738,
+    "iupac_name": "4-[(E)-dimethylaminodiazenyl]-1H-imidazole-5-carboxamide",
+    "molecular_formula": "C6H10N6O",
+    "molecular_weight": "182.18",
+    "canonical_smiles": null,
+    "inchikey": "FDKXTQMXEQVLRF-ZHACJKMWSA-N",
+    "rxnorm": {
+      "rxcui": "3098",
+      "generic_name": "dacarbazine",
+      "brand_names": []
+    }
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL476",
+    "target_chembl_id": "CHEMBL2311221",
+    "target_name": "DNA",
+    "mechanism_of_action_chembl": "DNA inhibitor"
+  },
+  "fda_label": {
+    "has_label": true,
+    "source": "openFDA",
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": "INDICATIONS AND USAGE Dacarbazine for Injection, USP is indicated in the treatment of metastatic malignant melanoma. In addition, dacarbazine is also indicated for Hodgkin's disease as a second-line therapy when used in combination with other effective agents.",
+    "boxed_warning": "WARNING It is recommended that dacarbazine be administered under the supervision of a qualified physician experienced in the use of cancer chemotherapeutic agents. 1.Hemopoietic depression is the most common toxicity with dacarbazine (see WARNINGS ). 2.Hepatic necrosis has been reported (see WARNINGS ). 3.Studies have demonstrated this agent to have a carcinogenic and teratogenic effect when used in animals. 4.In treatment of each patient, the physician must weigh carefully the possibility of achieving therapeutic benefit against the risk of toxicity.",
+    "openfda_brand_names": [
+      "Dacarbazine"
+    ],
+    "openfda_generic_names": [
+      "DACARBAZINE"
+    ],
+    "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d81315c-7021-4091-b703-ad135390c936",
+    "note": null,
+    "further_reading": null
+  },
+  "condition": {
+    "raw": "Metastatic Uveal Melanoma",
+    "slug": "metastatic-uveal-melanoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05987332",
+      "title": "IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05987332",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": [
+      {
+        "pmid": "43193568",
+        "title": "Evaluating the NFPp10a/NF5310 glioblastoma model as a faithful avatar for screening tumour microenvironment-targeted therapies.",
+        "pubdate": "2026 Sep 4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193568/"
+      },
+      {
+        "pmid": "43179356",
+        "title": "Quantitative Assessment and Clinical Relevance of Radiotherapy and Temozolomide Related Early and Late Cell Death in Grade 2 Diffuse Gliomas.",
+        "pubdate": "2026 Dec 12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179356/"
+      },
+      {
+        "pmid": "43204726",
+        "title": "",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43204726/"
+      },
+      {
+        "pmid": "42667569",
+        "title": "Summary of Research: Brentuximab Vedotin and Nivolumab in Combination with Chemotherapy for Nonbulky, Early-Stage Classical Hodgkin Lymphoma.",
+        "pubdate": "2026 Nov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42667569/"
+      },
+      {
+        "pmid": "42617191",
+        "title": "Interim Positron Emission Tomography-Adapted Treatment Strategies for Classic Hodgkin Lymphoma: Insights From Korean Real-World Data.",
+        "pubdate": "2026 Aug 17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42617191/"
+      }
+    ]
+  },
+  "related_drugs": {
+    "method": "chembl_same_target",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": [
+      {
+        "name": "DORNASE ALFA",
+        "chembl_id": "CHEMBL1201431",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "DESOXYRIBONUCLEASE",
+        "chembl_id": "CHEMBL1201459",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "GEMTUZUMAB OZOGAMICIN",
+        "chembl_id": "CHEMBL1201506",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "BENDAMUSTINE HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1201734",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "DACTINOMYCIN",
+        "chembl_id": "CHEMBL1554",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "CYCLOPHOSPHAMIDE",
+        "chembl_id": "CHEMBL1200796",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "MECHLORETHAMINE HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1201001",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "STREPTOZOCIN",
+        "chembl_id": "CHEMBL1977579",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "NELARABINE",
+        "chembl_id": "CHEMBL1201112",
+        "reason": "same target: DNA"
+      },
+      {
+        "name": "EPIRUBICIN HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1200981",
+        "reason": "same target: DNA"
+      }
+    ]
+  }
+}

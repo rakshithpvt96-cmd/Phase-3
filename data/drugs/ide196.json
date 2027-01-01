@@ -1,0 +1,70 @@
+{
+  "drug_name": "IDE196",
+  "slug": "ide196",
+  "enriched_at": "2027-01-01T15:49:40Z",
+  "source_trial_ids": [
+    "NCT05987332"
+  ],
+  "sponsors": [
+    {
+      "name": "IDEAYA Biosciences",
+      "ticker": "IDYA",
+      "market_cap_display": null,
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001676725&type=10-K&dateb=&owner=include&count=40"
+    }
+  ],
+  "identity": {
+    "pubchem_cid": 118873253,
+    "iupac_name": "3-amino-N-[3-(4-amino-4-methylpiperidin-1-yl)-2-pyridinyl]-6-[3-(trifluoromethyl)-2-pyridinyl]pyrazine-2-carboxamide",
+    "molecular_formula": "C22H23F3N8O",
+    "molecular_weight": "472.5",
+    "canonical_smiles": null,
+    "inchikey": "XXJXHXJWQSCNPX-UHFFFAOYSA-N",
+    "rxnorm": null
+  },
+  "mechanism": {
+    "chembl_id": "CHEMBL3982723",
+    "target_chembl_id": null,
+    "target_name": null,
+    "mechanism_of_action_chembl": null
+  },
+  "fda_label": {
+    "has_label": false,
+    "source": null,
+    "mechanism_of_action": null,
+    "pharmacokinetics": null,
+    "indications_and_usage": null,
+    "boxed_warning": null,
+    "openfda_brand_names": [],
+    "openfda_generic_names": [],
+    "dailymed_url": null,
+    "note": "No FDA label found -- likely investigational/unapproved. Data intentionally left blank rather than guessed.",
+    "further_reading": {
+      "mechanism_search": "https://pubmed.ncbi.nlm.nih.gov/?term=IDE196+mechanism+of+action",
+      "pharmacokinetics_search": "https://pubmed.ncbi.nlm.nih.gov/?term=IDE196+pharmacokinetics",
+      "efficacy_search": "https://pubmed.ncbi.nlm.nih.gov/?term=IDE196+efficacy+phase+3"
+    }
+  },
+  "condition": {
+    "raw": "Metastatic Uveal Melanoma",
+    "slug": "metastatic-uveal-melanoma"
+  },
+  "source_trials": [
+    {
+      "nct_id": "NCT05987332",
+      "title": "IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05987332",
+      "has_results": false
+    }
+  ],
+  "prior_results": {
+    "ctgov_results_urls": [],
+    "pubmed_articles": []
+  },
+  "related_drugs": {
+    "method": "ctgov_same_condition",
+    "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
+    "items": []
+  }
+}

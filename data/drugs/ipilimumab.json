@@ -1,16 +1,16 @@
 {
   "drug_name": "Ipilimumab",
   "slug": "ipilimumab",
-  "enriched_at": "2026-09-15T12:39:38Z",
+  "enriched_at": "2027-01-01T15:49:48Z",
   "source_trial_ids": [
-    "NCT04039607"
+    "NCT05987332"
   ],
   "sponsors": [
     {
-      "name": "Bristol-Myers Squibb",
-      "ticker": "BMY",
+      "name": "IDEAYA Biosciences",
+      "ticker": "IDYA",
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001676725&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -44,15 +44,15 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Hepatocellular Carcinoma",
-    "slug": "hepatocellular-carcinoma"
+    "raw": "Metastatic Uveal Melanoma",
+    "slug": "metastatic-uveal-melanoma"
   },
   "source_trials": [
     {
-      "nct_id": "NCT04039607",
-      "title": "A Study of Nivolumab in Combination With Ipilimumab in Participants With Advanced Hepatocellular Carcinoma",
-      "status": "COMPLETED",
-      "url": "https://clinicaltrials.gov/study/NCT04039607",
+      "nct_id": "NCT05987332",
+      "title": "IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05987332",
       "has_results": false
     }
   ],
@@ -60,34 +60,34 @@
     "ctgov_results_urls": [],
     "pubmed_articles": [
       {
-        "pmid": "42740907",
-        "title": "Avoidance of cardiac toxicity during the application of immune checkpoint inhibitors: a safety systematic review combining network meta-analysis and pharmacovigilance study.",
+        "pmid": "43160232",
+        "title": "Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.",
+        "pubdate": "2026 Dec 9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160232/"
+      },
+      {
+        "pmid": "43151035",
+        "title": "Nivolumab plus ipilimumab in T1aN0M0 renal cell carcinoma: a prospective phase 2 pilot study with 5-year follow-up.",
         "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42740907/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151035/"
       },
       {
-        "pmid": "42716079",
-        "title": "Development and external validation of a new prognostic model for metastatic clear cell renal cell carcinoma: a preregistered analysis using data from randomised clinical trials in the checkpoint inhibitor era.",
-        "pubdate": "2026 Sep 9",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42716079/"
+        "pmid": "43140736",
+        "title": "Baseline and early on-treatment immune profiling in patients with pleural mesothelioma on dual immune checkpoint inhibition.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140736/"
       },
       {
-        "pmid": "42692071",
-        "title": "Comparative Cost-Effectiveness Analysis of First-Line Immunotherapy for Advanced Melanoma Based on 10-Year Clinical Outcomes.",
-        "pubdate": "2026 Sep 3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42692071/"
+        "pmid": "43105172",
+        "title": "Dual immune checkpoint blockade in advanced well-differentiated neuroendocrine tumors, a phase II clinical trial.",
+        "pubdate": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43105172/"
       },
       {
-        "pmid": "42634746",
-        "title": "First-Line Nivolumab Plus Ipilimumab in Inoperable Epithelioid Malignant Pleural Mesothelioma: Real-World Experience From an Indian Tertiary Care Center.",
-        "pubdate": "2026 Jul",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42634746/"
-      },
-      {
-        "pmid": "42579028",
-        "title": "Nivolumab plus ipilimumab-based treatment in Japanese patients with metastatic non-small cell lung cancer and tumor PD-L1 < 1%: a pooled analysis.",
-        "pubdate": "2026 Aug 11",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42579028/"
+        "pmid": "43085380",
+        "title": "Population characteristics and induction treatment outcomes of patients with metastatic clear-cell renal cell carcinoma treated with ipilimumab plus nivolumab (A031704/PDIGREE): an adaptive, randomised, open-label, phase 3 trial.",
+        "pubdate": "2027 Jan",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43085380/"
       }
     ]
   },

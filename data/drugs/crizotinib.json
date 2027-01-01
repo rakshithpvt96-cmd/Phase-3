@@ -1,16 +1,16 @@
 {
   "drug_name": "Crizotinib",
   "slug": "crizotinib",
-  "enriched_at": "2026-12-16T02:52:44Z",
+  "enriched_at": "2027-01-01T15:47:25Z",
   "source_trial_ids": [
-    "NCT04603807"
+    "NCT05987332"
   ],
   "sponsors": [
     {
-      "name": "Hoffmann-La Roche",
-      "ticker": null,
+      "name": "IDEAYA Biosciences",
+      "ticker": "IDYA",
       "market_cap_display": null,
-      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Hoffmann-La%20Roche&type=10-K&dateb=&owner=include&count=40"
+      "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001676725&type=10-K&dateb=&owner=include&count=40"
     }
   ],
   "identity": {
@@ -50,21 +50,33 @@
     "further_reading": null
   },
   "condition": {
-    "raw": "Carcinoma, Non-Small-Cell Lung",
-    "slug": "carcinoma-non-small-cell-lung"
+    "raw": "Metastatic Uveal Melanoma",
+    "slug": "metastatic-uveal-melanoma"
   },
   "source_trials": [
     {
-      "nct_id": "NCT04603807",
-      "title": "A Study to Compare the Efficacy and Safety of Entrectinib and Crizotinib in Participants With Advanced or Metastatic ROS1 Non-small Cell Lung Cancer (NSCLC) With and Without Central Nervous System (CNS) Metastases",
+      "nct_id": "NCT05987332",
+      "title": "IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma",
       "status": "ACTIVE_NOT_RECRUITING",
-      "url": "https://clinicaltrials.gov/study/NCT04603807",
+      "url": "https://clinicaltrials.gov/study/NCT05987332",
       "has_results": false
     }
   ],
   "prior_results": {
     "ctgov_results_urls": [],
     "pubmed_articles": [
+      {
+        "pmid": "43250767",
+        "title": "Ensartinib vs Crizotinib for Anaplastic Lymphoma Kinase-Positive Non-Small Cell Lung Cancer: Brief report of Final Overall Survival, Efficacy, and Safety Results from the Phase 3 eXalt3 Study.",
+        "pubdate": "2026 Dec 28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43250767/"
+      },
+      {
+        "pmid": "43244066",
+        "title": "A Practical Guide to the Management of ALK- and ROS1-Rearranged NSCLC in Australia.",
+        "pubdate": "2026 Dec 27",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244066/"
+      },
       {
         "pmid": "42872552",
         "title": "A plain language summary of the 7-year results from the CROWN study: lorlatinib compared with crizotinib in people with ALK-positive non-small cell lung cancer.",
@@ -82,18 +94,6 @@
         "title": "Crizotinib versus observation or placebo for surgically resected early-stage ALK-positive non-small-cell lung cancer (Eastern Cooperative Oncology Group-American College of Radiology Imaging Network E4512): a phase 3 trial.",
         "pubdate": "2026 Nov",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42641639/"
-      },
-      {
-        "pmid": "42365776",
-        "title": "Real-world treatment sequencing and survival in ROS1-Rearranged NSCLC across evolving treatment eras: Findings from the AURORA multi-centre registry (AURORA-ROS1).",
-        "pubdate": "2026 Aug",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42365776/"
-      },
-      {
-        "pmid": "41704605",
-        "title": "ROS1-positive non-small cell lung cancer: from genomics to treatment decisions.",
-        "pubdate": "2026",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41704605/"
       }
     ]
   },
