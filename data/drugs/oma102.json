@@ -1,7 +1,7 @@
 {
   "drug_name": "OMA102",
   "slug": "oma102",
-  "enriched_at": "2026-12-25T15:00:43Z",
+  "enriched_at": "2027-01-01T16:03:34Z",
   "source_trial_ids": [
     "NCT05824065"
   ],
@@ -59,27 +59,6 @@
   "related_drugs": {
     "method": "ctgov_same_condition",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": [
-      {
-        "name": "Minoxidil Tablets",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Industrial Farmacéutica Cantabria, S.A."
-      },
-      {
-        "name": "Minoxidil Topical",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Industrial Farmacéutica Cantabria, S.A."
-      },
-      {
-        "name": "Placebo oral tablet",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Industrial Farmacéutica Cantabria, S.A."
-      },
-      {
-        "name": "Vehicle solution",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Industrial Farmacéutica Cantabria, S.A."
-      }
-    ]
+    "items": []
   }
 }
