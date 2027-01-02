@@ -1,7 +1,7 @@
 {
   "drug_name": "Elafibranor",
   "slug": "elafibranor",
-  "enriched_at": "2026-12-03T08:47:52Z",
+  "enriched_at": "2027-01-02T14:20:40Z",
   "source_trial_ids": [
     "NCT06730061"
   ],
@@ -27,10 +27,10 @@
     }
   },
   "mechanism": {
-    "chembl_id": null,
-    "target_chembl_id": null,
-    "target_name": null,
-    "mechanism_of_action_chembl": null
+    "chembl_id": "CHEMBL3707395",
+    "target_chembl_id": "CHEMBL239",
+    "target_name": "Peroxisome proliferator-activated receptor alpha",
+    "mechanism_of_action_chembl": "Peroxisome proliferator-activated receptor alpha agonist"
   },
   "fda_label": {
     "has_label": true,
@@ -98,8 +98,59 @@
     ]
   },
   "related_drugs": {
-    "method": "ctgov_same_condition",
+    "method": "chembl_same_target",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
-    "items": []
+    "items": [
+      {
+        "name": "CHOLINE FENOFIBRATE",
+        "chembl_id": "CHEMBL1201745",
+        "reason": "same target: Peroxisome proliferator-activated receptor alpha"
+      },
+      {
+        "name": "GEMFIBROZIL",
+        "chembl_id": "CHEMBL457",
+        "reason": "same target: Peroxisome proliferator-activated receptor alpha"
+      },
+      {
+        "name": "FENOFIBRATE",
+        "chembl_id": "CHEMBL672",
+        "reason": "same target: Peroxisome proliferator-activated receptor alpha"
+      },
+      {
+        "name": "CLOFIBRATE",
+        "chembl_id": "CHEMBL565",
+        "reason": "same target: Peroxisome proliferator-activated receptor alpha"
+      },
+      {
+        "name": "FENOFIBRIC ACID",
+        "chembl_id": "CHEMBL981",
+        "reason": "same target: Peroxisome proliferator-activated receptor alpha"
+      },
+      {
+        "name": "ZYH7",
+        "chembl_id": "CHEMBL3545093",
+        "reason": "same target: Peroxisome proliferator-activated receptor alpha"
+      },
+      {
+        "name": "CP-778875",
+        "chembl_id": "CHEMBL5314385",
+        "reason": "same target: Peroxisome proliferator-activated receptor alpha"
+      },
+      {
+        "name": "LY-518674",
+        "chembl_id": "CHEMBL424133",
+        "reason": "same target: Peroxisome proliferator-activated receptor alpha"
+      },
+      {
+        "name": "DRF-10945",
+        "chembl_id": "CHEMBL3545394",
+        "reason": "same target: Peroxisome proliferator-activated receptor alpha"
+      },
+      {
+        "name": "GW590735",
+        "chembl_id": "CHEMBL219586",
+        "reason": "same target: Peroxisome proliferator-activated receptor alpha"
+      }
+    ]
   }
 }

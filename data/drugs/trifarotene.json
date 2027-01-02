@@ -1,7 +1,7 @@
 {
   "drug_name": "Trifarotene",
   "slug": "trifarotene",
-  "enriched_at": "2026-12-03T08:49:53Z",
+  "enriched_at": "2027-01-02T14:40:40Z",
   "source_trial_ids": [
     "NCT07186413"
   ],
@@ -27,10 +27,10 @@
     }
   },
   "mechanism": {
-    "chembl_id": null,
-    "target_chembl_id": null,
-    "target_name": null,
-    "mechanism_of_action_chembl": null
+    "chembl_id": "CHEMBL3707313",
+    "target_chembl_id": "CHEMBL2003",
+    "target_name": "Retinoic acid receptor gamma",
+    "mechanism_of_action_chembl": "Retinoic acid receptor gamma agonist"
   },
   "fda_label": {
     "has_label": true,
@@ -98,18 +98,13 @@
     ]
   },
   "related_drugs": {
-    "method": "ctgov_same_condition",
+    "method": "chembl_same_target",
     "label": "Drugs with related mechanism or same indication -- not a curated competitive analysis",
     "items": [
       {
-        "name": "Clascoterone",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Zhejiang Sunshine Mandi Pharmaceutical Co.,Ltd."
-      },
-      {
-        "name": "Vehicle cream",
-        "chembl_id": null,
-        "reason": "same indication trial, sponsor: Zhejiang Sunshine Mandi Pharmaceutical Co.,Ltd."
+        "name": "PALOVAROTENE",
+        "chembl_id": "CHEMBL2105648",
+        "reason": "same target: Retinoic acid receptor gamma"
       }
     ]
   }
